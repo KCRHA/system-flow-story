@@ -2,7 +2,7 @@
 // category color), "line" (a short solid stroke — a trend line), "dashed"
 // (a short dashed stroke — a reference line), "ring" (a hollow
 // circle — a marker outline, like a highlighted point), or "band" (a small
-// filled rectangle — a shaded range, like LengthChart's p25-p75 band) — see
+// filled rectangle — a shaded range) — see
 // HomelessnessTrendChart for one legend mixing dot/line/dashed/ring.
 export function LegendSwatch({ color, label, kind = "dot" }) {
   return (

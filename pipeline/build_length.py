@@ -16,6 +16,7 @@ from .period_dimensions import (
     _unsheltered_in_period_category,
     household_type_categories,
 )
+from .length_stats import length_stats
 from .population import filter_population
 
 
@@ -51,18 +52,7 @@ def _stats_by_category(df: pd.DataFrame, dimension: str, all_categories: list) -
     # lone suppressed cell has no sibling row for suppression.py's
     # secondary-suppression pass to additionally hide.
     for category in all_categories:
-        group = groups.get(category)
-        lengths = group[length_col].dropna() if group is not None else pd.Series(dtype=float)
-        out.append(
-            {
-                "category": category,
-                "n": len(lengths),
-                "median_days": lengths.median() if len(lengths) else None,
-                "p25_days": lengths.quantile(0.25) if len(lengths) else None,
-                "p75_days": lengths.quantile(0.75) if len(lengths) else None,
-                "mean_days": lengths.mean() if len(lengths) else None,
-            }
-        )
+        out.append({"category": category, **length_stats(groups.get(category), length_col)})
     return out
 
 

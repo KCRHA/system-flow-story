@@ -10,10 +10,8 @@ function mount(host) {
   if (host.shadowRoot) return; // already mounted
 
   // Shadow root gives the same style isolation an iframe would (host CSS
-  // can't leak in, ours can't leak out) without creating a separate
-  // browsing context — so, unlike an iframe, native scroll/sticky/
-  // IntersectionObserver-driven interactivity still works against the
-  // real page scroll.
+  // can't leak in, ours can't leak out) while rendering inline in the host
+  // page, so it sizes to its content with no iframe height to manage.
   const shadowRoot = host.attachShadow({ mode: "open" });
 
   const style = document.createElement("style");

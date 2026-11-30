@@ -31,13 +31,16 @@ from .build_length_by_exit import (
     build_length_headline_monthly_rows,
     build_length_headline_quarterly_rows,
     build_length_headline_rows,
+    build_length_headline_yearly_tables,
 )
 from .build_return_cohorts import build_return_cohort_rows
 from .config import (
+    SUPPRESSION_THRESHOLD,
+    LENGTH_FULL_STATS_MIN_N,
+    PRIMARY_SUPPRESSION_MARKER,
     DECEASED_IN_INACTIVE_FLOW_TYPE,
     DIMENSION_COLUMNS,
     HOUSEHOLD_TYPE_DIMENSIONS,
-    LENGTH_FULL_STATS_MIN_N,
     PROJECT_ENGAGEMENT_DIMENSIONS,
     PROJECT_TYPE_CODE_TEXT_TO_HUD,
     RACE_DIMENSIONS,
@@ -281,14 +284,73 @@ LENGTH_STAT_COLS = ["median_days", "p25_days", "p75_days", "mean_days"]
 
 
 def _publish_length_stats(df: pd.DataFrame, count_col: str = "count") -> pd.DataFrame:
-    """Length-of-time rows as published: no small-cell suppression and no
-    n. Every group with at least one person gets its median; one smaller
-    than LENGTH_FULL_STATS_MIN_N gets only the median (see config.py)."""
+    """Length-of-time rows as published: no small-cell suppression and no n.
+
+    Median and mean for any group with at least one person in it (a mean of
+    one to three durations reveals no more than the median: n=1 and n=2 are
+    identical either way, and an n=3 median is one person's exact duration
+    where the mean is not), percentiles only from LENGTH_FULL_STATS_MIN_N
+    people up."""
     df = df.copy()
     n = pd.to_numeric(df[count_col], errors="coerce").fillna(0)
     df.loc[n == 0, LENGTH_STAT_COLS] = None
-    df.loc[n < LENGTH_FULL_STATS_MIN_N, ["p25_days", "p75_days", "mean_days"]] = None
+    df.loc[n < LENGTH_FULL_STATS_MIN_N, ["p25_days", "p75_days"]] = None
     return df.drop(columns=[count_col, "suppression_marker"], errors="ignore")
+
+
+HEADLINE_BY_EXIT_STAT_COLS = ["median_days", "mean_days"]
+
+
+def _publish_headline_by_exit(rows: list, period_col: str) -> pd.DataFrame:
+    """dashboard_length_headline_by_exit_*: the
+    headline population split by exit type (see build_length_by_exit.py's
+    _append_by_exit). Same publishing rules as _publish_length_stats; only
+    the median and mean are kept, since that's all the length section's tiles show."""
+    keys = [period_col, "population_segment", "dimension", "category", "exit_type"]
+    if not rows:
+        return pd.DataFrame(columns=keys + HEADLINE_BY_EXIT_STAT_COLS)
+    df = pd.DataFrame(rows).rename(columns={"n": "count"})
+    df = _publish_length_stats(_drop_overlap_not_included(df))
+    return df[keys + HEADLINE_BY_EXIT_STAT_COLS]
+
+
+LENGTH_DISTRIBUTION_PANEL_COLS = ["year", "population_segment", "dimension", "category", "exit_type"]
+
+
+def _suppress_length_distribution(df: pd.DataFrame) -> tuple[pd.DataFrame, list[str]]:
+    """dashboard_length_distribution_yearly as published.
+
+    Each panel (one exit_type for one year/segment/category) publishes its
+    buckets' counts plus its `total`, the people in that panel; the
+    frontend shows each bucket as a share of that total. With the total
+    known, a panel's buckets are the sibling group: standard primary and
+    secondary suppression across them, so no hidden bucket can be
+    subtracted out. That has to include dimension="overall", which
+    apply_full_suppression_pipeline skips (its siblings are a dimension's
+    categories, and overall has one), so the passes run with `dimension`
+    renamed out of the way.
+
+    A panel with nobody in it is dropped. A panel under the threshold, or
+    one whose buckets can't be protected (every nonzero bucket already
+    primary, nothing left to hide), is blanked whole with
+    INSUFFICIENT_POPULATION_MARKER, its total included."""
+    df = df.copy()
+    df["total"] = df.groupby(LENGTH_DISTRIBUTION_PANEL_COLS)["count"].transform("sum")
+    df = df[df["total"] > 0].reset_index(drop=True)
+    group_cols = ["year", "population_segment", "_dimension", "category", "exit_type"]
+    df = df.rename(columns={"dimension": "_dimension"})
+    df = apply_full_suppression_pipeline(df, group_cols=group_cols, count_col="count")
+
+    unresolved = _violating_groups(df, group_cols)
+    blank = df["total"] < SUPPRESSION_THRESHOLD
+    if len(unresolved):
+        blank |= _group_keys(df, group_cols).isin(unresolved)
+    df.loc[blank, "suppression_marker"] = INSUFFICIENT_POPULATION_MARKER
+    df.loc[blank, ["count", "total"]] = None
+
+    violations = validate(df, group_cols=group_cols, count_col="count")
+    df = df.rename(columns={"_dimension": "dimension"})
+    return df, violations
 
 
 def main():
@@ -601,6 +663,7 @@ def main():
     flow_ytd_prior_df = flow_ytd_prior_deceased_df = None
     flow_ytd_prior_violations: list[str] = []
     length_headline_ytd_prior_df = None
+    length_headline_by_exit_ytd_prior_rows: list = []
     if has_ytd_prior:
         flow_ytd_prior_df = build_flow_yearly_rows(
             episodes_with_lookback, enrollments, events, month_pop_cache,
@@ -610,6 +673,7 @@ def main():
         length_headline_ytd_prior_df = build_length_headline_rows(
             episodes_with_lookback, enrollments, events,
             window_start=pd.Timestamp(start), only_year=ytd_year, through_month=ytd_through,
+            by_exit_rows=length_headline_by_exit_ytd_prior_rows,
         )
         length_headline_ytd_prior_df = _publish_length_stats(_drop_overlap_not_included(length_headline_ytd_prior_df))
         t = _checkpoint(f"ytd_prior ({ytd_year} Jan-month {ytd_through}) build+suppression", t)
@@ -647,11 +711,10 @@ def main():
     t = _checkpoint("flow_quarterly_df suppression+validate", t)
 
     # --- dashboard_length_* tables ---
-    # Medians of days experiencing homelessness never name how many people
-    # are in a group, so these skip small-cell suppression entirely: every
-    # group with at least one person is published, n itself never is, and
-    # groups under LENGTH_FULL_STATS_MIN_N get only their median (see
-    # _publish_length_stats).
+    # Length-of-time stats never name how many people are in a group, so
+    # these skip small-cell suppression entirely: every group with at least
+    # one person gets its median and mean, and n itself is never published
+    # (see _publish_length_stats).
     length_df = build_length_rows(episodes_in_window, enrollments, events)
     length_df = _publish_length_stats(_drop_overlap_not_included(length_df))
     t = _checkpoint("build_length_rows", t)
@@ -667,17 +730,33 @@ def main():
     t = _checkpoint("build_length_by_exit_rows", t)
 
     # dashboard_length_headline_yearly/_monthly/_quarterly: single pooled
-    # median (deceased included) — see build_length_by_exit.py's own
+    # mean (deceased included) — see build_length_by_exit.py's own
     # docstring for exactly what this pools. Monthly/quarterly power
     # LengthSection's headline KPI card when a reader drills into a
     # specific month/quarter.
-    length_headline_df = build_length_headline_rows(episodes_with_lookback, enrollments, events, window_start=pd.Timestamp(start))
+    length_headline_by_exit_yearly_rows: list = []
+    length_headline_df, length_distribution_df = build_length_headline_yearly_tables(
+        episodes_with_lookback, enrollments, events, window_start=pd.Timestamp(start),
+        by_exit_rows=length_headline_by_exit_yearly_rows,
+    )
     length_headline_df = _publish_length_stats(_drop_overlap_not_included(length_headline_df))
-    t = _checkpoint("build_length_headline_rows", t)
+    t = _checkpoint("build_length_headline_yearly_tables", t)
+    # dashboard_length_distribution_yearly: the headline's own yearly
+    # population, bucketed by length and split by exit type. Unlike the
+    # averages these are person counts, so they get small-cell suppression
+    # (see _suppress_length_distribution).
+    length_distribution_df, length_distribution_violations = _suppress_length_distribution(
+        _drop_overlap_not_included(length_distribution_df)
+    )
+    t = _checkpoint("length_distribution suppression+validate", t)
     length_headline_monthly_df = build_length_headline_monthly_rows(episodes_with_lookback, enrollments, events, window_start=pd.Timestamp(start))
     length_headline_monthly_df = _publish_length_stats(_drop_overlap_not_included(length_headline_monthly_df))
     t = _checkpoint("build_length_headline_monthly_rows", t)
-    length_headline_quarterly_df = build_length_headline_quarterly_rows(episodes_with_lookback, enrollments, events, window_start=pd.Timestamp(start))
+    length_headline_by_exit_quarterly_rows: list = []
+    length_headline_quarterly_df = build_length_headline_quarterly_rows(
+        episodes_with_lookback, enrollments, events, window_start=pd.Timestamp(start),
+        by_exit_rows=length_headline_by_exit_quarterly_rows,
+    )
     length_headline_quarterly_df = _publish_length_stats(_drop_overlap_not_included(length_headline_quarterly_df))
     t = _checkpoint("build_length_headline_quarterly_rows", t)
 
@@ -767,6 +846,7 @@ def main():
         + capacity_violations
         + capacity_quarterly_violations
         + capacity_yearly_violations
+        + length_distribution_violations
     )
     if all_violations:
         print("SUPPRESSION VALIDATION FAILED:", file=sys.stderr)
@@ -795,14 +875,32 @@ def main():
             "dashboard_length_headline_ytd_prior.json",
             _to_json_records(length_headline_ytd_prior_df.assign(through_month=ytd_through), []),
         )
+        _write(
+            "dashboard_length_headline_by_exit_ytd_prior.json",
+            _to_json_records(
+                _publish_headline_by_exit(length_headline_by_exit_ytd_prior_rows, "year").assign(through_month=ytd_through), []
+            ),
+        )
     else:
         _write("dashboard_flow_ytd_prior.json", [])
         _write("dashboard_length_headline_ytd_prior.json", [])
+        _write("dashboard_length_headline_by_exit_ytd_prior.json", [])
     _write("dashboard_length_monthly.json", _to_json_records(length_df, ["month"]))
     _write("dashboard_length_by_exit_monthly.json", _to_json_records(length_by_exit_df, ["month"]))
     _write("dashboard_length_headline_yearly.json", _to_json_records(length_headline_df, []))
+    _write("dashboard_length_distribution_yearly.json", _to_json_records(length_distribution_df, []))
     _write("dashboard_length_headline_monthly.json", _to_json_records(length_headline_monthly_df, ["month"]))
     _write("dashboard_length_headline_quarterly.json", _to_json_records(length_headline_quarterly_df, ["quarter"]))
+    # Length section tiles by exit type. A month
+    # drill-down reads dashboard_length_by_exit_monthly/_length_monthly.
+    _write(
+        "dashboard_length_headline_by_exit_yearly.json",
+        _to_json_records(_publish_headline_by_exit(length_headline_by_exit_yearly_rows, "year"), []),
+    )
+    _write(
+        "dashboard_length_headline_by_exit_quarterly.json",
+        _to_json_records(_publish_headline_by_exit(length_headline_by_exit_quarterly_rows, "quarter"), ["quarter"]),
+    )
     _write("dashboard_return_cohorts.json", _to_json_records(return_df, ["exit_quarter"]))
     _write("dashboard_capacity_monthly.json", _to_json_records(capacity_df, ["month"]))
     _write("dashboard_capacity_quarterly.json", _to_json_records(capacity_quarterly_df, ["quarter"]))

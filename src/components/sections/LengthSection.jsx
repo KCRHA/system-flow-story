@@ -1,11 +1,11 @@
 import { useMemo } from "react";
 import KpiCard from "../KpiCard.jsx";
 import ChartLegend from "../ChartLegend.jsx";
-import LengthByExitGrid from "../charts/LengthByExitGrid.jsx";
 import ReturnCohortChart from "../charts/ReturnCohortChart.jsx";
+import LengthV4 from "./LengthV4.jsx";
 import { filterRows, distinctValues } from "../../lib/loadData.js";
 import { subjectFor } from "../../lib/demographics.js";
-import { trendDirectionFor, trendPillText, trendPillTextPoints } from "../../lib/trend.js";
+import { trendDirectionFor, trendPillTextPoints } from "../../lib/trend.js";
 import { formatMonthLabel, formatQuarterLabel, formatYtdPriorLabel } from "../../lib/periodLabels.js";
 
 export default function LengthSection({
@@ -13,6 +13,10 @@ export default function LengthSection({
   lengthByExitRows,
   lengthHeadlineRows,
   lengthHeadlineYtdPriorRows = [],
+  lengthDistributionRows = [],
+  lengthHeadlineByExitRows = [],
+  lengthHeadlineByExitQuarterlyRows = [],
+  lengthHeadlineByExitYtdPriorRows = [],
   lengthHeadlineMonthlyRows,
   lengthHeadlineQuarterlyRows,
   returnCohortRows,
@@ -26,36 +30,10 @@ export default function LengthSection({
   selectedQuarter,
   selectedMonth,
 }) {
-  // Last 2 years, ending at periodEndMonth when OutflowSection's own
-  // quarter/month drill-down is active (e.g. picking June 2024 up there
-  // ends this window at June 2024, spanning back to July 2022 — see
-  // OutflowSection's own periodEndMonth comment for exactly what resolves
-  // to what), otherwise at the selected Year's end (e.g. picking 2024 ends
-  // the window at Dec 2024, not the latest month overall) — same Year
-  // selector OutflowSection/CapacitySection use, so switching years moves
-  // every time-series chart on the page together even with no quarter/
-  // month drilled into. Full history is available but a shorter trailing
-  // window keeps this legible. scopedLength feeds the "Still Active" panel
-  // directly (it's already exactly that distribution — see build_length.py);
-  // scopedByExit feeds the other panels, filtered by exit_type inside
-  // LengthByExitGrid.
+  // Run charts cover the last 2 years, ending at periodEndMonth when
+  // OutflowSection's quarter/month drill-down is active, otherwise at the
+  // selected Year's end (see LengthV4).
   const effectiveEndMonth = periodEndMonth ?? `${year}-12-31`;
-  const scopedLength = useMemo(
-    () =>
-      filterRows(lengthRows, { populationSegment, dimension: filterDimension, category: filterCategory })
-        .filter((r) => r.month <= effectiveEndMonth)
-        .sort((a, b) => a.month.localeCompare(b.month))
-        .slice(-24),
-    [lengthRows, populationSegment, filterDimension, filterCategory, effectiveEndMonth]
-  );
-  const scopedByExit = useMemo(
-    () =>
-      filterRows(lengthByExitRows, { populationSegment, dimension: filterDimension, category: filterCategory })
-        .filter((r) => r.month <= effectiveEndMonth)
-        .sort((a, b) => a.month.localeCompare(b.month))
-        .slice(-24 * 3), // 3 exit_types share this window — slice generously, each panel re-filters its own slice
-    [lengthByExitRows, populationSegment, filterDimension, filterCategory, effectiveEndMonth]
-  );
   // Only cohorts whose 6-month return window has fully elapsed have a
   // reportable rate at all (see window_complete in dashboard_return_cohorts.json)
   // — everything more recent is excluded rather than shown as a partial/
@@ -186,11 +164,6 @@ export default function LengthSection({
     : previousHeadlinePeriodKey != null
       ? headlineRows.find((r) => r[headlinePeriodCol] === previousHeadlinePeriodKey)
       : undefined;
-  const headlineCell = headlineRow && { value: headlineRow.median_days, marker: headlineRow.suppression_marker };
-  const previousHeadlineCell = previousHeadlineRow && {
-    value: previousHeadlineRow.median_days,
-    marker: previousHeadlineRow.suppression_marker,
-  };
   const headlinePeriodLabel =
     headlineGrain === "month" ? formatMonthLabel(selectedMonth) : headlineGrain === "quarter" ? formatQuarterLabel(selectedQuarter) : String(year);
   const previousHeadlinePeriodLabel = !previousHeadlineRow
@@ -203,40 +176,64 @@ export default function LengthSection({
           ? formatQuarterLabel(previousHeadlinePeriodKey)
           : String(previousHeadlinePeriodKey);
 
+  // The distribution is published per year only, so a month/quarter
+  // drill-down still shows the whole year it falls in (or the year so far).
+  const scopedDistribution = useMemo(
+    () =>
+      filterRows(lengthDistributionRows, { populationSegment, dimension: filterDimension, category: filterCategory }).filter(
+        (r) => r.year === year
+      ),
+    [lengthDistributionRows, populationSegment, filterDimension, filterCategory, year]
+  );
+  const yearIsPartial = monthsThisYear.length > 0 && !monthsThisYear.some((m) => m.slice(5, 7) === "12");
+  const distributionLabel = yearIsPartial ? `${year} so far` : String(year);
+
   // Scoping to a demographic category isn't visible once a reader has
   // scrolled past the filter controls above (OutflowSection), so the
   // blurb text says who's being measured explicitly — see subjectFor above.
   const subject = subjectFor(populationSegment, demographicType, demographicCategory);
+  const headlineInfoBody =
+    headlineGrain === "month"
+      ? `All ${subject}, active at any point in ${headlinePeriodLabel}, counted as of their exit date if they left the system (Permanently Housed, Inactive, or Aged Out) or as of ${headlinePeriodLabel}'s month-end if they're still active.`
+      : headlineGrain === "quarter"
+        ? `All ${subject}, active at any point in ${headlinePeriodLabel}, counted as of their exit date if they left the system (Permanently Housed, Inactive, or Aged Out) or as of ${headlinePeriodLabel}'s quarter-end if they're still active.`
+        : isPartialYear
+          ? `All ${subject}, active at any point in ${year} so far (through ${throughLabel}), counted as of their exit date if they left the system (Permanently Housed, Inactive, or Aged Out) or as of the most recent available month if they're still active.`
+          : `All ${subject}, active at any point in ${year}, counted as of their exit date if they left the system (Permanently Housed, Inactive, or Aged Out) or as of ${year}'s year-end if they're still active.`;
+
+  const scope = useMemo(
+    () => ({ populationSegment, dimension: filterDimension, category: filterCategory }),
+    [populationSegment, filterDimension, filterCategory]
+  );
 
   return (
     <section className="section">
       <h2 className="section-heading">How long are {subject} actively experiencing homelessness in our system?</h2>
       <p className="section-subhead">Time from becoming active in our system until people exit.</p>
-      <div className="kpi-row kpi-row-hero">
-        <KpiCard
-          label="Median days experiencing homelessness"
-          value={headlineCell?.value != null ? `${Math.round(headlineCell.value).toLocaleString()} days` : undefined}
-          marker={headlineCell?.marker}
-          trendDirection={trendDirectionFor(headlineCell, previousHeadlineCell)}
-          trendText={trendPillText(headlineCell, previousHeadlineCell, previousHeadlinePeriodLabel)}
-          goodDirection="down"
-          info={{
-            title: "Median days experiencing homelessness",
-            body:
-              headlineGrain === "month"
-                ? `All ${subject}, active at any point in ${headlinePeriodLabel}, counted as of their exit date if they left the system (Permanently Housed, Inactive, or Aged Out) or as of ${headlinePeriodLabel}'s month-end if they're still active.`
-                : headlineGrain === "quarter"
-                  ? `All ${subject}, active at any point in ${headlinePeriodLabel}, counted as of their exit date if they left the system (Permanently Housed, Inactive, or Aged Out) or as of ${headlinePeriodLabel}'s quarter-end if they're still active.`
-                  : isPartialYear
-                    ? `All ${subject}, active at any point in ${year} so far (through ${throughLabel}), counted as of their exit date if they left the system (Permanently Housed, Inactive, or Aged Out) or as of the most recent available month if they're still active.`
-                    : `All ${subject}, active at any point in ${year}, counted as of their exit date if they left the system (Permanently Housed, Inactive, or Aged Out) or as of ${year}'s year-end if they're still active.`,
-          }}
-        />
-      </div>
-      <div className="chart-frame-box">
-        <p className="chart-frame-title">Days experiencing homelessness, by last housing status</p>
-        <LengthByExitGrid byExitRows={scopedByExit} stillActiveRows={scopedLength} populationSegment={populationSegment} />
-      </div>
+      <LengthV4
+        lengthRows={lengthRows}
+        lengthByExitRows={lengthByExitRows}
+        lengthHeadlineMonthlyRows={lengthHeadlineMonthlyRows}
+        headlineByExitRows={lengthHeadlineByExitRows}
+        headlineByExitQuarterlyRows={lengthHeadlineByExitQuarterlyRows}
+        headlineByExitYtdPriorRows={lengthHeadlineByExitYtdPriorRows}
+        scope={scope}
+        effectiveEndMonth={effectiveEndMonth}
+        headlineRow={headlineRow}
+        previousHeadlineRow={previousHeadlineRow}
+        headlineGrain={headlineGrain}
+        headlinePeriodKey={headlinePeriodKey}
+        previousHeadlinePeriodKey={previousHeadlinePeriodKey}
+        headlinePeriodLabel={headlinePeriodLabel}
+        previousHeadlinePeriodLabel={previousHeadlinePeriodLabel}
+        isPartialYear={isPartialYear}
+        year={year}
+        scopedDistribution={scopedDistribution}
+        distributionLabel={distributionLabel}
+        subject={subject}
+        populationSegment={populationSegment}
+        headlineInfoBody={headlineInfoBody}
+      />
       <h3 className="kpi-group-heading">What this shows</h3>
       <p className="chart-analysis">
         The time people are active in our system varies widely. Some people exit quickly, while others stay engaged

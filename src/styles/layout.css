@@ -576,67 +576,6 @@
   margin-top: 0.6rem;
 }
 
-.scrolly {
-  display: grid;
-  grid-template-columns: minmax(240px, 1fr) minmax(320px, 1.4fr);
-  gap: 2rem;
-}
-
-.scrolly-steps {
-  display: flex;
-  flex-direction: column;
-  /* Just enough scroll distance between steps for scrollama's trigger
-     offset to separate them cleanly — this is what was making the whole
-     section (a CSS grid row sized to the taller of its two columns) so
-     tall, well past what the now-auto-fit graphic actually needs. */
-  gap: 15vh;
-  padding: 6vh 0;
-}
-
-.scrolly-step p {
-  background: var(--bg-suppressed);
-  border-left: 3px solid var(--gray-light);
-  padding: 1rem 1.25rem;
-  border-radius: 4px;
-  transition: border-color 0.2s, opacity 0.2s;
-  opacity: 0.55;
-}
-
-.scrolly-step.is-active p {
-  border-left-color: var(--color-teal);
-  opacity: 1;
-}
-
-.scrolly-sticky {
-  position: sticky;
-  top: 10vh;
-  /* No max-height/overflow: the sticky box's height should always just be
-     whatever the chart inside it actually needs — a cap here means a
-     taller chart (e.g. Resource Access's 6-row sparkline) gets clipped
-     and forced into an internal scrollbar instead of the section simply
-     being as tall as its content. align-self:start keeps it from being
-     grid-stretched to match the (much taller) steps column next to it. */
-  align-self: start;
-  display: flex;
-  align-items: center;
-}
-
-.scrolly-graphic {
-  width: 100%;
-  max-height: 100%;
-}
-
-/* Wraps multiple charts inside one Scrolly section's sticky pane (e.g.
-   Length + Return-Cohort, or the three Capacity charts) so they render
-   stacked and always visible together, instead of the old
-   swap-on-step behavior. */
-.scrolly-graphic-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 2.5rem;
-  width: 100%;
-}
-
 .suppressed-note {
   font-size: 0.95rem;
   color: var(--text-gray);
@@ -654,19 +593,6 @@
 }
 
 @media (max-width: 780px) {
-  .scrolly {
-    grid-template-columns: 1fr;
-  }
-  .scrolly-sticky {
-    position: relative;
-    top: 0;
-    height: auto;
-    padding: 1rem 0 2rem;
-  }
-  .scrolly-steps {
-    gap: 1.5rem;
-    padding: 0;
-  }
   .turnover-row {
     grid-template-columns: 1fr;
   }
@@ -858,38 +784,6 @@
   color: var(--text-navy);
 }
 
-/* Small-multiple row of per-exit-status LengthChart panels (see
-   LengthByExitGrid) — same auto-fit pattern as .kpi-row, just a wider
-   minmax since each cell holds a chart, not a number. Unlike other
-   small-multiple panels on the page, these aren't individually bordered —
-   the whole row shares one y-scale and sits inside the caller's own
-   .chart-frame-box (see LengthSection), matching the approved mockup's
-   single bordered card holding every exit-status panel together. */
-.length-exit-grid {
-  display: grid;
-  /* 300px, not 320px: this grid now sits inside the caller's own
-     .chart-frame-box (see LengthSection), whose own padding eats into the
-     width available here — 320px left the standard 3-panel row (every
-     population segment but Youth and Young Adults) just a few pixels short
-     of fitting on one line. */
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 1.5rem;
-  margin-bottom: 1rem;
-}
-
-/* Youth and Young Adults' 4-panel row (see LengthByExitGrid's isPairLayout):
-   a fixed 2-column grid of wider half-width panels, 2 rows of 2, instead of
-   auto-fit's 3-then-1 split, which stranded the 4th panel alone below a
-   full row of 3. */
-.length-exit-grid--pairs {
-  grid-template-columns: repeat(2, 1fr);
-}
-
-.length-exit-panel {
-  display: flex;
-  flex-direction: column;
-}
-
 /* Bold navy per-panel title ("Permanently Housed", "Inactive", ...) —
    bigger than the small gray .chart-frame-label this grid used to reuse for
    it, matching the approved mockup's panel titles. */
@@ -910,3 +804,57 @@
   margin: 0;
 }
 
+
+/* Two-card headline row (the length section's average and median tiles). */
+.kpi-row-hero--pair {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.kpi-row-hero--pair .kpi-card .kpi-value {
+  font-size: 3.5rem;
+}
+
+/* Long labels at half width would run under a top-right pill. */
+.kpi-row-hero--pair .kpi-trend-pill {
+  position: static;
+  align-self: flex-start;
+  margin-top: 0.5rem;
+}
+
+/* Length section (see LengthV4): blurb and outflow dropdown
+   on the left two-thirds, donut on the right third; then the average and
+   median tiles side by side, each with its run chart below. */
+.length-v4-top {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.length-v4-top .length-v4-donut {
+  margin-top: 0;
+}
+
+.length-v4-blurb {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: var(--text-dark);
+}
+
+.length-v4-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 780px) {
+  .length-v4-top,
+  .length-v4-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.length-v4-caption {
+  margin-bottom: 1.5rem;
+}

@@ -20,3 +20,6 @@ public/data/dashboard_flow_monthly.json
 # only fetches the dimension a reader actually has selected. The old single
 # ~110MB blob is never committed again.
 public/data/dashboard_flow_quarterly.json
+
+# Script-embed build output (npm run build:embed); build fresh, never commit.
+dist-embed

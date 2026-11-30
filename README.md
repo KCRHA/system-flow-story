@@ -1,10 +1,10 @@
 # KCRHA System Flow Dashboard
 
-A scrollytelling dashboard about homelessness system flow in King County —
+An interactive dashboard about homelessness system flow in King County —
 inflow, resource access, length of time homeless, resolution/outflow, and
-system capacity — built as a static React/Vite/D3/Scrollama site, mounted
-directly into the main KCRHA site's own page via a Shadow DOM embed script
-(not an iframe — see "Embedding on the KCRHA website" below).
+system capacity — built as a static React/Vite/D3 site, embeddable on the
+main KCRHA site via an iframe or a Shadow DOM embed script (see
+"Embedding on the KCRHA website" below).
 
 The frontend never talks to a database directly. It only reads static
 JSON files in `public/data/`, refreshed on a schedule by the pipeline in
@@ -276,7 +276,7 @@ The Plan phrases the returns metric as 6/12/24-month windows; this dashboard app
 
 ## Frontend
 
-React + Vite + D3 (`d3-sankey` for the entries→active→exits alluvial) + Scrollama for scroll-triggered step transitions. Brand styling (`src/styles/tokens.css`) follows the KCRHA 2025 Brand Style Guide: Avenir Next LT Pro for headlines, Arial Nova for body text, and the approved priority-ordered charts & graphs palette.
+React + Vite + D3 (`d3-sankey` for the entries→active→exits alluvial). Brand styling (`src/styles/tokens.css`) follows the KCRHA 2025 Brand Style Guide: Avenir Next LT Pro for headlines, Arial Nova for body text, and the approved priority-ordered charts & graphs palette.
 
 The demographic filter (`FilterBar.jsx`) offers "All", "Race / Ethnicity", "Gender Identity", "Gender Alignment", and "Age Category". "Race / Ethnicity" is the one option that isn't a 1-to-1 stand-in for a single pipeline dimension — it's a virtual demographic type that maps the picked category label to the matching `race_*` dimension with `category = "Included"` (see `App.jsx`'s `RACE_ETHNICITY_CATEGORY_DIMENSIONS`), since there's no single overlap-free `race_ethnicity` dimension in the data. "Age Category" is hidden when the `yya` population segment is selected, since everyone there already falls in the same one or two age tiers.
 
@@ -290,11 +290,10 @@ npm run build    # production build to dist/
 
 ## Embedding on the KCRHA website
 
-`npm run build:embed` (config: `vite.embed.config.js`, entry: `src/embed.jsx`) builds a single self-contained script to `dist-embed/kcrha-system-flow-dashboard.js` — React/D3/Scrollama all bundled in, no dependency on anything the host page provides. It mounts into a **Shadow DOM** root on any `[data-kcrha-system-flow-dashboard]` element, not an iframe. See `embed-snippet.html` for the exact markup.
+The dashboard has no scroll-driven interactivity, so either of two embed approaches works:
 
-This isn't just a style choice — an iframe creates a separate browsing context with its own scroll, and this dashboard's core interactivity (`position: sticky` pinning, Scrollama's step transitions) only ever fires relative to the page's own top-level scroll. An iframe sized to fit its content exactly (the standard no-double-scrollbar trick) has *zero* internal scroll of its own, so none of that interactivity could ever trigger — everything would just render its first/default state and sit inert. Shadow DOM gives the same CSS isolation an iframe gives (styles can't leak either direction), without creating that separate scrolling context, so the dashboard's interactivity observes the real host page scroll directly.
-
-One practical consequence: embedding now needs **template-level access**, not a CMS content-editor block — there's no iframe boundary to safely paste arbitrary host-supplied markup into anymore.
+- **iframe** pointing at the deployed GitHub Pages site (or wherever `dist/` is hosted). Simplest for the host: usually pasteable into a CMS content block. The iframe needs a height; a fixed height means the dashboard scrolls inside the frame, since its content height changes with filters.
+- **Script embed.** `npm run build:embed` (config: `vite.embed.config.js`, entry: `src/embed.jsx`) builds a single self-contained script to `dist-embed/kcrha-system-flow-dashboard.js` with React/D3 bundled in. It mounts into a **Shadow DOM** root on any `[data-kcrha-system-flow-dashboard]` element, giving iframe-like CSS isolation while sizing to its content inline. Requires the host CMS to allow a `<script>` tag. See `embed-snippet.html` for the markup. Note: data is fetched from `import.meta.env.BASE_URL + "data/"`, which resolves to `/data/` on the host site in this build, so the data location needs to be made configurable before this approach will load data.
 
 ## Deploy
 

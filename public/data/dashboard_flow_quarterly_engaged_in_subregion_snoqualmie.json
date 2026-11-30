@@ -23909,8 +23909,8 @@
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
     "flow_type": "indiv_aged_out",
-    "count": null,
-    "suppression_marker": "*"
+    "count": 0.0,
+    "suppression_marker": null
   },
   {
     "quarter": "2022-10-01",
@@ -23973,7 +23973,7 @@
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_aged_out",
     "count": null,
-    "suppression_marker": "*"
+    "suppression_marker": "**"
   },
   {
     "quarter": "2022-10-01",
@@ -24980,7 +24980,7 @@
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 25.0,
+    "count": 27.0,
     "suppression_marker": null
   },
   {
@@ -44330,7 +44330,7 @@
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 13.0,
+    "count": 12.0,
     "suppression_marker": null
   },
   {
@@ -44456,8 +44456,8 @@
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": null,
-    "suppression_marker": "*"
+    "count": 0.0,
+    "suppression_marker": null
   },
   {
     "quarter": "2026-01-01",
@@ -45455,7 +45455,7 @@
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 52.0,
+    "count": 53.0,
     "suppression_marker": null
   },
   {
@@ -45473,7 +45473,7 @@
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 26.0,
+    "count": 27.0,
     "suppression_marker": null
   },
   {
@@ -45527,7 +45527,7 @@
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 30.0,
+    "count": 31.0,
     "suppression_marker": null
   },
   {
@@ -45581,7 +45581,7 @@
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 12.0,
+    "count": 13.0,
     "suppression_marker": null
   },
   {

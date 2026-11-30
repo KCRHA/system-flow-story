@@ -1,12 +1,13 @@
 <!--
   KCRHA System Flow Dashboard — website embed snippet.
 
-  Paste this directly into the page TEMPLATE (not a CMS content-editor
-  block — see README's "Embedding on the KCRHA website" section for why).
-  It mounts the dashboard into a Shadow DOM root on the div below, so its
-  styles are isolated from the site's theme in both directions, while the
-  site's own page scroll drives all of the dashboard's scroll-triggered
-  interactivity directly — no iframe, no cross-frame messaging needed.
+  Paste this into the page wherever the host CMS allows a <script> tag
+  (a template, or a content block if scripts are permitted there). It
+  mounts the dashboard into a Shadow DOM root on the div below, so its
+  styles are isolated from the site's theme in both directions, and it
+  sizes to its own content inline (no iframe height to manage). See
+  README's "Embedding on the KCRHA website" section for the iframe
+  alternative.
 
   BEFORE SHIPPING TO PRODUCTION:
   Replace DASHBOARD_SCRIPT_URL below with the real hosted URL of

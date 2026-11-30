@@ -5,7 +5,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1813.0,
+    "count": 1814.0,
     "suppression_marker": null
   },
   {
@@ -14,7 +14,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 1010.0,
+    "count": 1011.0,
     "suppression_marker": null
   },
   {
@@ -50,7 +50,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 1066.0,
+    "count": 1067.0,
     "suppression_marker": null
   },
   {
@@ -113,7 +113,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 595.0,
+    "count": 596.0,
     "suppression_marker": null
   },
   {
@@ -905,7 +905,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1121.0,
+    "count": 1122.0,
     "suppression_marker": null
   },
   {
@@ -914,7 +914,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 586.0,
+    "count": 587.0,
     "suppression_marker": null
   },
   {
@@ -950,7 +950,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 659.0,
+    "count": 660.0,
     "suppression_marker": null
   },
   {
@@ -1013,7 +1013,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 353.0,
+    "count": 354.0,
     "suppression_marker": null
   },
   {
@@ -1589,7 +1589,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 1066.0,
+    "count": 1067.0,
     "suppression_marker": null
   },
   {
@@ -1616,7 +1616,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 210.0,
+    "count": 209.0,
     "suppression_marker": null
   },
   {
@@ -1688,7 +1688,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 583.0,
+    "count": 584.0,
     "suppression_marker": null
   },
   {
@@ -1796,7 +1796,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 120.0,
+    "count": 119.0,
     "suppression_marker": null
   },
   {
@@ -1805,7 +1805,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 301.0,
+    "count": 300.0,
     "suppression_marker": null
   },
   {
@@ -1841,7 +1841,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 35.0,
+    "count": 34.0,
     "suppression_marker": null
   },
   {
@@ -1850,7 +1850,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 165.0,
+    "count": 164.0,
     "suppression_marker": null
   },
   {
@@ -2480,7 +2480,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1105.0,
+    "count": 1106.0,
     "suppression_marker": null
   },
   {
@@ -2489,7 +2489,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 660.0,
+    "count": 661.0,
     "suppression_marker": null
   },
   {
@@ -2525,7 +2525,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 604.0,
+    "count": 605.0,
     "suppression_marker": null
   },
   {
@@ -2588,7 +2588,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 362.0,
+    "count": 363.0,
     "suppression_marker": null
   },
   {
@@ -3200,7 +3200,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 1075.0,
+    "count": 1074.0,
     "suppression_marker": null
   },
   {
@@ -3227,7 +3227,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 548.0,
+    "count": 549.0,
     "suppression_marker": null
   },
   {
@@ -3245,7 +3245,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 296.0,
+    "count": 297.0,
     "suppression_marker": null
   },
   {
@@ -3263,7 +3263,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 602.0,
+    "count": 601.0,
     "suppression_marker": null
   },
   {
@@ -3380,7 +3380,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 329.0,
+    "count": 328.0,
     "suppression_marker": null
   },
   {
@@ -3389,7 +3389,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 166.0,
+    "count": 165.0,
     "suppression_marker": null
   },
   {
@@ -3425,7 +3425,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 178.0,
+    "count": 177.0,
     "suppression_marker": null
   },
   {
@@ -3488,7 +3488,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 81.0,
+    "count": 80.0,
     "suppression_marker": null
   },
   {
@@ -3830,7 +3830,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 647.0,
+    "count": 646.0,
     "suppression_marker": null
   },
   {
@@ -3839,7 +3839,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 411.0,
+    "count": 410.0,
     "suppression_marker": null
   },
   {
@@ -3875,7 +3875,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 428.0,
+    "count": 427.0,
     "suppression_marker": null
   },
   {
@@ -3938,7 +3938,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 282.0,
+    "count": 281.0,
     "suppression_marker": null
   },
   {
@@ -4100,7 +4100,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 659.0,
+    "count": 658.0,
     "suppression_marker": null
   },
   {
@@ -4127,7 +4127,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 376.0,
+    "count": 377.0,
     "suppression_marker": null
   },
   {
@@ -4145,7 +4145,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 196.0,
+    "count": 197.0,
     "suppression_marker": null
   },
   {
@@ -4163,7 +4163,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 360.0,
+    "count": 359.0,
     "suppression_marker": null
   },
   {
@@ -4730,7 +4730,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1850.0,
+    "count": 1848.0,
     "suppression_marker": null
   },
   {
@@ -4739,7 +4739,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 1075.0,
+    "count": 1074.0,
     "suppression_marker": null
   },
   {
@@ -4748,7 +4748,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 430.0,
+    "count": 429.0,
     "suppression_marker": null
   },
   {
@@ -4775,7 +4775,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 1038.0,
+    "count": 1037.0,
     "suppression_marker": null
   },
   {
@@ -4802,7 +4802,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 552.0,
+    "count": 551.0,
     "suppression_marker": null
   },
   {
@@ -4838,7 +4838,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 609.0,
+    "count": 608.0,
     "suppression_marker": null
   },
   {
@@ -4856,7 +4856,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 110.0,
+    "count": 109.0,
     "suppression_marker": null
   },
   {
@@ -4955,7 +4955,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 313.0,
+    "count": 312.0,
     "suppression_marker": null
   },
   {
@@ -4964,7 +4964,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 179.0,
+    "count": 178.0,
     "suppression_marker": null
   },
   {
@@ -5000,7 +5000,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 172.0,
+    "count": 171.0,
     "suppression_marker": null
   },
   {
@@ -5063,7 +5063,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 99.0,
+    "count": 98.0,
     "suppression_marker": null
   },
   {
@@ -5405,7 +5405,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 665.0,
+    "count": 664.0,
     "suppression_marker": null
   },
   {
@@ -5414,7 +5414,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 444.0,
+    "count": 443.0,
     "suppression_marker": null
   },
   {
@@ -5450,7 +5450,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 436.0,
+    "count": 435.0,
     "suppression_marker": null
   },
   {
@@ -5513,7 +5513,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 298.0,
+    "count": 297.0,
     "suppression_marker": null
   },
   {
@@ -5630,7 +5630,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1117.0,
+    "count": 1115.0,
     "suppression_marker": null
   },
   {
@@ -5639,7 +5639,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 661.0,
+    "count": 660.0,
     "suppression_marker": null
   },
   {
@@ -5648,7 +5648,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 220.0,
+    "count": 219.0,
     "suppression_marker": null
   },
   {
@@ -5675,7 +5675,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 647.0,
+    "count": 646.0,
     "suppression_marker": null
   },
   {
@@ -5702,7 +5702,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 391.0,
+    "count": 390.0,
     "suppression_marker": null
   },
   {
@@ -5738,7 +5738,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 397.0,
+    "count": 396.0,
     "suppression_marker": null
   },
   {
@@ -5756,7 +5756,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 74.0,
+    "count": 73.0,
     "suppression_marker": null
   },
   {
@@ -6305,7 +6305,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1821.0,
+    "count": 1820.0,
     "suppression_marker": null
   },
   {
@@ -6314,7 +6314,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 1038.0,
+    "count": 1037.0,
     "suppression_marker": null
   },
   {
@@ -6350,7 +6350,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 970.0,
+    "count": 969.0,
     "suppression_marker": null
   },
   {
@@ -6413,7 +6413,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 588.0,
+    "count": 587.0,
     "suppression_marker": null
   },
   {
@@ -6530,7 +6530,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 282.0,
+    "count": 281.0,
     "suppression_marker": null
   },
   {
@@ -6539,7 +6539,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 172.0,
+    "count": 171.0,
     "suppression_marker": null
   },
   {
@@ -6575,7 +6575,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 132.0,
+    "count": 131.0,
     "suppression_marker": null
   },
   {
@@ -6638,7 +6638,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 79.0,
+    "count": 78.0,
     "suppression_marker": null
   },
   {
@@ -6980,7 +6980,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 654.0,
+    "count": 653.0,
     "suppression_marker": null
   },
   {
@@ -6989,7 +6989,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 452.0,
+    "count": 451.0,
     "suppression_marker": null
   },
   {
@@ -7025,7 +7025,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 412.0,
+    "count": 411.0,
     "suppression_marker": null
   },
   {
@@ -7088,7 +7088,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 305.0,
+    "count": 304.0,
     "suppression_marker": null
   },
   {
@@ -7205,7 +7205,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1124.0,
+    "count": 1123.0,
     "suppression_marker": null
   },
   {
@@ -7214,7 +7214,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 647.0,
+    "count": 646.0,
     "suppression_marker": null
   },
   {
@@ -7250,7 +7250,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 640.0,
+    "count": 639.0,
     "suppression_marker": null
   },
   {
@@ -7313,7 +7313,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 391.0,
+    "count": 390.0,
     "suppression_marker": null
   },
   {
@@ -7880,7 +7880,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1520.0,
+    "count": 1519.0,
     "suppression_marker": null
   },
   {
@@ -7889,7 +7889,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 970.0,
+    "count": 969.0,
     "suppression_marker": null
   },
   {
@@ -7925,7 +7925,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 859.0,
+    "count": 858.0,
     "suppression_marker": null
   },
   {
@@ -7988,7 +7988,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 536.0,
+    "count": 535.0,
     "suppression_marker": null
   },
   {
@@ -8105,7 +8105,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 247.0,
+    "count": 246.0,
     "suppression_marker": null
   },
   {
@@ -8114,7 +8114,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 133.0,
+    "count": 132.0,
     "suppression_marker": null
   },
   {
@@ -8150,7 +8150,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 147.0,
+    "count": 146.0,
     "suppression_marker": null
   },
   {
@@ -8213,7 +8213,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 75.0,
+    "count": 74.0,
     "suppression_marker": null
   },
   {
@@ -8555,7 +8555,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 610.0,
+    "count": 609.0,
     "suppression_marker": null
   },
   {
@@ -8564,7 +8564,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 424.0,
+    "count": 423.0,
     "suppression_marker": null
   },
   {
@@ -8600,7 +8600,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 384.0,
+    "count": 383.0,
     "suppression_marker": null
   },
   {
@@ -8663,7 +8663,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 264.0,
+    "count": 263.0,
     "suppression_marker": null
   },
   {
@@ -8780,7 +8780,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 975.0,
+    "count": 974.0,
     "suppression_marker": null
   },
   {
@@ -8789,7 +8789,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 642.0,
+    "count": 641.0,
     "suppression_marker": null
   },
   {
@@ -8825,7 +8825,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 524.0,
+    "count": 523.0,
     "suppression_marker": null
   },
   {
@@ -8888,7 +8888,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 333.0,
+    "count": 332.0,
     "suppression_marker": null
   },
   {
@@ -9455,7 +9455,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1464.0,
+    "count": 1463.0,
     "suppression_marker": null
   },
   {
@@ -9464,7 +9464,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 859.0,
+    "count": 858.0,
     "suppression_marker": null
   },
   {
@@ -9527,7 +9527,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 447.0,
+    "count": 446.0,
     "suppression_marker": null
   },
   {
@@ -9545,7 +9545,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 230.0,
+    "count": 229.0,
     "suppression_marker": null
   },
   {
@@ -9680,7 +9680,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 266.0,
+    "count": 265.0,
     "suppression_marker": null
   },
   {
@@ -9689,7 +9689,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 147.0,
+    "count": 146.0,
     "suppression_marker": null
   },
   {
@@ -9752,7 +9752,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 97.0,
+    "count": 96.0,
     "suppression_marker": null
   },
   {
@@ -9770,7 +9770,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 56.0,
+    "count": 55.0,
     "suppression_marker": null
   },
   {
@@ -10130,7 +10130,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 595.0,
+    "count": 594.0,
     "suppression_marker": null
   },
   {
@@ -10139,7 +10139,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 390.0,
+    "count": 389.0,
     "suppression_marker": null
   },
   {
@@ -10202,7 +10202,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 158.0,
+    "count": 157.0,
     "suppression_marker": null
   },
   {
@@ -10220,7 +10220,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 85.0,
+    "count": 84.0,
     "suppression_marker": null
   },
   {
@@ -10355,7 +10355,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 901.0,
+    "count": 900.0,
     "suppression_marker": null
   },
   {
@@ -10364,7 +10364,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 526.0,
+    "count": 525.0,
     "suppression_marker": null
   },
   {
@@ -10427,7 +10427,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 296.0,
+    "count": 295.0,
     "suppression_marker": null
   },
   {
@@ -10445,7 +10445,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 153.0,
+    "count": 152.0,
     "suppression_marker": null
   },
   {
@@ -11030,7 +11030,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1435.0,
+    "count": 1436.0,
     "suppression_marker": null
   },
   {
@@ -11048,7 +11048,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 361.0,
+    "count": 362.0,
     "suppression_marker": null
   },
   {
@@ -11102,7 +11102,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 420.0,
+    "count": 421.0,
     "suppression_marker": null
   },
   {
@@ -11156,7 +11156,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 145.0,
+    "count": 146.0,
     "suppression_marker": null
   },
   {
@@ -11930,7 +11930,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 846.0,
+    "count": 847.0,
     "suppression_marker": null
   },
   {
@@ -11948,7 +11948,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 167.0,
+    "count": 168.0,
     "suppression_marker": null
   },
   {
@@ -12002,7 +12002,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 278.0,
+    "count": 279.0,
     "suppression_marker": null
   },
   {
@@ -12155,7 +12155,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 66.0,
+    "count": 67.0,
     "suppression_marker": null
   },
   {
@@ -12605,7 +12605,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1398.0,
+    "count": 1399.0,
     "suppression_marker": null
   },
   {
@@ -12623,7 +12623,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 337.0,
+    "count": 336.0,
     "suppression_marker": null
   },
   {
@@ -12641,7 +12641,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 173.0,
+    "count": 175.0,
     "suppression_marker": null
   },
   {
@@ -12668,7 +12668,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 178.0,
+    "count": 179.0,
     "suppression_marker": null
   },
   {
@@ -12731,7 +12731,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 91.0,
+    "count": 90.0,
     "suppression_marker": null
   },
   {
@@ -12776,8 +12776,8 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_permanently_housed",
-    "count": null,
-    "suppression_marker": "**"
+    "count": 15.0,
+    "suppression_marker": null
   },
   {
     "quarter": "2021-01-01",
@@ -12803,8 +12803,8 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_inactive",
-    "count": null,
-    "suppression_marker": "**"
+    "count": 53.0,
+    "suppression_marker": null
   },
   {
     "quarter": "2021-01-01",
@@ -12812,8 +12812,8 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_permanently_housed",
-    "count": null,
-    "suppression_marker": "*"
+    "count": 11.0,
+    "suppression_marker": null
   },
   {
     "quarter": "2021-01-01",
@@ -13505,7 +13505,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 842.0,
+    "count": 843.0,
     "suppression_marker": null
   },
   {
@@ -13523,7 +13523,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 178.0,
+    "count": 177.0,
     "suppression_marker": null
   },
   {
@@ -13541,7 +13541,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 133.0,
+    "count": 135.0,
     "suppression_marker": null
   },
   {
@@ -13568,7 +13568,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 77.0,
+    "count": 78.0,
     "suppression_marker": null
   },
   {
@@ -13631,7 +13631,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 64.0,
+    "count": 63.0,
     "suppression_marker": null
   },
   {
@@ -13730,7 +13730,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 61.0,
+    "count": 62.0,
     "suppression_marker": null
   },
   {
@@ -13793,7 +13793,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 12.0,
+    "count": 13.0,
     "suppression_marker": null
   },
   {
@@ -13937,8 +13937,8 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_permanently_housed",
-    "count": 0.0,
-    "suppression_marker": null
+    "count": null,
+    "suppression_marker": "*"
   },
   {
     "quarter": "2021-01-01",
@@ -18923,7 +18923,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 421.0,
+    "count": 422.0,
     "suppression_marker": null
   },
   {
@@ -18941,7 +18941,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 156.0,
+    "count": 155.0,
     "suppression_marker": null
   },
   {
@@ -19049,7 +19049,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 271.0,
+    "count": 272.0,
     "suppression_marker": null
   },
   {
@@ -19121,7 +19121,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 98.0,
+    "count": 97.0,
     "suppression_marker": null
   },
   {
@@ -19130,7 +19130,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 272.0,
+    "count": 271.0,
     "suppression_marker": null
   },
   {
@@ -19166,7 +19166,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 31.0,
+    "count": 30.0,
     "suppression_marker": null
   },
   {
@@ -19175,7 +19175,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 147.0,
+    "count": 146.0,
     "suppression_marker": null
   },
   {
@@ -19580,7 +19580,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 619.0,
+    "count": 618.0,
     "suppression_marker": null
   },
   {
@@ -19625,7 +19625,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 430.0,
+    "count": 429.0,
     "suppression_marker": null
   },
   {
@@ -19823,7 +19823,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 214.0,
+    "count": 215.0,
     "suppression_marker": null
   },
   {
@@ -19841,7 +19841,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 134.0,
+    "count": 133.0,
     "suppression_marker": null
   },
   {
@@ -19949,7 +19949,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 133.0,
+    "count": 134.0,
     "suppression_marker": null
   },
   {
@@ -20021,7 +20021,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 85.0,
+    "count": 84.0,
     "suppression_marker": null
   },
   {
@@ -20525,7 +20525,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 971.0,
+    "count": 970.0,
     "suppression_marker": null
   },
   {
@@ -20552,7 +20552,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 473.0,
+    "count": 474.0,
     "suppression_marker": null
   },
   {
@@ -20570,7 +20570,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 256.0,
+    "count": 257.0,
     "suppression_marker": null
   },
   {
@@ -20588,7 +20588,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 610.0,
+    "count": 609.0,
     "suppression_marker": null
   },
   {
@@ -20705,7 +20705,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 237.0,
+    "count": 236.0,
     "suppression_marker": null
   },
   {
@@ -20714,7 +20714,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 150.0,
+    "count": 149.0,
     "suppression_marker": null
   },
   {
@@ -20750,7 +20750,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 137.0,
+    "count": 136.0,
     "suppression_marker": null
   },
   {
@@ -20813,7 +20813,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 91.0,
+    "count": 90.0,
     "suppression_marker": null
   },
   {
@@ -21155,7 +21155,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 607.0,
+    "count": 606.0,
     "suppression_marker": null
   },
   {
@@ -21164,7 +21164,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 441.0,
+    "count": 440.0,
     "suppression_marker": null
   },
   {
@@ -21200,7 +21200,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 398.0,
+    "count": 397.0,
     "suppression_marker": null
   },
   {
@@ -21263,7 +21263,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 304.0,
+    "count": 303.0,
     "suppression_marker": null
   },
   {
@@ -21425,7 +21425,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 571.0,
+    "count": 570.0,
     "suppression_marker": null
   },
   {
@@ -21452,7 +21452,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 303.0,
+    "count": 304.0,
     "suppression_marker": null
   },
   {
@@ -21470,7 +21470,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 160.0,
+    "count": 161.0,
     "suppression_marker": null
   },
   {
@@ -21488,7 +21488,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 374.0,
+    "count": 373.0,
     "suppression_marker": null
   },
   {
@@ -22055,7 +22055,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1684.0,
+    "count": 1683.0,
     "suppression_marker": null
   },
   {
@@ -22064,7 +22064,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 971.0,
+    "count": 970.0,
     "suppression_marker": null
   },
   {
@@ -22082,7 +22082,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 76.0,
+    "count": 77.0,
     "suppression_marker": null
   },
   {
@@ -22091,7 +22091,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 163.0,
+    "count": 162.0,
     "suppression_marker": null
   },
   {
@@ -22100,7 +22100,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 1027.0,
+    "count": 1026.0,
     "suppression_marker": null
   },
   {
@@ -22163,7 +22163,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 594.0,
+    "count": 593.0,
     "suppression_marker": null
   },
   {
@@ -22235,7 +22235,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_still_active",
-    "count": 53.0,
+    "count": 54.0,
     "suppression_marker": null
   },
   {
@@ -22271,7 +22271,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 99.0,
+    "count": 98.0,
     "suppression_marker": null
   },
   {
@@ -22280,7 +22280,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 262.0,
+    "count": 261.0,
     "suppression_marker": null
   },
   {
@@ -22289,7 +22289,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 137.0,
+    "count": 136.0,
     "suppression_marker": null
   },
   {
@@ -22325,7 +22325,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 150.0,
+    "count": 149.0,
     "suppression_marker": null
   },
   {
@@ -22388,7 +22388,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 73.0,
+    "count": 72.0,
     "suppression_marker": null
   },
   {
@@ -22739,7 +22739,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 402.0,
+    "count": 401.0,
     "suppression_marker": null
   },
   {
@@ -22748,7 +22748,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 114.0,
+    "count": 115.0,
     "suppression_marker": null
   },
   {
@@ -22838,7 +22838,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 287.0,
+    "count": 286.0,
     "suppression_marker": null
   },
   {
@@ -22874,7 +22874,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 70.0,
+    "count": 71.0,
     "suppression_marker": null
   },
   {
@@ -22955,7 +22955,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1001.0,
+    "count": 1000.0,
     "suppression_marker": null
   },
   {
@@ -22964,7 +22964,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 572.0,
+    "count": 571.0,
     "suppression_marker": null
   },
   {
@@ -23000,7 +23000,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 633.0,
+    "count": 632.0,
     "suppression_marker": null
   },
   {
@@ -23063,7 +23063,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 375.0,
+    "count": 374.0,
     "suppression_marker": null
   },
   {
@@ -23432,7 +23432,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 42.0,
+    "count": 43.0,
     "suppression_marker": null
   },
   {
@@ -23441,7 +23441,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 25.0,
+    "count": 24.0,
     "suppression_marker": null
   },
   {
@@ -23585,7 +23585,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_still_active",
-    "count": 29.0,
+    "count": 30.0,
     "suppression_marker": null
   },
   {
@@ -23621,7 +23621,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 16.0,
+    "count": 15.0,
     "suppression_marker": null
   },
   {
@@ -23639,7 +23639,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 1027.0,
+    "count": 1026.0,
     "suppression_marker": null
   },
   {
@@ -23648,7 +23648,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 485.0,
+    "count": 486.0,
     "suppression_marker": null
   },
   {
@@ -23675,7 +23675,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 1005.0,
+    "count": 1004.0,
     "suppression_marker": null
   },
   {
@@ -23702,7 +23702,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 555.0,
+    "count": 556.0,
     "suppression_marker": null
   },
   {
@@ -23738,7 +23738,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 614.0,
+    "count": 613.0,
     "suppression_marker": null
   },
   {
@@ -23756,7 +23756,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 170.0,
+    "count": 171.0,
     "suppression_marker": null
   },
   {
@@ -23855,7 +23855,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 264.0,
+    "count": 262.0,
     "suppression_marker": null
   },
   {
@@ -23864,7 +23864,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 151.0,
+    "count": 150.0,
     "suppression_marker": null
   },
   {
@@ -23873,7 +23873,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 68.0,
+    "count": 67.0,
     "suppression_marker": null
   },
   {
@@ -23900,7 +23900,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 127.0,
+    "count": 126.0,
     "suppression_marker": null
   },
   {
@@ -23963,7 +23963,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 76.0,
+    "count": 75.0,
     "suppression_marker": null
   },
   {
@@ -24539,7 +24539,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 635.0,
+    "count": 634.0,
     "suppression_marker": null
   },
   {
@@ -24548,7 +24548,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 234.0,
+    "count": 235.0,
     "suppression_marker": null
   },
   {
@@ -24575,7 +24575,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 631.0,
+    "count": 630.0,
     "suppression_marker": null
   },
   {
@@ -24602,7 +24602,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 345.0,
+    "count": 346.0,
     "suppression_marker": null
   },
   {
@@ -24638,7 +24638,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 403.0,
+    "count": 402.0,
     "suppression_marker": null
   },
   {
@@ -24656,7 +24656,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 90.0,
+    "count": 91.0,
     "suppression_marker": null
   },
   {
@@ -24980,7 +24980,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 699.0,
+    "count": 701.0,
     "suppression_marker": null
   },
   {
@@ -24998,7 +24998,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 237.0,
+    "count": 239.0,
     "suppression_marker": null
   },
   {
@@ -25025,7 +25025,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 359.0,
+    "count": 361.0,
     "suppression_marker": null
   },
   {
@@ -25124,7 +25124,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 114.0,
+    "count": 116.0,
     "suppression_marker": null
   },
   {
@@ -25205,7 +25205,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1868.0,
+    "count": 1866.0,
     "suppression_marker": null
   },
   {
@@ -25214,7 +25214,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 1005.0,
+    "count": 1004.0,
     "suppression_marker": null
   },
   {
@@ -25223,7 +25223,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 551.0,
+    "count": 550.0,
     "suppression_marker": null
   },
   {
@@ -25250,7 +25250,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 1089.0,
+    "count": 1087.0,
     "suppression_marker": null
   },
   {
@@ -25313,7 +25313,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 637.0,
+    "count": 636.0,
     "suppression_marker": null
   },
   {
@@ -25349,7 +25349,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 294.0,
+    "count": 293.0,
     "suppression_marker": null
   },
   {
@@ -25430,7 +25430,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 245.0,
+    "count": 244.0,
     "suppression_marker": null
   },
   {
@@ -25439,7 +25439,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 119.0,
+    "count": 118.0,
     "suppression_marker": null
   },
   {
@@ -25475,7 +25475,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 136.0,
+    "count": 135.0,
     "suppression_marker": null
   },
   {
@@ -25538,7 +25538,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 66.0,
+    "count": 65.0,
     "suppression_marker": null
   },
   {
@@ -25925,7 +25925,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 420.0,
+    "count": 421.0,
     "suppression_marker": null
   },
   {
@@ -25952,7 +25952,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 169.0,
+    "count": 168.0,
     "suppression_marker": null
   },
   {
@@ -25970,7 +25970,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 88.0,
+    "count": 87.0,
     "suppression_marker": null
   },
   {
@@ -25988,7 +25988,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 290.0,
+    "count": 291.0,
     "suppression_marker": null
   },
   {
@@ -26105,7 +26105,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1107.0,
+    "count": 1105.0,
     "suppression_marker": null
   },
   {
@@ -26114,7 +26114,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 633.0,
+    "count": 632.0,
     "suppression_marker": null
   },
   {
@@ -26123,7 +26123,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 258.0,
+    "count": 257.0,
     "suppression_marker": null
   },
   {
@@ -26150,7 +26150,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 634.0,
+    "count": 632.0,
     "suppression_marker": null
   },
   {
@@ -26213,7 +26213,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 387.0,
+    "count": 386.0,
     "suppression_marker": null
   },
   {
@@ -26249,7 +26249,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 128.0,
+    "count": 127.0,
     "suppression_marker": null
   },
   {
@@ -26555,7 +26555,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 733.0,
+    "count": 735.0,
     "suppression_marker": null
   },
   {
@@ -26564,7 +26564,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 361.0,
+    "count": 363.0,
     "suppression_marker": null
   },
   {
@@ -26627,7 +26627,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 177.0,
+    "count": 179.0,
     "suppression_marker": null
   },
   {
@@ -26645,7 +26645,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 60.0,
+    "count": 62.0,
     "suppression_marker": null
   },
   {
@@ -26780,7 +26780,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1849.0,
+    "count": 1851.0,
     "suppression_marker": null
   },
   {
@@ -26789,7 +26789,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 1089.0,
+    "count": 1087.0,
     "suppression_marker": null
   },
   {
@@ -26798,7 +26798,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 474.0,
+    "count": 476.0,
     "suppression_marker": null
   },
   {
@@ -26807,7 +26807,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 119.0,
+    "count": 120.0,
     "suppression_marker": null
   },
   {
@@ -26816,7 +26816,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 167.0,
+    "count": 168.0,
     "suppression_marker": null
   },
   {
@@ -26825,7 +26825,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 1006.0,
+    "count": 1010.0,
     "suppression_marker": null
   },
   {
@@ -26852,7 +26852,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 618.0,
+    "count": 616.0,
     "suppression_marker": null
   },
   {
@@ -26870,7 +26870,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 322.0,
+    "count": 320.0,
     "suppression_marker": null
   },
   {
@@ -26924,7 +26924,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 251.0,
+    "count": 253.0,
     "suppression_marker": null
   },
   {
@@ -26960,7 +26960,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_still_active",
-    "count": 43.0,
+    "count": 44.0,
     "suppression_marker": null
   },
   {
@@ -26996,7 +26996,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 86.0,
+    "count": 87.0,
     "suppression_marker": null
   },
   {
@@ -27014,7 +27014,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 137.0,
+    "count": 136.0,
     "suppression_marker": null
   },
   {
@@ -27023,7 +27023,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 84.0,
+    "count": 85.0,
     "suppression_marker": null
   },
   {
@@ -27050,7 +27050,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 152.0,
+    "count": 153.0,
     "suppression_marker": null
   },
   {
@@ -27077,7 +27077,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 75.0,
+    "count": 74.0,
     "suppression_marker": null
   },
   {
@@ -27095,7 +27095,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 42.0,
+    "count": 41.0,
     "suppression_marker": null
   },
   {
@@ -27149,7 +27149,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 57.0,
+    "count": 58.0,
     "suppression_marker": null
   },
   {
@@ -27455,7 +27455,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 617.0,
+    "count": 618.0,
     "suppression_marker": null
   },
   {
@@ -27464,7 +27464,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 425.0,
+    "count": 426.0,
     "suppression_marker": null
   },
   {
@@ -27500,7 +27500,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 387.0,
+    "count": 388.0,
     "suppression_marker": null
   },
   {
@@ -27563,7 +27563,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 284.0,
+    "count": 285.0,
     "suppression_marker": null
   },
   {
@@ -27680,7 +27680,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1064.0,
+    "count": 1066.0,
     "suppression_marker": null
   },
   {
@@ -27689,7 +27689,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 636.0,
+    "count": 634.0,
     "suppression_marker": null
   },
   {
@@ -27698,7 +27698,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 237.0,
+    "count": 239.0,
     "suppression_marker": null
   },
   {
@@ -27707,7 +27707,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 53.0,
+    "count": 54.0,
     "suppression_marker": null
   },
   {
@@ -27716,7 +27716,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 138.0,
+    "count": 139.0,
     "suppression_marker": null
   },
   {
@@ -27725,7 +27725,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 609.0,
+    "count": 613.0,
     "suppression_marker": null
   },
   {
@@ -27752,7 +27752,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 369.0,
+    "count": 367.0,
     "suppression_marker": null
   },
   {
@@ -27770,7 +27770,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 199.0,
+    "count": 197.0,
     "suppression_marker": null
   },
   {
@@ -27824,7 +27824,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 137.0,
+    "count": 139.0,
     "suppression_marker": null
   },
   {
@@ -27896,7 +27896,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 67.0,
+    "count": 68.0,
     "suppression_marker": null
   },
   {
@@ -28355,7 +28355,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1787.0,
+    "count": 1791.0,
     "suppression_marker": null
   },
   {
@@ -28364,7 +28364,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 1006.0,
+    "count": 1010.0,
     "suppression_marker": null
   },
   {
@@ -28400,7 +28400,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 967.0,
+    "count": 968.0,
     "suppression_marker": null
   },
   {
@@ -28418,7 +28418,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 222.0,
+    "count": 223.0,
     "suppression_marker": null
   },
   {
@@ -28427,7 +28427,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 598.0,
+    "count": 600.0,
     "suppression_marker": null
   },
   {
@@ -28445,7 +28445,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 281.0,
+    "count": 283.0,
     "suppression_marker": null
   },
   {
@@ -28454,7 +28454,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 164.0,
+    "count": 165.0,
     "suppression_marker": null
   },
   {
@@ -28463,7 +28463,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 561.0,
+    "count": 562.0,
     "suppression_marker": null
   },
   {
@@ -28580,7 +28580,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 241.0,
+    "count": 242.0,
     "suppression_marker": null
   },
   {
@@ -28589,7 +28589,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 152.0,
+    "count": 153.0,
     "suppression_marker": null
   },
   {
@@ -29030,7 +29030,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 602.0,
+    "count": 603.0,
     "suppression_marker": null
   },
   {
@@ -29039,7 +29039,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 400.0,
+    "count": 401.0,
     "suppression_marker": null
   },
   {
@@ -29075,7 +29075,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 370.0,
+    "count": 371.0,
     "suppression_marker": null
   },
   {
@@ -29138,7 +29138,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 260.0,
+    "count": 261.0,
     "suppression_marker": null
   },
   {
@@ -29255,7 +29255,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1064.0,
+    "count": 1068.0,
     "suppression_marker": null
   },
   {
@@ -29264,7 +29264,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 611.0,
+    "count": 615.0,
     "suppression_marker": null
   },
   {
@@ -29300,7 +29300,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 612.0,
+    "count": 613.0,
     "suppression_marker": null
   },
   {
@@ -29318,7 +29318,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 83.0,
+    "count": 84.0,
     "suppression_marker": null
   },
   {
@@ -29327,7 +29327,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 369.0,
+    "count": 371.0,
     "suppression_marker": null
   },
   {
@@ -29345,7 +29345,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 187.0,
+    "count": 189.0,
     "suppression_marker": null
   },
   {
@@ -29354,7 +29354,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 62.0,
+    "count": 63.0,
     "suppression_marker": null
   },
   {
@@ -29363,7 +29363,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 362.0,
+    "count": 363.0,
     "suppression_marker": null
   },
   {
@@ -29939,7 +29939,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 967.0,
+    "count": 968.0,
     "suppression_marker": null
   },
   {
@@ -29966,7 +29966,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 208.0,
+    "count": 207.0,
     "suppression_marker": null
   },
   {
@@ -30020,7 +30020,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 308.0,
+    "count": 309.0,
     "suppression_marker": null
   },
   {
@@ -30128,7 +30128,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_inactive",
-    "count": 99.0,
+    "count": 98.0,
     "suppression_marker": null
   },
   {
@@ -30155,7 +30155,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 227.0,
+    "count": 225.0,
     "suppression_marker": null
   },
   {
@@ -30173,7 +30173,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 59.0,
+    "count": 58.0,
     "suppression_marker": null
   },
   {
@@ -30191,7 +30191,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 20.0,
+    "count": 19.0,
     "suppression_marker": null
   },
   {
@@ -30227,7 +30227,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 78.0,
+    "count": 76.0,
     "suppression_marker": null
   },
   {
@@ -30281,7 +30281,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 29.0,
+    "count": 28.0,
     "suppression_marker": null
   },
   {
@@ -30605,7 +30605,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 580.0,
+    "count": 581.0,
     "suppression_marker": null
   },
   {
@@ -30614,7 +30614,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 378.0,
+    "count": 379.0,
     "suppression_marker": null
   },
   {
@@ -30650,7 +30650,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 310.0,
+    "count": 311.0,
     "suppression_marker": null
   },
   {
@@ -30713,7 +30713,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 206.0,
+    "count": 207.0,
     "suppression_marker": null
   },
   {
@@ -30830,7 +30830,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1031.0,
+    "count": 1029.0,
     "suppression_marker": null
   },
   {
@@ -30839,7 +30839,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 613.0,
+    "count": 614.0,
     "suppression_marker": null
   },
   {
@@ -30848,7 +30848,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 230.0,
+    "count": 228.0,
     "suppression_marker": null
   },
   {
@@ -30866,7 +30866,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 147.0,
+    "count": 146.0,
     "suppression_marker": null
   },
   {
@@ -30902,7 +30902,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 424.0,
+    "count": 422.0,
     "suppression_marker": null
   },
   {
@@ -30920,7 +30920,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 222.0,
+    "count": 223.0,
     "suppression_marker": null
   },
   {
@@ -30956,7 +30956,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 117.0,
+    "count": 115.0,
     "suppression_marker": null
   },
   {
@@ -31280,7 +31280,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 697.0,
+    "count": 700.0,
     "suppression_marker": null
   },
   {
@@ -31298,7 +31298,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 240.0,
+    "count": 243.0,
     "suppression_marker": null
   },
   {
@@ -31352,7 +31352,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 249.0,
+    "count": 252.0,
     "suppression_marker": null
   },
   {
@@ -31406,7 +31406,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 109.0,
+    "count": 112.0,
     "suppression_marker": null
   },
   {
@@ -31505,7 +31505,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1637.0,
+    "count": 1636.0,
     "suppression_marker": null
   },
   {
@@ -31541,7 +31541,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 235.0,
+    "count": 234.0,
     "suppression_marker": null
   },
   {
@@ -31550,7 +31550,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 809.0,
+    "count": 808.0,
     "suppression_marker": null
   },
   {
@@ -31721,7 +31721,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 117.0,
+    "count": 116.0,
     "suppression_marker": null
   },
   {
@@ -31730,7 +31730,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 216.0,
+    "count": 215.0,
     "suppression_marker": null
   },
   {
@@ -31766,7 +31766,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 28.0,
+    "count": 27.0,
     "suppression_marker": null
   },
   {
@@ -31775,7 +31775,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 115.0,
+    "count": 114.0,
     "suppression_marker": null
   },
   {
@@ -32189,7 +32189,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 320.0,
+    "count": 321.0,
     "suppression_marker": null
   },
   {
@@ -32216,7 +32216,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 128.0,
+    "count": 127.0,
     "suppression_marker": null
   },
   {
@@ -32288,7 +32288,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 205.0,
+    "count": 206.0,
     "suppression_marker": null
   },
   {
@@ -32396,7 +32396,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 73.0,
+    "count": 72.0,
     "suppression_marker": null
   },
   {
@@ -32405,7 +32405,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 961.0,
+    "count": 960.0,
     "suppression_marker": null
   },
   {
@@ -32441,7 +32441,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 186.0,
+    "count": 185.0,
     "suppression_marker": null
   },
   {
@@ -32450,7 +32450,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 503.0,
+    "count": 502.0,
     "suppression_marker": null
   },
   {
@@ -32621,7 +32621,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 101.0,
+    "count": 100.0,
     "suppression_marker": null
   },
   {
@@ -32855,7 +32855,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 660.0,
+    "count": 661.0,
     "suppression_marker": null
   },
   {
@@ -32873,7 +32873,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 251.0,
+    "count": 252.0,
     "suppression_marker": null
   },
   {
@@ -32927,7 +32927,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 267.0,
+    "count": 268.0,
     "suppression_marker": null
   },
   {
@@ -32981,7 +32981,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 112.0,
+    "count": 113.0,
     "suppression_marker": null
   },
   {
@@ -33089,7 +33089,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 809.0,
+    "count": 808.0,
     "suppression_marker": null
   },
   {
@@ -33107,7 +33107,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 96.0,
+    "count": 97.0,
     "suppression_marker": null
   },
   {
@@ -33170,7 +33170,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 225.0,
+    "count": 224.0,
     "suppression_marker": null
   },
   {
@@ -33242,7 +33242,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_inactive",
-    "count": 31.0,
+    "count": 32.0,
     "suppression_marker": null
   },
   {
@@ -33305,7 +33305,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 201.0,
+    "count": 200.0,
     "suppression_marker": null
   },
   {
@@ -33314,7 +33314,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 114.0,
+    "count": 113.0,
     "suppression_marker": null
   },
   {
@@ -33350,7 +33350,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 120.0,
+    "count": 119.0,
     "suppression_marker": null
   },
   {
@@ -33413,7 +33413,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 68.0,
+    "count": 67.0,
     "suppression_marker": null
   },
   {
@@ -33989,7 +33989,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 507.0,
+    "count": 506.0,
     "suppression_marker": null
   },
   {
@@ -34007,7 +34007,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 46.0,
+    "count": 47.0,
     "suppression_marker": null
   },
   {
@@ -34070,7 +34070,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 160.0,
+    "count": 159.0,
     "suppression_marker": null
   },
   {
@@ -34655,7 +34655,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1682.0,
+    "count": 1684.0,
     "suppression_marker": null
   },
   {
@@ -34682,7 +34682,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 93.0,
+    "count": 96.0,
     "suppression_marker": null
   },
   {
@@ -34691,7 +34691,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 222.0,
+    "count": 221.0,
     "suppression_marker": null
   },
   {
@@ -34700,7 +34700,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 878.0,
+    "count": 877.0,
     "suppression_marker": null
   },
   {
@@ -34727,7 +34727,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 640.0,
+    "count": 643.0,
     "suppression_marker": null
   },
   {
@@ -34745,7 +34745,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 283.0,
+    "count": 282.0,
     "suppression_marker": null
   },
   {
@@ -34763,7 +34763,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 474.0,
+    "count": 475.0,
     "suppression_marker": null
   },
   {
@@ -34781,7 +34781,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 219.0,
+    "count": 220.0,
     "suppression_marker": null
   },
   {
@@ -34799,7 +34799,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 253.0,
+    "count": 252.0,
     "suppression_marker": null
   },
   {
@@ -34817,7 +34817,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_inactive",
-    "count": 35.0,
+    "count": 38.0,
     "suppression_marker": null
   },
   {
@@ -34871,7 +34871,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 104.0,
+    "count": 103.0,
     "suppression_marker": null
   },
   {
@@ -34880,7 +34880,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 217.0,
+    "count": 216.0,
     "suppression_marker": null
   },
   {
@@ -34889,7 +34889,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 120.0,
+    "count": 119.0,
     "suppression_marker": null
   },
   {
@@ -34952,7 +34952,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 78.0,
+    "count": 77.0,
     "suppression_marker": null
   },
   {
@@ -34970,7 +34970,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 42.0,
+    "count": 41.0,
     "suppression_marker": null
   },
   {
@@ -35330,7 +35330,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 594.0,
+    "count": 595.0,
     "suppression_marker": null
   },
   {
@@ -35348,7 +35348,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 95.0,
+    "count": 94.0,
     "suppression_marker": null
   },
   {
@@ -35357,7 +35357,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 19.0,
+    "count": 22.0,
     "suppression_marker": null
   },
   {
@@ -35366,7 +35366,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 118.0,
+    "count": 117.0,
     "suppression_marker": null
   },
   {
@@ -35375,7 +35375,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 354.0,
+    "count": 353.0,
     "suppression_marker": null
   },
   {
@@ -35402,7 +35402,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 195.0,
+    "count": 197.0,
     "suppression_marker": null
   },
   {
@@ -35420,7 +35420,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 103.0,
+    "count": 102.0,
     "suppression_marker": null
   },
   {
@@ -35438,7 +35438,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 226.0,
+    "count": 227.0,
     "suppression_marker": null
   },
   {
@@ -35492,8 +35492,8 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_inactive",
-    "count": null,
-    "suppression_marker": "*"
+    "count": 13.0,
+    "suppression_marker": null
   },
   {
     "quarter": "2024-07-01",
@@ -35546,7 +35546,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 64.0,
+    "count": 63.0,
     "suppression_marker": null
   },
   {
@@ -35555,7 +35555,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 988.0,
+    "count": 990.0,
     "suppression_marker": null
   },
   {
@@ -35582,7 +35582,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 44.0,
+    "count": 47.0,
     "suppression_marker": null
   },
   {
@@ -35591,7 +35591,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 179.0,
+    "count": 178.0,
     "suppression_marker": null
   },
   {
@@ -35600,7 +35600,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 524.0,
+    "count": 523.0,
     "suppression_marker": null
   },
   {
@@ -35627,7 +35627,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 389.0,
+    "count": 392.0,
     "suppression_marker": null
   },
   {
@@ -35645,7 +35645,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 184.0,
+    "count": 183.0,
     "suppression_marker": null
   },
   {
@@ -35663,7 +35663,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 289.0,
+    "count": 290.0,
     "suppression_marker": null
   },
   {
@@ -35699,7 +35699,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 126.0,
+    "count": 125.0,
     "suppression_marker": null
   },
   {
@@ -36230,7 +36230,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1578.0,
+    "count": 1579.0,
     "suppression_marker": null
   },
   {
@@ -36239,7 +36239,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 878.0,
+    "count": 877.0,
     "suppression_marker": null
   },
   {
@@ -36257,7 +36257,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 108.0,
+    "count": 109.0,
     "suppression_marker": null
   },
   {
@@ -36266,7 +36266,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 189.0,
+    "count": 190.0,
     "suppression_marker": null
   },
   {
@@ -36275,7 +36275,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 782.0,
+    "count": 781.0,
     "suppression_marker": null
   },
   {
@@ -36293,7 +36293,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 212.0,
+    "count": 213.0,
     "suppression_marker": null
   },
   {
@@ -36302,7 +36302,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 584.0,
+    "count": 585.0,
     "suppression_marker": null
   },
   {
@@ -36338,7 +36338,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 463.0,
+    "count": 462.0,
     "suppression_marker": null
   },
   {
@@ -36392,7 +36392,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_inactive",
-    "count": 37.0,
+    "count": 38.0,
     "suppression_marker": null
   },
   {
@@ -36437,7 +36437,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_permanently_housed",
-    "count": 13.0,
+    "count": 14.0,
     "suppression_marker": null
   },
   {
@@ -36914,7 +36914,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 359.0,
+    "count": 358.0,
     "suppression_marker": null
   },
   {
@@ -36941,7 +36941,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 103.0,
+    "count": 104.0,
     "suppression_marker": null
   },
   {
@@ -36950,7 +36950,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 332.0,
+    "count": 331.0,
     "suppression_marker": null
   },
   {
@@ -36968,7 +36968,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 62.0,
+    "count": 63.0,
     "suppression_marker": null
   },
   {
@@ -37013,7 +37013,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 215.0,
+    "count": 214.0,
     "suppression_marker": null
   },
   {
@@ -37130,7 +37130,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 933.0,
+    "count": 934.0,
     "suppression_marker": null
   },
   {
@@ -37139,7 +37139,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 526.0,
+    "count": 525.0,
     "suppression_marker": null
   },
   {
@@ -37157,7 +37157,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 55.0,
+    "count": 56.0,
     "suppression_marker": null
   },
   {
@@ -37166,7 +37166,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 152.0,
+    "count": 153.0,
     "suppression_marker": null
   },
   {
@@ -37175,7 +37175,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 485.0,
+    "count": 484.0,
     "suppression_marker": null
   },
   {
@@ -37193,7 +37193,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 95.0,
+    "count": 96.0,
     "suppression_marker": null
   },
   {
@@ -37202,7 +37202,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 353.0,
+    "count": 354.0,
     "suppression_marker": null
   },
   {
@@ -37238,7 +37238,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 291.0,
+    "count": 290.0,
     "suppression_marker": null
   },
   {
@@ -37292,7 +37292,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_inactive",
-    "count": 25.0,
+    "count": 26.0,
     "suppression_marker": null
   },
   {
@@ -37805,7 +37805,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1520.0,
+    "count": 1517.0,
     "suppression_marker": null
   },
   {
@@ -37814,7 +37814,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 782.0,
+    "count": 781.0,
     "suppression_marker": null
   },
   {
@@ -37823,7 +37823,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 424.0,
+    "count": 423.0,
     "suppression_marker": null
   },
   {
@@ -37832,7 +37832,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 74.0,
+    "count": 75.0,
     "suppression_marker": null
   },
   {
@@ -37841,7 +37841,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 240.0,
+    "count": 238.0,
     "suppression_marker": null
   },
   {
@@ -37850,7 +37850,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 841.0,
+    "count": 838.0,
     "suppression_marker": null
   },
   {
@@ -37868,7 +37868,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 171.0,
+    "count": 172.0,
     "suppression_marker": null
   },
   {
@@ -37877,7 +37877,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 508.0,
+    "count": 507.0,
     "suppression_marker": null
   },
   {
@@ -37895,7 +37895,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 207.0,
+    "count": 206.0,
     "suppression_marker": null
   },
   {
@@ -37949,7 +37949,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 206.0,
+    "count": 205.0,
     "suppression_marker": null
   },
   {
@@ -38021,7 +38021,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 126.0,
+    "count": 124.0,
     "suppression_marker": null
   },
   {
@@ -38030,7 +38030,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 186.0,
+    "count": 185.0,
     "suppression_marker": null
   },
   {
@@ -38075,7 +38075,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 99.0,
+    "count": 98.0,
     "suppression_marker": null
   },
   {
@@ -38480,7 +38480,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 608.0,
+    "count": 605.0,
     "suppression_marker": null
   },
   {
@@ -38489,7 +38489,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 338.0,
+    "count": 337.0,
     "suppression_marker": null
   },
   {
@@ -38516,7 +38516,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 131.0,
+    "count": 129.0,
     "suppression_marker": null
   },
   {
@@ -38525,7 +38525,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 395.0,
+    "count": 393.0,
     "suppression_marker": null
   },
   {
@@ -38552,7 +38552,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 167.0,
+    "count": 166.0,
     "suppression_marker": null
   },
   {
@@ -38570,7 +38570,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 77.0,
+    "count": 76.0,
     "suppression_marker": null
   },
   {
@@ -38696,7 +38696,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 83.0,
+    "count": 81.0,
     "suppression_marker": null
   },
   {
@@ -38705,7 +38705,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 956.0,
+    "count": 954.0,
     "suppression_marker": null
   },
   {
@@ -38714,7 +38714,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 485.0,
+    "count": 484.0,
     "suppression_marker": null
   },
   {
@@ -38723,7 +38723,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 242.0,
+    "count": 241.0,
     "suppression_marker": null
   },
   {
@@ -38732,7 +38732,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 45.0,
+    "count": 46.0,
     "suppression_marker": null
   },
   {
@@ -38741,7 +38741,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 184.0,
+    "count": 183.0,
     "suppression_marker": null
   },
   {
@@ -38750,7 +38750,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 534.0,
+    "count": 533.0,
     "suppression_marker": null
   },
   {
@@ -38768,7 +38768,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 67.0,
+    "count": 68.0,
     "suppression_marker": null
   },
   {
@@ -38777,7 +38777,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 355.0,
+    "count": 353.0,
     "suppression_marker": null
   },
   {
@@ -38795,7 +38795,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 142.0,
+    "count": 141.0,
     "suppression_marker": null
   },
   {
@@ -38831,7 +38831,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 121.0,
+    "count": 120.0,
     "suppression_marker": null
   },
   {
@@ -38921,7 +38921,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 109.0,
+    "count": 108.0,
     "suppression_marker": null
   },
   {
@@ -39155,7 +39155,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 549.0,
+    "count": 548.0,
     "suppression_marker": null
   },
   {
@@ -39191,7 +39191,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 55.0,
+    "count": 54.0,
     "suppression_marker": null
   },
   {
@@ -39200,7 +39200,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 299.0,
+    "count": 297.0,
     "suppression_marker": null
   },
   {
@@ -39227,7 +39227,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 148.0,
+    "count": 149.0,
     "suppression_marker": null
   },
   {
@@ -39281,7 +39281,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 53.0,
+    "count": 54.0,
     "suppression_marker": null
   },
   {
@@ -39299,7 +39299,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 91.0,
+    "count": 90.0,
     "suppression_marker": null
   },
   {
@@ -39371,7 +39371,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 16.0,
+    "count": 15.0,
     "suppression_marker": null
   },
   {
@@ -39380,7 +39380,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1526.0,
+    "count": 1523.0,
     "suppression_marker": null
   },
   {
@@ -39389,7 +39389,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 841.0,
+    "count": 838.0,
     "suppression_marker": null
   },
   {
@@ -39398,7 +39398,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 405.0,
+    "count": 404.0,
     "suppression_marker": null
   },
   {
@@ -39416,7 +39416,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 195.0,
+    "count": 196.0,
     "suppression_marker": null
   },
   {
@@ -39425,7 +39425,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 839.0,
+    "count": 836.0,
     "suppression_marker": null
   },
   {
@@ -39488,7 +39488,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 467.0,
+    "count": 464.0,
     "suppression_marker": null
   },
   {
@@ -39506,7 +39506,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 129.0,
+    "count": 128.0,
     "suppression_marker": null
   },
   {
@@ -39578,7 +39578,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_inactive",
-    "count": 80.0,
+    "count": 81.0,
     "suppression_marker": null
   },
   {
@@ -39605,7 +39605,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 192.0,
+    "count": 191.0,
     "suppression_marker": null
   },
   {
@@ -39614,7 +39614,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 100.0,
+    "count": 99.0,
     "suppression_marker": null
   },
   {
@@ -39650,7 +39650,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 92.0,
+    "count": 91.0,
     "suppression_marker": null
   },
   {
@@ -39713,7 +39713,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 46.0,
+    "count": 45.0,
     "suppression_marker": null
   },
   {
@@ -40055,7 +40055,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 614.0,
+    "count": 612.0,
     "suppression_marker": null
   },
   {
@@ -40064,7 +40064,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 402.0,
+    "count": 400.0,
     "suppression_marker": null
   },
   {
@@ -40100,7 +40100,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 357.0,
+    "count": 355.0,
     "suppression_marker": null
   },
   {
@@ -40163,7 +40163,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 242.0,
+    "count": 240.0,
     "suppression_marker": null
   },
   {
@@ -40289,7 +40289,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 536.0,
+    "count": 535.0,
     "suppression_marker": null
   },
   {
@@ -40316,7 +40316,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 160.0,
+    "count": 161.0,
     "suppression_marker": null
   },
   {
@@ -40325,7 +40325,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 518.0,
+    "count": 517.0,
     "suppression_marker": null
   },
   {
@@ -40352,7 +40352,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 334.0,
+    "count": 335.0,
     "suppression_marker": null
   },
   {
@@ -40388,7 +40388,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 290.0,
+    "count": 289.0,
     "suppression_marker": null
   },
   {
@@ -40730,7 +40730,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 574.0,
+    "count": 571.0,
     "suppression_marker": null
   },
   {
@@ -40739,7 +40739,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 302.0,
+    "count": 300.0,
     "suppression_marker": null
   },
   {
@@ -40748,7 +40748,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 190.0,
+    "count": 189.0,
     "suppression_marker": null
   },
   {
@@ -40775,7 +40775,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 314.0,
+    "count": 312.0,
     "suppression_marker": null
   },
   {
@@ -40802,7 +40802,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 162.0,
+    "count": 161.0,
     "suppression_marker": null
   },
   {
@@ -40838,7 +40838,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 174.0,
+    "count": 172.0,
     "suppression_marker": null
   },
   {
@@ -40856,7 +40856,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 55.0,
+    "count": 54.0,
     "suppression_marker": null
   },
   {
@@ -40955,7 +40955,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1496.0,
+    "count": 1494.0,
     "suppression_marker": null
   },
   {
@@ -40964,7 +40964,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 839.0,
+    "count": 836.0,
     "suppression_marker": null
   },
   {
@@ -40973,7 +40973,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 381.0,
+    "count": 382.0,
     "suppression_marker": null
   },
   {
@@ -40982,7 +40982,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 78.0,
+    "count": 79.0,
     "suppression_marker": null
   },
   {
@@ -40991,7 +40991,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 198.0,
+    "count": 197.0,
     "suppression_marker": null
   },
   {
@@ -41000,7 +41000,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 858.0,
+    "count": 857.0,
     "suppression_marker": null
   },
   {
@@ -41018,7 +41018,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 143.0,
+    "count": 142.0,
     "suppression_marker": null
   },
   {
@@ -41045,7 +41045,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 264.0,
+    "count": 263.0,
     "suppression_marker": null
   },
   {
@@ -41054,7 +41054,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 84.0,
+    "count": 83.0,
     "suppression_marker": null
   },
   {
@@ -41063,7 +41063,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 491.0,
+    "count": 490.0,
     "suppression_marker": null
   },
   {
@@ -41099,7 +41099,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 223.0,
+    "count": 224.0,
     "suppression_marker": null
   },
   {
@@ -41117,7 +41117,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_inactive",
-    "count": 36.0,
+    "count": 37.0,
     "suppression_marker": null
   },
   {
@@ -41171,7 +41171,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 114.0,
+    "count": 113.0,
     "suppression_marker": null
   },
   {
@@ -41180,7 +41180,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 171.0,
+    "count": 170.0,
     "suppression_marker": null
   },
   {
@@ -41189,7 +41189,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 94.0,
+    "count": 93.0,
     "suppression_marker": null
   },
   {
@@ -41252,7 +41252,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 49.0,
+    "count": 48.0,
     "suppression_marker": null
   },
   {
@@ -41270,7 +41270,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 29.0,
+    "count": 28.0,
     "suppression_marker": null
   },
   {
@@ -41630,7 +41630,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 583.0,
+    "count": 581.0,
     "suppression_marker": null
   },
   {
@@ -41639,7 +41639,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 361.0,
+    "count": 359.0,
     "suppression_marker": null
   },
   {
@@ -41648,7 +41648,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 88.0,
+    "count": 89.0,
     "suppression_marker": null
   },
   {
@@ -41666,7 +41666,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 114.0,
+    "count": 113.0,
     "suppression_marker": null
   },
   {
@@ -41693,7 +41693,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 39.0,
+    "count": 38.0,
     "suppression_marker": null
   },
   {
@@ -41702,7 +41702,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 160.0,
+    "count": 159.0,
     "suppression_marker": null
   },
   {
@@ -41720,7 +41720,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 93.0,
+    "count": 92.0,
     "suppression_marker": null
   },
   {
@@ -41729,7 +41729,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 33.0,
+    "count": 32.0,
     "suppression_marker": null
   },
   {
@@ -41774,7 +41774,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 62.0,
+    "count": 63.0,
     "suppression_marker": null
   },
   {
@@ -41846,7 +41846,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 72.0,
+    "count": 71.0,
     "suppression_marker": null
   },
   {
@@ -41864,7 +41864,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 519.0,
+    "count": 518.0,
     "suppression_marker": null
   },
   {
@@ -41873,7 +41873,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 209.0,
+    "count": 210.0,
     "suppression_marker": null
   },
   {
@@ -41882,7 +41882,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 41.0,
+    "count": 42.0,
     "suppression_marker": null
   },
   {
@@ -41891,7 +41891,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 161.0,
+    "count": 160.0,
     "suppression_marker": null
   },
   {
@@ -41945,7 +41945,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 182.0,
+    "count": 181.0,
     "suppression_marker": null
   },
   {
@@ -41999,7 +41999,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 132.0,
+    "count": 133.0,
     "suppression_marker": null
   },
   {
@@ -42017,7 +42017,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_inactive",
-    "count": 21.0,
+    "count": 22.0,
     "suppression_marker": null
   },
   {
@@ -42071,7 +42071,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 94.0,
+    "count": 93.0,
     "suppression_marker": null
   },
   {
@@ -42305,7 +42305,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 561.0,
+    "count": 559.0,
     "suppression_marker": null
   },
   {
@@ -42314,7 +42314,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 318.0,
+    "count": 316.0,
     "suppression_marker": null
   },
   {
@@ -42350,7 +42350,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 308.0,
+    "count": 307.0,
     "suppression_marker": null
   },
   {
@@ -42368,7 +42368,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 89.0,
+    "count": 88.0,
     "suppression_marker": null
   },
   {
@@ -42404,7 +42404,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 47.0,
+    "count": 46.0,
     "suppression_marker": null
   },
   {
@@ -42413,7 +42413,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 188.0,
+    "count": 187.0,
     "suppression_marker": null
   },
   {
@@ -42530,7 +42530,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1512.0,
+    "count": 1508.0,
     "suppression_marker": null
   },
   {
@@ -42539,7 +42539,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 858.0,
+    "count": 857.0,
     "suppression_marker": null
   },
   {
@@ -42548,7 +42548,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 397.0,
+    "count": 396.0,
     "suppression_marker": null
   },
   {
@@ -42557,7 +42557,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 83.0,
+    "count": 82.0,
     "suppression_marker": null
   },
   {
@@ -42566,7 +42566,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 174.0,
+    "count": 173.0,
     "suppression_marker": null
   },
   {
@@ -42575,7 +42575,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 859.0,
+    "count": 857.0,
     "suppression_marker": null
   },
   {
@@ -42602,7 +42602,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 456.0,
+    "count": 454.0,
     "suppression_marker": null
   },
   {
@@ -42620,7 +42620,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 242.0,
+    "count": 243.0,
     "suppression_marker": null
   },
   {
@@ -42638,7 +42638,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 489.0,
+    "count": 487.0,
     "suppression_marker": null
   },
   {
@@ -42656,7 +42656,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 120.0,
+    "count": 119.0,
     "suppression_marker": null
   },
   {
@@ -42692,7 +42692,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_inactive",
-    "count": 31.0,
+    "count": 30.0,
     "suppression_marker": null
   },
   {
@@ -42755,7 +42755,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 200.0,
+    "count": 198.0,
     "suppression_marker": null
   },
   {
@@ -42773,7 +42773,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 59.0,
+    "count": 58.0,
     "suppression_marker": null
   },
   {
@@ -42791,7 +42791,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 24.0,
+    "count": 23.0,
     "suppression_marker": null
   },
   {
@@ -42827,7 +42827,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 70.0,
+    "count": 68.0,
     "suppression_marker": null
   },
   {
@@ -43205,7 +43205,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 595.0,
+    "count": 592.0,
     "suppression_marker": null
   },
   {
@@ -43223,7 +43223,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 92.0,
+    "count": 91.0,
     "suppression_marker": null
   },
   {
@@ -43232,7 +43232,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 20.0,
+    "count": 19.0,
     "suppression_marker": null
   },
   {
@@ -43241,7 +43241,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 92.0,
+    "count": 91.0,
     "suppression_marker": null
   },
   {
@@ -43250,7 +43250,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 363.0,
+    "count": 362.0,
     "suppression_marker": null
   },
   {
@@ -43277,7 +43277,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 179.0,
+    "count": 177.0,
     "suppression_marker": null
   },
   {
@@ -43295,7 +43295,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 103.0,
+    "count": 104.0,
     "suppression_marker": null
   },
   {
@@ -43313,7 +43313,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 246.0,
+    "count": 245.0,
     "suppression_marker": null
   },
   {
@@ -43367,8 +43367,8 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_inactive",
-    "count": 11.0,
-    "suppression_marker": null
+    "count": null,
+    "suppression_marker": "*"
   },
   {
     "quarter": "2025-10-01",
@@ -43430,7 +43430,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 951.0,
+    "count": 949.0,
     "suppression_marker": null
   },
   {
@@ -43448,7 +43448,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 217.0,
+    "count": 216.0,
     "suppression_marker": null
   },
   {
@@ -43466,7 +43466,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 142.0,
+    "count": 141.0,
     "suppression_marker": null
   },
   {
@@ -43475,7 +43475,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 543.0,
+    "count": 542.0,
     "suppression_marker": null
   },
   {
@@ -43502,7 +43502,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 334.0,
+    "count": 333.0,
     "suppression_marker": null
   },
   {
@@ -43520,7 +43520,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 176.0,
+    "count": 177.0,
     "suppression_marker": null
   },
   {
@@ -43538,7 +43538,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 310.0,
+    "count": 309.0,
     "suppression_marker": null
   },
   {
@@ -43556,7 +43556,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 78.0,
+    "count": 77.0,
     "suppression_marker": null
   },
   {
@@ -43655,7 +43655,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 52.0,
+    "count": 51.0,
     "suppression_marker": null
   },
   {
@@ -43673,7 +43673,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 15.0,
+    "count": 14.0,
     "suppression_marker": null
   },
   {
@@ -43880,7 +43880,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 545.0,
+    "count": 543.0,
     "suppression_marker": null
   },
   {
@@ -43889,7 +43889,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 309.0,
+    "count": 308.0,
     "suppression_marker": null
   },
   {
@@ -43907,7 +43907,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 33.0,
+    "count": 32.0,
     "suppression_marker": null
   },
   {
@@ -43925,7 +43925,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 307.0,
+    "count": 306.0,
     "suppression_marker": null
   },
   {
@@ -43952,7 +43952,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 118.0,
+    "count": 117.0,
     "suppression_marker": null
   },
   {
@@ -43988,7 +43988,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 176.0,
+    "count": 175.0,
     "suppression_marker": null
   },
   {
@@ -44105,7 +44105,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1522.0,
+    "count": 1523.0,
     "suppression_marker": null
   },
   {
@@ -44114,7 +44114,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 859.0,
+    "count": 857.0,
     "suppression_marker": null
   },
   {
@@ -44123,7 +44123,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 386.0,
+    "count": 388.0,
     "suppression_marker": null
   },
   {
@@ -44132,7 +44132,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 88.0,
+    "count": 89.0,
     "suppression_marker": null
   },
   {
@@ -44150,7 +44150,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 899.0,
+    "count": 900.0,
     "suppression_marker": null
   },
   {
@@ -44168,7 +44168,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 156.0,
+    "count": 155.0,
     "suppression_marker": null
   },
   {
@@ -44177,7 +44177,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 467.0,
+    "count": 468.0,
     "suppression_marker": null
   },
   {
@@ -44204,7 +44204,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 101.0,
+    "count": 100.0,
     "suppression_marker": null
   },
   {
@@ -44213,7 +44213,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 517.0,
+    "count": 516.0,
     "suppression_marker": null
   },
   {
@@ -44231,7 +44231,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 126.0,
+    "count": 127.0,
     "suppression_marker": null
   },
   {
@@ -44249,7 +44249,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 228.0,
+    "count": 229.0,
     "suppression_marker": null
   },
   {
@@ -44285,7 +44285,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_still_active",
-    "count": 45.0,
+    "count": 46.0,
     "suppression_marker": null
   },
   {
@@ -44330,7 +44330,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 192.0,
+    "count": 191.0,
     "suppression_marker": null
   },
   {
@@ -44348,7 +44348,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 49.0,
+    "count": 48.0,
     "suppression_marker": null
   },
   {
@@ -44402,7 +44402,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 55.0,
+    "count": 54.0,
     "suppression_marker": null
   },
   {
@@ -44780,7 +44780,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 620.0,
+    "count": 622.0,
     "suppression_marker": null
   },
   {
@@ -44789,7 +44789,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 377.0,
+    "count": 376.0,
     "suppression_marker": null
   },
   {
@@ -44798,7 +44798,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 113.0,
+    "count": 114.0,
     "suppression_marker": null
   },
   {
@@ -44807,7 +44807,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 26.0,
+    "count": 27.0,
     "suppression_marker": null
   },
   {
@@ -44816,7 +44816,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 104.0,
+    "count": 105.0,
     "suppression_marker": null
   },
   {
@@ -44825,7 +44825,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 385.0,
+    "count": 388.0,
     "suppression_marker": null
   },
   {
@@ -44843,7 +44843,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 46.0,
+    "count": 45.0,
     "suppression_marker": null
   },
   {
@@ -44879,7 +44879,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 35.0,
+    "count": 34.0,
     "suppression_marker": null
   },
   {
@@ -44924,7 +44924,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 64.0,
+    "count": 65.0,
     "suppression_marker": null
   },
   {
@@ -44960,7 +44960,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_still_active",
-    "count": 14.0,
+    "count": 15.0,
     "suppression_marker": null
   },
   {
@@ -44996,7 +44996,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 70.0,
+    "count": 71.0,
     "suppression_marker": null
   },
   {
@@ -45005,7 +45005,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 952.0,
+    "count": 953.0,
     "suppression_marker": null
   },
   {
@@ -45014,7 +45014,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 545.0,
+    "count": 544.0,
     "suppression_marker": null
   },
   {
@@ -45023,7 +45023,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 202.0,
+    "count": 203.0,
     "suppression_marker": null
   },
   {
@@ -45032,7 +45032,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 52.0,
+    "count": 53.0,
     "suppression_marker": null
   },
   {
@@ -45050,7 +45050,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 557.0,
+    "count": 558.0,
     "suppression_marker": null
   },
   {
@@ -45068,7 +45068,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 65.0,
+    "count": 64.0,
     "suppression_marker": null
   },
   {
@@ -45077,7 +45077,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 330.0,
+    "count": 331.0,
     "suppression_marker": null
   },
   {
@@ -45104,7 +45104,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 45.0,
+    "count": 44.0,
     "suppression_marker": null
   },
   {
@@ -45131,7 +45131,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 81.0,
+    "count": 82.0,
     "suppression_marker": null
   },
   {
@@ -45185,7 +45185,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_still_active",
-    "count": 31.0,
+    "count": 32.0,
     "suppression_marker": null
   },
   {
@@ -45455,7 +45455,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 557.0,
+    "count": 559.0,
     "suppression_marker": null
   },
   {
@@ -45464,7 +45464,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 308.0,
+    "count": 307.0,
     "suppression_marker": null
   },
   {
@@ -45473,7 +45473,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 176.0,
+    "count": 179.0,
     "suppression_marker": null
   },
   {
@@ -45500,7 +45500,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 327.0,
+    "count": 328.0,
     "suppression_marker": null
   },
   {
@@ -45527,7 +45527,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 139.0,
+    "count": 140.0,
     "suppression_marker": null
   },
   {
@@ -45563,7 +45563,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 186.0,
+    "count": 185.0,
     "suppression_marker": null
   },
   {
@@ -45581,7 +45581,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 46.0,
+    "count": 47.0,
     "suppression_marker": null
   },
   {
@@ -45599,7 +45599,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 110.0,
+    "count": 112.0,
     "suppression_marker": null
   },
   {
@@ -45680,7 +45680,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1456.0,
+    "count": 1460.0,
     "suppression_marker": null
   },
   {
@@ -45689,7 +45689,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 899.0,
+    "count": 900.0,
     "suppression_marker": null
   },
   {
@@ -45698,7 +45698,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 298.0,
+    "count": 300.0,
     "suppression_marker": null
   },
   {
@@ -45716,7 +45716,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 173.0,
+    "count": 174.0,
     "suppression_marker": null
   },
   {
@@ -45725,7 +45725,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 875.0,
+    "count": 877.0,
     "suppression_marker": null
   },
   {
@@ -45743,7 +45743,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 137.0,
+    "count": 140.0,
     "suppression_marker": null
   },
   {
@@ -45752,7 +45752,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 444.0,
+    "count": 443.0,
     "suppression_marker": null
   },
   {
@@ -45770,7 +45770,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 243.0,
+    "count": 242.0,
     "suppression_marker": null
   },
   {
@@ -45779,7 +45779,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 98.0,
+    "count": 100.0,
     "suppression_marker": null
   },
   {
@@ -45806,7 +45806,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_inactive",
-    "count": 90.0,
+    "count": 89.0,
     "suppression_marker": null
   },
   {
@@ -45815,7 +45815,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_permanently_housed",
-    "count": 20.0,
+    "count": 21.0,
     "suppression_marker": null
   },
   {
@@ -45824,7 +45824,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 188.0,
+    "count": 190.0,
     "suppression_marker": null
   },
   {
@@ -46355,7 +46355,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 599.0,
+    "count": 604.0,
     "suppression_marker": null
   },
   {
@@ -46364,7 +46364,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 388.0,
+    "count": 391.0,
     "suppression_marker": null
   },
   {
@@ -46373,7 +46373,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 97.0,
+    "count": 98.0,
     "suppression_marker": null
   },
   {
@@ -46391,7 +46391,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 91.0,
+    "count": 92.0,
     "suppression_marker": null
   },
   {
@@ -46400,7 +46400,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 371.0,
+    "count": 373.0,
     "suppression_marker": null
   },
   {
@@ -46418,7 +46418,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 35.0,
+    "count": 38.0,
     "suppression_marker": null
   },
   {
@@ -46454,7 +46454,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 28.0,
+    "count": 30.0,
     "suppression_marker": null
   },
   {
@@ -46463,7 +46463,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 254.0,
+    "count": 255.0,
     "suppression_marker": null
   },
   {
@@ -46499,7 +46499,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 57.0,
+    "count": 58.0,
     "suppression_marker": null
   },
   {
@@ -46580,7 +46580,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 919.0,
+    "count": 923.0,
     "suppression_marker": null
   },
   {
@@ -46589,7 +46589,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 557.0,
+    "count": 558.0,
     "suppression_marker": null
   },
   {
@@ -46598,7 +46598,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 181.0,
+    "count": 183.0,
     "suppression_marker": null
   },
   {
@@ -46616,7 +46616,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 144.0,
+    "count": 145.0,
     "suppression_marker": null
   },
   {
@@ -46625,7 +46625,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 550.0,
+    "count": 553.0,
     "suppression_marker": null
   },
   {
@@ -46643,7 +46643,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 57.0,
+    "count": 59.0,
     "suppression_marker": null
   },
   {
@@ -46652,7 +46652,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 312.0,
+    "count": 311.0,
     "suppression_marker": null
   },
   {
@@ -46670,7 +46670,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 174.0,
+    "count": 172.0,
     "suppression_marker": null
   },
   {
@@ -46679,7 +46679,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 40.0,
+    "count": 42.0,
     "suppression_marker": null
   },
   {
@@ -46688,7 +46688,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 343.0,
+    "count": 344.0,
     "suppression_marker": null
   },
   {
@@ -46724,7 +46724,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 111.0,
+    "count": 113.0,
     "suppression_marker": null
   },
   {
@@ -46805,7 +46805,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 52.0,
+    "count": 53.0,
     "suppression_marker": null
   },
   {
@@ -46823,8 +46823,8 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": null,
-    "suppression_marker": "*"
+    "count": 11.0,
+    "suppression_marker": null
   },
   {
     "quarter": "2026-04-01",
@@ -46850,7 +46850,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 28.0,
+    "count": 30.0,
     "suppression_marker": null
   },
   {
@@ -46896,7 +46896,7 @@
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
     "count": null,
-    "suppression_marker": "**"
+    "suppression_marker": "*"
   },
   {
     "quarter": "2026-04-01",
@@ -46913,7 +46913,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 19.0,
+    "count": 20.0,
     "suppression_marker": null
   },
   {
@@ -47030,7 +47030,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 512.0,
+    "count": 513.0,
     "suppression_marker": null
   },
   {
@@ -47039,7 +47039,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 327.0,
+    "count": 328.0,
     "suppression_marker": null
   },
   {
@@ -47093,7 +47093,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 79.0,
+    "count": 80.0,
     "suppression_marker": null
   },
   {
@@ -47120,7 +47120,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 65.0,
+    "count": 66.0,
     "suppression_marker": null
   },
   {
@@ -47165,7 +47165,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_permanently_housed",
-    "count": 12.0,
+    "count": 13.0,
     "suppression_marker": null
   },
   {
@@ -47255,7 +47255,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1491.0,
+    "count": 1495.0,
     "suppression_marker": null
   },
   {
@@ -47264,7 +47264,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 875.0,
+    "count": 877.0,
     "suppression_marker": null
   },
   {
@@ -47273,7 +47273,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 367.0,
+    "count": 368.0,
     "suppression_marker": null
   },
   {
@@ -47291,7 +47291,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 174.0,
+    "count": 175.0,
     "suppression_marker": null
   },
   {
@@ -47300,7 +47300,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 858.0,
+    "count": 856.0,
     "suppression_marker": null
   },
   {
@@ -47318,7 +47318,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 158.0,
+    "count": 165.0,
     "suppression_marker": null
   },
   {
@@ -47327,7 +47327,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 475.0,
+    "count": 474.0,
     "suppression_marker": null
   },
   {
@@ -47345,7 +47345,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 241.0,
+    "count": 242.0,
     "suppression_marker": null
   },
   {
@@ -47354,7 +47354,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 113.0,
+    "count": 116.0,
     "suppression_marker": null
   },
   {
@@ -47363,7 +47363,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 521.0,
+    "count": 519.0,
     "suppression_marker": null
   },
   {
@@ -47390,7 +47390,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_permanently_housed",
-    "count": 24.0,
+    "count": 25.0,
     "suppression_marker": null
   },
   {
@@ -47417,7 +47417,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_inactive",
-    "count": 28.0,
+    "count": 26.0,
     "suppression_marker": null
   },
   {
@@ -47435,7 +47435,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_still_active",
-    "count": 35.0,
+    "count": 34.0,
     "suppression_marker": null
   },
   {
@@ -47471,7 +47471,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 92.0,
+    "count": 93.0,
     "suppression_marker": null
   },
   {
@@ -47498,7 +47498,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 53.0,
+    "count": 52.0,
     "suppression_marker": null
   },
   {
@@ -47507,7 +47507,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 16.0,
+    "count": 17.0,
     "suppression_marker": null
   },
   {
@@ -47750,7 +47750,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 107.0,
+    "count": 106.0,
     "suppression_marker": null
   },
   {
@@ -47768,7 +47768,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 11.0,
+    "count": 13.0,
     "suppression_marker": null
   },
   {
@@ -47777,7 +47777,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 36.0,
+    "count": 35.0,
     "suppression_marker": null
   },
   {
@@ -47813,7 +47813,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 80.0,
+    "count": 79.0,
     "suppression_marker": null
   },
   {
@@ -47930,7 +47930,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 598.0,
+    "count": 603.0,
     "suppression_marker": null
   },
   {
@@ -47939,7 +47939,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 381.0,
+    "count": 383.0,
     "suppression_marker": null
   },
   {
@@ -47948,7 +47948,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 102.0,
+    "count": 105.0,
     "suppression_marker": null
   },
   {
@@ -47957,7 +47957,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 21.0,
+    "count": 20.0,
     "suppression_marker": null
   },
   {
@@ -47966,7 +47966,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 94.0,
+    "count": 95.0,
     "suppression_marker": null
   },
   {
@@ -47975,7 +47975,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 355.0,
+    "count": 358.0,
     "suppression_marker": null
   },
   {
@@ -47993,7 +47993,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 51.0,
+    "count": 54.0,
     "suppression_marker": null
   },
   {
@@ -48002,7 +48002,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 192.0,
+    "count": 191.0,
     "suppression_marker": null
   },
   {
@@ -48029,7 +48029,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 41.0,
+    "count": 42.0,
     "suppression_marker": null
   },
   {
@@ -48038,7 +48038,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 233.0,
+    "count": 234.0,
     "suppression_marker": null
   },
   {
@@ -48074,7 +48074,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 66.0,
+    "count": 67.0,
     "suppression_marker": null
   },
   {
@@ -48146,7 +48146,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 44.0,
+    "count": 45.0,
     "suppression_marker": null
   },
   {
@@ -48155,7 +48155,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 935.0,
+    "count": 937.0,
     "suppression_marker": null
   },
   {
@@ -48164,7 +48164,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 553.0,
+    "count": 556.0,
     "suppression_marker": null
   },
   {
@@ -48182,7 +48182,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 35.0,
+    "count": 34.0,
     "suppression_marker": null
   },
   {
@@ -48200,7 +48200,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 534.0,
+    "count": 533.0,
     "suppression_marker": null
   },
   {
@@ -48218,7 +48218,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 64.0,
+    "count": 69.0,
     "suppression_marker": null
   },
   {
@@ -48227,7 +48227,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 337.0,
+    "count": 335.0,
     "suppression_marker": null
   },
   {
@@ -48245,7 +48245,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 179.0,
+    "count": 180.0,
     "suppression_marker": null
   },
   {
@@ -48254,7 +48254,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 46.0,
+    "count": 49.0,
     "suppression_marker": null
   },
   {
@@ -48263,7 +48263,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 328.0,
+    "count": 327.0,
     "suppression_marker": null
   },
   {
@@ -48318,7 +48318,7 @@
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_inactive",
     "count": null,
-    "suppression_marker": "**"
+    "suppression_marker": "*"
   },
   {
     "quarter": "2026-07-01",
@@ -48335,7 +48335,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_still_active",
-    "count": 21.0,
+    "count": 20.0,
     "suppression_marker": null
   },
   {
@@ -48371,7 +48371,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 81.0,
+    "count": 82.0,
     "suppression_marker": null
   },
   {
@@ -48380,7 +48380,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 51.0,
+    "count": 53.0,
     "suppression_marker": null
   },
   {
@@ -48389,7 +48389,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 28.0,
+    "count": 30.0,
     "suppression_marker": null
   },
   {
@@ -48425,8 +48425,8 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 33.0,
-    "suppression_marker": null
+    "count": null,
+    "suppression_marker": "**"
   },
   {
     "quarter": "2026-07-01",
@@ -48605,7 +48605,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 535.0,
+    "count": 537.0,
     "suppression_marker": null
   },
   {
@@ -48623,7 +48623,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 157.0,
+    "count": 159.0,
     "suppression_marker": null
   },
   {
@@ -48668,7 +48668,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 90.0,
+    "count": 92.0,
     "suppression_marker": null
   },
   {
@@ -48740,7 +48740,7 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_permanently_housed",
-    "count": 14.0,
+    "count": 16.0,
     "suppression_marker": null
   },
   {

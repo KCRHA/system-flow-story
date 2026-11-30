@@ -7,7 +7,7 @@
     "median_days": 61.0,
     "p25_days": 43.0,
     "p75_days": 189.0,
-    "mean_days": 179.8875300203,
+    "mean_days": 179.8996009164,
     "through_month": 10
   },
   {
@@ -17,8 +17,8 @@
     "category": "Included",
     "median_days": 69.0,
     "p25_days": 45.0,
-    "p75_days": 174.0,
-    "mean_days": 160.5294690697,
+    "p75_days": 173.75,
+    "mean_days": 160.3928919182,
     "through_month": 10
   },
   {
@@ -29,7 +29,7 @@
     "median_days": 66.0,
     "p25_days": 44.0,
     "p75_days": 197.0,
-    "mean_days": 191.7527472527,
+    "mean_days": 191.7252747253,
     "through_month": 10
   },
   {
@@ -40,7 +40,7 @@
     "median_days": 60.0,
     "p25_days": 41.0,
     "p75_days": 184.0,
-    "mean_days": 174.0673463661,
+    "mean_days": 174.0978870606,
     "through_month": 10
   },
   {
@@ -62,7 +62,7 @@
     "median_days": 61.0,
     "p25_days": 44.0,
     "p75_days": 186.0,
-    "mean_days": 190.2903376672,
+    "mean_days": 190.1871317684,
     "through_month": 10
   },
   {
@@ -73,7 +73,7 @@
     "median_days": 67.0,
     "p25_days": 45.0,
     "p75_days": 212.0,
-    "mean_days": 195.6152477764,
+    "mean_days": 195.6878333757,
     "through_month": 10
   },
   {
@@ -94,8 +94,8 @@
     "category": "Included",
     "median_days": 60.0,
     "p25_days": 42.0,
-    "p75_days": 157.0,
-    "mean_days": 156.623769339,
+    "p75_days": 156.5,
+    "mean_days": 156.700316567,
     "through_month": 10
   },
   {
@@ -106,7 +106,7 @@
     "median_days": 60.0,
     "p25_days": 42.0,
     "p75_days": 179.0,
-    "mean_days": 171.2405799545,
+    "mean_days": 171.213653603,
     "through_month": 10
   },
   {
@@ -117,7 +117,7 @@
     "median_days": 66.0,
     "p25_days": 45.0,
     "p75_days": 203.0,
-    "mean_days": 190.4864789712,
+    "mean_days": 190.5215184593,
     "through_month": 10
   },
   {
@@ -128,7 +128,7 @@
     "median_days": 75.0,
     "p25_days": 43.0,
     "p75_days": 184.0,
-    "mean_days": 149.7219387755,
+    "mean_days": 149.5089058524,
     "through_month": 10
   },
   {
@@ -139,7 +139,7 @@
     "median_days": 61.0,
     "p25_days": 44.0,
     "p75_days": 191.0,
-    "mean_days": 181.802357624,
+    "mean_days": 181.8035133377,
     "through_month": 10
   },
   {
@@ -170,9 +170,9 @@
     "dimension": "age_category",
     "category": "12 to 17",
     "median_days": 60.0,
-    "p25_days": 41.75,
-    "p75_days": 203.5,
-    "mean_days": 189.4962121212,
+    "p25_days": 42.0,
+    "p75_days": 203.0,
+    "mean_days": 189.4549583649,
     "through_month": 10
   },
   {
@@ -182,8 +182,8 @@
     "category": "18 to 24",
     "median_days": 61.0,
     "p25_days": 43.0,
-    "p75_days": 150.75,
-    "mean_days": 150.9643119941,
+    "p75_days": 151.0,
+    "mean_days": 151.0106774669,
     "through_month": 10
   },
   {
@@ -192,9 +192,9 @@
     "dimension": "age_category",
     "category": "25 to 34",
     "median_days": 58.0,
-    "p25_days": 41.75,
+    "p25_days": 42.0,
     "p75_days": 145.0,
-    "mean_days": 134.8421150972,
+    "mean_days": 134.7956286195,
     "through_month": 10
   },
   {
@@ -205,7 +205,7 @@
     "median_days": 60.0,
     "p25_days": 43.0,
     "p75_days": 172.0,
-    "mean_days": 161.5791767554,
+    "mean_days": 161.6473437752,
     "through_month": 10
   },
   {
@@ -216,7 +216,7 @@
     "median_days": 61.0,
     "p25_days": 44.0,
     "p75_days": 188.0,
-    "mean_days": 195.5761006289,
+    "mean_days": 195.6082033216,
     "through_month": 10
   },
   {
@@ -227,7 +227,7 @@
     "median_days": 84.0,
     "p25_days": 46.0,
     "p75_days": 255.0,
-    "mean_days": 240.0184489238,
+    "mean_days": 240.002734108,
     "through_month": 10
   },
   {
@@ -238,7 +238,7 @@
     "median_days": 102.0,
     "p25_days": 50.0,
     "p75_days": 312.5,
-    "mean_days": 302.0370675453,
+    "mean_days": 302.0115321252,
     "through_month": 10
   },
   {
@@ -246,10 +246,10 @@
     "population_segment": "all_population",
     "dimension": "last_known_subregion",
     "category": "East King County",
-    "median_days": 89.0,
+    "median_days": 89.5,
     "p25_days": 46.0,
-    "p75_days": 280.5,
-    "mean_days": 221.5788505747,
+    "p75_days": 281.75,
+    "mean_days": 221.7373271889,
     "through_month": 10
   },
   {
@@ -260,7 +260,7 @@
     "median_days": 68.0,
     "p25_days": 45.0,
     "p75_days": 242.5,
-    "mean_days": 206.2222222222,
+    "mean_days": 206.1648148148,
     "through_month": 10
   },
   {
@@ -270,8 +270,8 @@
     "category": "Outside King County (WA)",
     "median_days": 60.0,
     "p25_days": 43.0,
-    "p75_days": 137.5,
-    "mean_days": 126.3078175896,
+    "p75_days": 135.75,
+    "mean_days": 125.6237785016,
     "through_month": 10
   },
   {
@@ -282,7 +282,7 @@
     "median_days": 80.0,
     "p25_days": 46.0,
     "p75_days": 185.0,
-    "mean_days": 152.9515738499,
+    "mean_days": 152.856097561,
     "through_month": 10
   },
   {
@@ -293,7 +293,7 @@
     "median_days": 77.0,
     "p25_days": 46.0,
     "p75_days": 215.0,
-    "mean_days": 204.5242185808,
+    "mean_days": 204.2843236227,
     "through_month": 10
   },
   {
@@ -302,9 +302,9 @@
     "dimension": "last_known_subregion",
     "category": "Snoqualmie Valley",
     "median_days": 58.0,
-    "p25_days": 41.0,
+    "p25_days": 41.25,
     "p75_days": 127.0,
-    "mean_days": 130.6580310881,
+    "mean_days": 131.087628866,
     "through_month": 10
   },
   {
@@ -314,8 +314,8 @@
     "category": "South King County",
     "median_days": 55.0,
     "p25_days": 40.0,
-    "p75_days": 130.0,
-    "mean_days": 131.8226231235,
+    "p75_days": 131.0,
+    "mean_days": 132.301277829,
     "through_month": 10
   },
   {
@@ -325,8 +325,8 @@
     "category": "Southeast King County",
     "median_days": 54.0,
     "p25_days": 38.0,
-    "p75_days": 127.0,
-    "mean_days": 124.4703557312,
+    "p75_days": 124.5,
+    "mean_days": 125.3386454183,
     "through_month": 10
   },
   {
@@ -337,7 +337,7 @@
     "median_days": 55.0,
     "p25_days": 40.0,
     "p75_days": 95.0,
-    "mean_days": 99.6002428494,
+    "mean_days": 99.6296996288,
     "through_month": 10
   },
   {
@@ -347,8 +347,8 @@
     "category": "Not Included",
     "median_days": 131.0,
     "p25_days": 51.0,
-    "p75_days": 364.0,
-    "mean_days": 277.1164120578,
+    "p75_days": 362.5,
+    "mean_days": 277.0008165265,
     "through_month": 10
   },
   {
@@ -359,7 +359,7 @@
     "median_days": 150.0,
     "p25_days": 68.0,
     "p75_days": 315.0,
-    "mean_days": 258.826894567,
+    "mean_days": 258.8829481029,
     "through_month": 10
   },
   {
@@ -370,7 +370,7 @@
     "median_days": 56.0,
     "p25_days": 38.0,
     "p75_days": 107.0,
-    "mean_days": 107.2858837485,
+    "mean_days": 106.879501385,
     "through_month": 10
   },
   {
@@ -380,8 +380,8 @@
     "category": "Included",
     "median_days": 119.0,
     "p25_days": 53.0,
-    "p75_days": 261.0,
-    "mean_days": 210.8768341485,
+    "p75_days": 261.5,
+    "mean_days": 210.9352614016,
     "through_month": 10
   },
   {
@@ -392,7 +392,7 @@
     "median_days": 382.0,
     "p25_days": 190.5,
     "p75_days": 668.0,
-    "mean_days": 505.1298770711,
+    "mean_days": 505.0972741849,
     "through_month": 10
   },
   {
@@ -403,7 +403,7 @@
     "median_days": 81.0,
     "p25_days": 48.0,
     "p75_days": 240.0,
-    "mean_days": 201.5826216909,
+    "mean_days": 201.8446975089,
     "through_month": 10
   },
   {
@@ -414,7 +414,7 @@
     "median_days": 155.0,
     "p25_days": 57.0,
     "p75_days": 373.0,
-    "mean_days": 264.0611469806,
+    "mean_days": 264.0391188758,
     "through_month": 10
   },
   {
@@ -436,7 +436,7 @@
     "median_days": 60.0,
     "p25_days": 42.0,
     "p75_days": 177.0,
-    "mean_days": 173.0243982239,
+    "mean_days": 173.106650465,
     "through_month": 10
   },
   {
@@ -458,7 +458,7 @@
     "median_days": 79.0,
     "p25_days": 48.0,
     "p75_days": 226.0,
-    "mean_days": 181.0019679505,
+    "mean_days": 180.9949395558,
     "through_month": 10
   },
   {
@@ -480,7 +480,7 @@
     "median_days": 65.0,
     "p25_days": 41.0,
     "p75_days": 222.0,
-    "mean_days": 192.1448127616,
+    "mean_days": 192.0002260653,
     "through_month": 10
   },
   {
@@ -489,9 +489,9 @@
     "dimension": "household_type_adults_only",
     "category": "Included",
     "median_days": 61.0,
-    "p25_days": 44.0,
+    "p25_days": 45.0,
     "p75_days": 173.0,
-    "mean_days": 173.8426627154,
+    "mean_days": 173.8966123099,
     "through_month": 10
   },
   {
@@ -499,10 +499,10 @@
     "population_segment": "all_population",
     "dimension": "household_type_children_only",
     "category": "Included",
-    "median_days": 62.0,
-    "p25_days": 44.0,
+    "median_days": 63.0,
+    "p25_days": 45.0,
     "p75_days": 139.0,
-    "mean_days": 123.0307692308,
+    "mean_days": 124.1761658031,
     "through_month": 10
   },
   {
@@ -513,7 +513,7 @@
     "median_days": 61.0,
     "p25_days": 43.0,
     "p75_days": 139.5,
-    "mean_days": 129.0929499803,
+    "mean_days": 129.0842851516,
     "through_month": 10
   },
   {
@@ -546,7 +546,7 @@
     "median_days": 61.0,
     "p25_days": 43.0,
     "p75_days": 143.0,
-    "mean_days": 128.6235504014,
+    "mean_days": 128.6178571429,
     "through_month": 10
   },
   {
@@ -567,8 +567,8 @@
     "category": "Included",
     "median_days": 65.0,
     "p25_days": 46.0,
-    "p75_days": 147.0,
-    "mean_days": 134.7156069364,
+    "p75_days": 146.75,
+    "mean_days": 134.6836027714,
     "through_month": 10
   },
   {
@@ -601,7 +601,7 @@
     "median_days": 66.0,
     "p25_days": 46.0,
     "p75_days": 141.0,
-    "mean_days": 123.1586402266,
+    "mean_days": 123.125,
     "through_month": 10
   },
   {
@@ -610,9 +610,9 @@
     "dimension": "gender_identity",
     "category": "Female",
     "median_days": 58.0,
-    "p25_days": 42.75,
+    "p25_days": 43.0,
     "p75_days": 126.0,
-    "mean_days": 121.3172043011,
+    "mean_days": 121.3892376682,
     "through_month": 10
   },
   {
@@ -623,7 +623,7 @@
     "median_days": 66.0,
     "p25_days": 45.0,
     "p75_days": 151.0,
-    "mean_days": 138.0032840722,
+    "mean_days": 137.9778506973,
     "through_month": 10
   },
   {
@@ -632,9 +632,9 @@
     "dimension": "gender_identity",
     "category": "Non-binary or Other",
     "median_days": 82.5,
-    "p25_days": 49.0,
+    "p25_days": 46.75,
     "p75_days": 165.75,
-    "mean_days": 139.0422535211,
+    "mean_days": 138.4225352113,
     "through_month": 10
   },
   {
@@ -643,9 +643,9 @@
     "dimension": "gender_alignment",
     "category": "Likely Cisgender",
     "median_days": 61.0,
-    "p25_days": 43.75,
+    "p25_days": 44.0,
     "p75_days": 139.0,
-    "mean_days": 129.3952879581,
+    "mean_days": 129.4240837696,
     "through_month": 10
   },
   {
@@ -654,9 +654,9 @@
     "dimension": "gender_alignment",
     "category": "Likely Transgender",
     "median_days": 85.0,
-    "p25_days": 51.0,
+    "p25_days": 50.75,
     "p75_days": 175.25,
-    "mean_days": 144.8260869565,
+    "mean_days": 144.347826087,
     "through_month": 10
   },
   {
@@ -675,10 +675,10 @@
     "population_segment": "yya",
     "dimension": "age_category",
     "category": "12 to 17",
-    "median_days": 62.0,
+    "median_days": 62.5,
     "p25_days": 45.0,
     "p75_days": 148.0,
-    "mean_days": 135.7374301676,
+    "mean_days": 135.7333333333,
     "through_month": 10
   },
   {
@@ -689,7 +689,7 @@
     "median_days": 60.0,
     "p25_days": 43.0,
     "p75_days": 138.0,
-    "mean_days": 127.4268131868,
+    "mean_days": 127.4615046194,
     "through_month": 10
   },
   {
@@ -697,10 +697,10 @@
     "population_segment": "yya",
     "dimension": "age_category",
     "category": "25 to 34",
-    "median_days": 88.0,
-    "p25_days": 26.0,
-    "p75_days": 224.0,
-    "mean_days": 159.6941176471,
+    "median_days": 94.0,
+    "p25_days": 25.25,
+    "p75_days": 223.0,
+    "mean_days": 158.0581395349,
     "through_month": 10
   },
   {
@@ -754,8 +754,8 @@
     "category": "East King County",
     "median_days": 68.0,
     "p25_days": 47.0,
-    "p75_days": 182.75,
-    "mean_days": 159.0330578512,
+    "p75_days": 179.0,
+    "mean_days": 153.6887966805,
     "through_month": 10
   },
   {
@@ -786,9 +786,9 @@
     "dimension": "last_known_subregion",
     "category": "Outside Washington State",
     "median_days": 56.0,
-    "p25_days": 38.0,
-    "p75_days": 89.5,
-    "mean_days": 86.3888888889,
+    "p25_days": 36.0,
+    "p75_days": 90.0,
+    "mean_days": 85.5849056604,
     "through_month": 10
   },
   {
@@ -799,7 +799,7 @@
     "median_days": 75.0,
     "p25_days": 47.0,
     "p75_days": 155.0,
-    "mean_days": 140.4701553557,
+    "mean_days": 141.6571428571,
     "through_month": 10
   },
   {
@@ -821,7 +821,7 @@
     "median_days": 57.0,
     "p25_days": 42.0,
     "p75_days": 124.0,
-    "mean_days": 111.4561403509,
+    "mean_days": 111.3824817518,
     "through_month": 10
   },
   {
@@ -829,10 +829,10 @@
     "population_segment": "yya",
     "dimension": "last_known_subregion",
     "category": "Southeast King County",
-    "median_days": 51.5,
-    "p25_days": 37.75,
-    "p75_days": 79.75,
-    "mean_days": 73.5,
+    "median_days": 49.0,
+    "p25_days": 37.0,
+    "p75_days": 70.0,
+    "mean_days": 60.5384615385,
     "through_month": 10
   },
   {
@@ -843,7 +843,7 @@
     "median_days": 53.0,
     "p25_days": 39.0,
     "p75_days": 81.0,
-    "mean_days": 78.8161616162,
+    "mean_days": 78.4407294833,
     "through_month": 10
   },
   {
@@ -851,10 +851,10 @@
     "population_segment": "yya",
     "dimension": "unsheltered_in_period",
     "category": "Not Included",
-    "median_days": 79.0,
+    "median_days": 80.0,
     "p25_days": 48.0,
-    "p75_days": 187.25,
-    "mean_days": 161.3184754522,
+    "p75_days": 189.0,
+    "mean_days": 161.3836234687,
     "through_month": 10
   },
   {
@@ -862,10 +862,10 @@
     "population_segment": "yya",
     "dimension": "project_engaged_es",
     "category": "Included",
-    "median_days": 82.5,
+    "median_days": 83.5,
     "p25_days": 50.0,
     "p75_days": 157.5,
-    "mean_days": 130.1672131148,
+    "mean_days": 130.1491803279,
     "through_month": 10
   },
   {
@@ -909,7 +909,7 @@
     "median_days": 85.0,
     "p25_days": 50.0,
     "p75_days": 192.0,
-    "mean_days": 161.431185362,
+    "mean_days": 161.4335719968,
     "through_month": 10
   },
   {
@@ -920,7 +920,7 @@
     "median_days": 79.0,
     "p25_days": 48.0,
     "p75_days": 192.5,
-    "mean_days": 157.1044083527,
+    "mean_days": 157.1113689095,
     "through_month": 10
   },
   {
@@ -942,7 +942,7 @@
     "median_days": 64.0,
     "p25_days": 43.0,
     "p75_days": 147.0,
-    "mean_days": 130.9794766547,
+    "mean_days": 130.9681888148,
     "through_month": 10
   },
   {
@@ -975,7 +975,7 @@
     "median_days": 173.0,
     "p25_days": null,
     "p75_days": null,
-    "mean_days": null,
+    "mean_days": 173.0,
     "through_month": 10
   },
   {
@@ -997,7 +997,7 @@
     "median_days": 60.0,
     "p25_days": 43.0,
     "p75_days": 136.0,
-    "mean_days": 123.0039196472,
+    "mean_days": 122.987254902,
     "through_month": 10
   },
   {
@@ -1005,10 +1005,10 @@
     "population_segment": "yya",
     "dimension": "household_type_children_only",
     "category": "Included",
-    "median_days": 64.0,
+    "median_days": 64.5,
     "p25_days": 45.0,
-    "p75_days": 144.0,
-    "mean_days": 125.3828571429,
+    "p75_days": 143.5,
+    "mean_days": 125.4375,
     "through_month": 10
   },
   {
@@ -1018,8 +1018,8 @@
     "category": "Overall",
     "median_days": 88.0,
     "p25_days": 47.0,
-    "p75_days": 269.0,
-    "mean_days": 257.4070242964,
+    "p75_days": 269.25,
+    "mean_days": 257.3926852743,
     "through_month": 10
   },
   {
@@ -1041,7 +1041,7 @@
     "median_days": 97.0,
     "p25_days": 46.0,
     "p75_days": 321.75,
-    "mean_days": 313.1954022989,
+    "mean_days": 313.0229885057,
     "through_month": 10
   },
   {
@@ -1051,8 +1051,8 @@
     "category": "Included",
     "median_days": 73.0,
     "p25_days": 44.0,
-    "p75_days": 226.0,
-    "mean_days": 218.585770751,
+    "p75_days": 224.75,
+    "mean_days": 218.4739336493,
     "through_month": 10
   },
   {
@@ -1073,8 +1073,8 @@
     "category": "Included",
     "median_days": 99.0,
     "p25_days": 50.0,
-    "p75_days": 304.0,
-    "mean_days": 287.7133670188,
+    "p75_days": 303.25,
+    "mean_days": 287.3816513761,
     "through_month": 10
   },
   {
@@ -1118,7 +1118,7 @@
     "median_days": 80.0,
     "p25_days": 46.0,
     "p75_days": 249.25,
-    "mean_days": 244.7219827586,
+    "mean_days": 244.6408045977,
     "through_month": 10
   },
   {
@@ -1128,8 +1128,8 @@
     "category": "Male",
     "median_days": 93.0,
     "p25_days": 49.0,
-    "p75_days": 285.5,
-    "mean_days": 267.3457943925,
+    "p75_days": 285.25,
+    "mean_days": 267.2376681614,
     "through_month": 10
   },
   {
@@ -1151,7 +1151,7 @@
     "median_days": 89.0,
     "p25_days": 47.0,
     "p75_days": 272.0,
-    "mean_days": 259.5080108455,
+    "mean_days": 259.4107934943,
     "through_month": 10
   },
   {
@@ -1238,8 +1238,8 @@
     "category": "55 to 64",
     "median_days": 83.0,
     "p25_days": 46.0,
-    "p75_days": 253.5,
-    "mean_days": 238.996941896,
+    "p75_days": 253.75,
+    "mean_days": 238.9809653297,
     "through_month": 10
   },
   {
@@ -1250,7 +1250,7 @@
     "median_days": 102.0,
     "p25_days": 50.0,
     "p75_days": 312.5,
-    "mean_days": 302.0370675453,
+    "mean_days": 302.0115321252,
     "through_month": 10
   },
   {
@@ -1258,10 +1258,10 @@
     "population_segment": "seniors",
     "dimension": "last_known_subregion",
     "category": "East King County",
-    "median_days": 131.0,
+    "median_days": 132.0,
     "p25_days": 52.0,
-    "p75_days": 273.0,
-    "mean_days": 246.9509202454,
+    "p75_days": 275.0,
+    "mean_days": 247.3969230769,
     "through_month": 10
   },
   {
@@ -1291,10 +1291,10 @@
     "population_segment": "seniors",
     "dimension": "last_known_subregion",
     "category": "Outside Washington State",
-    "median_days": 80.0,
-    "p25_days": 48.0,
-    "p75_days": 151.0,
-    "mean_days": 149.1052631579,
+    "median_days": 79.5,
+    "p25_days": 47.5,
+    "p75_days": 155.25,
+    "mean_days": 149.1785714286,
     "through_month": 10
   },
   {
@@ -1302,10 +1302,10 @@
     "population_segment": "seniors",
     "dimension": "last_known_subregion",
     "category": "Seattle Metro",
-    "median_days": 110.0,
+    "median_days": 109.0,
     "p25_days": 52.0,
-    "p75_days": 315.0,
-    "mean_days": 290.6958947788,
+    "p75_days": 314.0,
+    "mean_days": 290.0306895177,
     "through_month": 10
   },
   {
@@ -1326,8 +1326,8 @@
     "category": "South King County",
     "median_days": 57.0,
     "p25_days": 42.0,
-    "p75_days": 148.0,
-    "mean_days": 170.3337278107,
+    "p75_days": 148.75,
+    "mean_days": 172.0224586288,
     "through_month": 10
   },
   {
@@ -1348,8 +1348,8 @@
     "category": "Included",
     "median_days": 59.0,
     "p25_days": 43.0,
-    "p75_days": 137.75,
-    "mean_days": 134.3475238923,
+    "p75_days": 137.0,
+    "mean_days": 134.3110047847,
     "through_month": 10
   },
   {
@@ -1360,7 +1360,7 @@
     "median_days": 207.0,
     "p25_days": 60.0,
     "p75_days": 502.0,
-    "mean_days": 410.1202156334,
+    "mean_days": 409.7700592353,
     "through_month": 10
   },
   {
@@ -1369,9 +1369,9 @@
     "dimension": "project_engaged_es",
     "category": "Included",
     "median_days": 199.0,
-    "p25_days": 89.0,
+    "p25_days": 88.75,
     "p75_days": 436.0,
-    "mean_days": 374.5782057304,
+    "mean_days": 374.6052631579,
     "through_month": 10
   },
   {
@@ -1380,9 +1380,9 @@
     "dimension": "project_engaged_so",
     "category": "Included",
     "median_days": 62.0,
-    "p25_days": 45.0,
-    "p75_days": 148.0,
-    "mean_days": 140.5342465753,
+    "p25_days": 44.5,
+    "p75_days": 146.0,
+    "mean_days": 139.0519083969,
     "through_month": 10
   },
   {
@@ -1415,7 +1415,7 @@
     "median_days": 116.0,
     "p25_days": 52.0,
     "p75_days": 316.0,
-    "mean_days": 272.7982978723,
+    "mean_days": 272.7736170213,
     "through_month": 10
   },
   {
@@ -1423,10 +1423,10 @@
     "population_segment": "seniors",
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
-    "median_days": 148.0,
-    "p25_days": 73.0,
-    "p75_days": 276.0,
-    "mean_days": 249.2672672673,
+    "median_days": 147.5,
+    "p25_days": 72.5,
+    "p75_days": 276.25,
+    "mean_days": 249.3313253012,
     "through_month": 10
   },
   {
@@ -1448,7 +1448,7 @@
     "median_days": 87.0,
     "p25_days": 47.0,
     "p75_days": 261.0,
-    "mean_days": 258.7195626478,
+    "mean_days": 258.6932624113,
     "through_month": 10
   },
   {
@@ -1502,8 +1502,8 @@
     "category": "Included",
     "median_days": 87.0,
     "p25_days": 47.0,
-    "p75_days": 266.75,
-    "mean_days": 256.9872690964,
+    "p75_days": 267.0,
+    "mean_days": 256.9722846442,
     "through_month": 10
   },
   {
@@ -1514,7 +1514,7 @@
     "median_days": 75.0,
     "p25_days": 47.0,
     "p75_days": 231.0,
-    "mean_days": 217.2971309223,
+    "mean_days": 217.0970116458,
     "through_month": 10
   },
   {
@@ -1522,10 +1522,10 @@
     "population_segment": "chronic",
     "dimension": "race_aian",
     "category": "Included",
-    "median_days": 85.5,
+    "median_days": 85.0,
     "p25_days": 49.0,
     "p75_days": 244.75,
-    "mean_days": 197.4563218391,
+    "mean_days": 197.2747126437,
     "through_month": 10
   },
   {
@@ -1533,10 +1533,10 @@
     "population_segment": "chronic",
     "dimension": "race_asian",
     "category": "Included",
-    "median_days": 93.5,
+    "median_days": 92.0,
     "p25_days": 52.0,
-    "p75_days": 257.5,
-    "mean_days": 229.7833333333,
+    "p75_days": 257.0,
+    "mean_days": 229.2659279778,
     "through_month": 10
   },
   {
@@ -1547,7 +1547,7 @@
     "median_days": 74.0,
     "p25_days": 46.0,
     "p75_days": 219.0,
-    "mean_days": 208.4612937434,
+    "mean_days": 208.4594213126,
     "through_month": 10
   },
   {
@@ -1568,8 +1568,8 @@
     "category": "Included",
     "median_days": 76.0,
     "p25_days": 47.0,
-    "p75_days": 243.0,
-    "mean_days": 229.5424718196,
+    "p75_days": 241.0,
+    "mean_days": 229.2535211268,
     "through_month": 10
   },
   {
@@ -1577,10 +1577,10 @@
     "population_segment": "chronic",
     "dimension": "race_hl",
     "category": "Included",
-    "median_days": 74.5,
+    "median_days": 74.0,
     "p25_days": 47.0,
-    "p75_days": 229.75,
-    "mean_days": 224.3357142857,
+    "p75_days": 229.0,
+    "mean_days": 223.8392857143,
     "through_month": 10
   },
   {
@@ -1600,9 +1600,9 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "median_days": 81.0,
-    "p25_days": 48.0,
+    "p25_days": 47.75,
     "p75_days": 232.0,
-    "mean_days": 196.4707602339,
+    "mean_days": 197.1015625,
     "through_month": 10
   },
   {
@@ -1613,7 +1613,7 @@
     "median_days": 72.0,
     "p25_days": 47.0,
     "p75_days": 212.0,
-    "mean_days": 208.5129371624,
+    "mean_days": 208.0036879433,
     "through_month": 10
   },
   {
@@ -1623,8 +1623,8 @@
     "category": "Male",
     "median_days": 78.0,
     "p25_days": 47.0,
-    "p75_days": 245.75,
-    "mean_days": 226.2589319293,
+    "p75_days": 245.0,
+    "mean_days": 226.2011667294,
     "through_month": 10
   },
   {
@@ -1632,10 +1632,10 @@
     "population_segment": "chronic",
     "dimension": "gender_identity",
     "category": "Non-binary or Other",
-    "median_days": 98.5,
-    "p25_days": 50.0,
-    "p75_days": 231.25,
-    "mean_days": 185.1547619048,
+    "median_days": 99.0,
+    "p25_days": 51.0,
+    "p75_days": 231.0,
+    "mean_days": 185.325443787,
     "through_month": 10
   },
   {
@@ -1646,7 +1646,7 @@
     "median_days": 75.0,
     "p25_days": 47.0,
     "p75_days": 232.0,
-    "mean_days": 219.3023917995,
+    "mean_days": 219.0500910747,
     "through_month": 10
   },
   {
@@ -1654,10 +1654,10 @@
     "population_segment": "chronic",
     "dimension": "gender_alignment",
     "category": "Likely Transgender",
-    "median_days": 98.0,
+    "median_days": 98.5,
     "p25_days": 53.0,
-    "p75_days": 227.0,
-    "mean_days": 189.3094170404,
+    "p75_days": 226.0,
+    "mean_days": 189.4196428571,
     "through_month": 10
   },
   {
@@ -1665,10 +1665,10 @@
     "population_segment": "chronic",
     "dimension": "age_category",
     "category": "0 to 11",
-    "median_days": 80.0,
-    "p25_days": 47.0,
+    "median_days": 79.0,
+    "p25_days": 46.0,
     "p75_days": 240.0,
-    "mean_days": 203.4831804281,
+    "mean_days": 202.4832826748,
     "through_month": 10
   },
   {
@@ -1676,10 +1676,10 @@
     "population_segment": "chronic",
     "dimension": "age_category",
     "category": "12 to 17",
-    "median_days": 65.0,
-    "p25_days": 46.5,
-    "p75_days": 194.5,
-    "mean_days": 186.7481481481,
+    "median_days": 67.0,
+    "p25_days": 46.75,
+    "p75_days": 192.25,
+    "mean_days": 186.3676470588,
     "through_month": 10
   },
   {
@@ -1690,7 +1690,7 @@
     "median_days": 74.0,
     "p25_days": 49.0,
     "p75_days": 173.0,
-    "mean_days": 162.3866459627,
+    "mean_days": 162.5093167702,
     "through_month": 10
   },
   {
@@ -1701,7 +1701,7 @@
     "median_days": 62.0,
     "p25_days": 46.0,
     "p75_days": 169.0,
-    "mean_days": 161.2153846154,
+    "mean_days": 161.0254137116,
     "through_month": 10
   },
   {
@@ -1711,8 +1711,8 @@
     "category": "35 to 44",
     "median_days": 68.0,
     "p25_days": 47.0,
-    "p75_days": 206.5,
-    "mean_days": 188.7108336689,
+    "p75_days": 205.0,
+    "mean_days": 188.4679822795,
     "through_month": 10
   },
   {
@@ -1723,7 +1723,7 @@
     "median_days": 75.0,
     "p25_days": 46.5,
     "p75_days": 240.5,
-    "mean_days": 227.0223433243,
+    "mean_days": 227.0501362398,
     "through_month": 10
   },
   {
@@ -1733,8 +1733,8 @@
     "category": "55 to 64",
     "median_days": 99.0,
     "p25_days": 50.0,
-    "p75_days": 326.0,
-    "mean_days": 280.2232330301,
+    "p75_days": 325.75,
+    "mean_days": 280.0377622378,
     "through_month": 10
   },
   {
@@ -1744,8 +1744,8 @@
     "category": "65 or Above",
     "median_days": 145.0,
     "p25_days": 53.0,
-    "p75_days": 473.75,
-    "mean_days": 406.4432234432,
+    "p75_days": 474.0,
+    "mean_days": 406.2880733945,
     "through_month": 10
   },
   {
@@ -1753,10 +1753,10 @@
     "population_segment": "chronic",
     "dimension": "last_known_subregion",
     "category": "East King County",
-    "median_days": 113.0,
+    "median_days": 113.5,
     "p25_days": 55.0,
-    "p75_days": 319.0,
-    "mean_days": 252.1256931608,
+    "p75_days": 320.5,
+    "mean_days": 253.063197026,
     "through_month": 10
   },
   {
@@ -1765,9 +1765,9 @@
     "dimension": "last_known_subregion",
     "category": "North King County",
     "median_days": 93.0,
-    "p25_days": 46.0,
+    "p25_days": 45.5,
     "p75_days": 232.0,
-    "mean_days": 202.9137931034,
+    "mean_days": 202.24,
     "through_month": 10
   },
   {
@@ -1777,8 +1777,8 @@
     "category": "Outside King County (WA)",
     "median_days": 58.0,
     "p25_days": 43.0,
-    "p75_days": 127.0,
-    "mean_days": 138.7903225806,
+    "p75_days": 125.0,
+    "mean_days": 136.4146341463,
     "through_month": 10
   },
   {
@@ -1786,10 +1786,10 @@
     "population_segment": "chronic",
     "dimension": "last_known_subregion",
     "category": "Outside Washington State",
-    "median_days": 66.0,
-    "p25_days": 39.5,
-    "p75_days": 128.5,
-    "mean_days": 93.8666666667,
+    "median_days": 63.0,
+    "p25_days": 38.75,
+    "p75_days": 127.0,
+    "mean_days": 90.9189189189,
     "through_month": 10
   },
   {
@@ -1800,7 +1800,7 @@
     "median_days": 93.0,
     "p25_days": 50.0,
     "p75_days": 271.0,
-    "mean_days": 245.090365562,
+    "mean_days": 244.8252857874,
     "through_month": 10
   },
   {
@@ -1822,7 +1822,7 @@
     "median_days": 56.0,
     "p25_days": 44.0,
     "p75_days": 132.0,
-    "mean_days": 142.6383928571,
+    "mean_days": 142.6420792079,
     "through_month": 10
   },
   {
@@ -1833,7 +1833,7 @@
     "median_days": 56.0,
     "p25_days": 41.0,
     "p75_days": 131.0,
-    "mean_days": 166.1,
+    "mean_days": 165.3898305085,
     "through_month": 10
   },
   {
@@ -1844,7 +1844,7 @@
     "median_days": 58.0,
     "p25_days": 44.0,
     "p75_days": 126.0,
-    "mean_days": 125.8024650781,
+    "mean_days": 125.9078060805,
     "through_month": 10
   },
   {
@@ -1852,10 +1852,10 @@
     "population_segment": "chronic",
     "dimension": "unsheltered_in_period",
     "category": "Not Included",
-    "median_days": 232.0,
-    "p25_days": 66.75,
-    "p75_days": 526.0,
-    "mean_days": 402.1394422311,
+    "median_days": 231.0,
+    "p25_days": 66.0,
+    "p75_days": 525.0,
+    "mean_days": 401.0169042095,
     "through_month": 10
   },
   {
@@ -1865,8 +1865,8 @@
     "category": "Included",
     "median_days": 173.0,
     "p25_days": 79.0,
-    "p75_days": 383.25,
-    "mean_days": 313.9074239714,
+    "p75_days": 383.0,
+    "mean_days": 313.369138008,
     "through_month": 10
   },
   {
@@ -1874,10 +1874,10 @@
     "population_segment": "chronic",
     "dimension": "project_engaged_so",
     "category": "Included",
-    "median_days": 62.0,
+    "median_days": 61.0,
     "p25_days": 45.0,
-    "p75_days": 150.0,
-    "mean_days": 137.6995285041,
+    "p75_days": 149.0,
+    "mean_days": 136.9093642612,
     "through_month": 10
   },
   {
@@ -1888,7 +1888,7 @@
     "median_days": 131.0,
     "p25_days": 57.0,
     "p75_days": 295.0,
-    "mean_days": 236.7048040455,
+    "mean_days": 236.7210626186,
     "through_month": 10
   },
   {
@@ -1896,10 +1896,10 @@
     "population_segment": "chronic",
     "dimension": "project_engaged_th",
     "category": "Included",
-    "median_days": 431.5,
+    "median_days": 431.0,
     "p25_days": 213.5,
-    "p75_days": 779.75,
-    "mean_days": 572.4104477612,
+    "p75_days": 779.5,
+    "mean_days": 571.5210918114,
     "through_month": 10
   },
   {
@@ -1909,8 +1909,8 @@
     "category": "Included",
     "median_days": 96.0,
     "p25_days": 51.0,
-    "p75_days": 283.0,
-    "mean_days": 234.7038619556,
+    "p75_days": 282.0,
+    "mean_days": 234.5159225213,
     "through_month": 10
   },
   {
@@ -1930,9 +1930,9 @@
     "dimension": "engaged_in_subregion_north",
     "category": "Included",
     "median_days": 152.0,
-    "p25_days": 85.25,
-    "p75_days": 232.75,
-    "mean_days": 214.4826086957,
+    "p25_days": 87.75,
+    "p75_days": 232.25,
+    "mean_days": 213.6336206897,
     "through_month": 10
   },
   {
@@ -1942,8 +1942,8 @@
     "category": "Included",
     "median_days": 77.0,
     "p25_days": 47.0,
-    "p75_days": 227.0,
-    "mean_days": 217.262350058,
+    "p75_days": 226.0,
+    "mean_days": 217.0795513151,
     "through_month": 10
   },
   {
@@ -1964,8 +1964,8 @@
     "category": "Included",
     "median_days": 60.0,
     "p25_days": 47.0,
-    "p75_days": 189.75,
-    "mean_days": 167.5298507463,
+    "p75_days": 190.0,
+    "mean_days": 167.4834437086,
     "through_month": 10
   },
   {
@@ -1986,8 +1986,8 @@
     "category": "Included",
     "median_days": 88.0,
     "p25_days": 47.0,
-    "p75_days": 262.0,
-    "mean_days": 225.2828282828,
+    "p75_days": 260.5,
+    "mean_days": 224.2931506849,
     "through_month": 10
   },
   {
@@ -1998,7 +1998,7 @@
     "median_days": 74.0,
     "p25_days": 47.0,
     "p75_days": 226.0,
-    "mean_days": 215.4525728456,
+    "mean_days": 215.349578373,
     "through_month": 10
   },
   {
@@ -2006,10 +2006,10 @@
     "population_segment": "chronic",
     "dimension": "household_type_children_only",
     "category": "Included",
-    "median_days": 65.0,
-    "p25_days": 45.5,
-    "p75_days": 174.0,
-    "mean_days": 120.8518518519,
+    "median_days": 68.0,
+    "p25_days": 46.25,
+    "p75_days": 161.5,
+    "mean_days": 121.3571428571,
     "through_month": 10
   },
   {
@@ -2020,7 +2020,7 @@
     "median_days": 61.0,
     "p25_days": 44.0,
     "p75_days": 172.0,
-    "mean_days": 173.3370650862,
+    "mean_days": 173.3890627574,
     "through_month": 10
   },
   {
@@ -2028,10 +2028,10 @@
     "population_segment": "single_adults",
     "dimension": "race_aian",
     "category": "Included",
-    "median_days": 71.0,
+    "median_days": 70.5,
     "p25_days": 46.0,
-    "p75_days": 175.0,
-    "mean_days": 164.3781973203,
+    "p75_days": 174.75,
+    "mean_days": 164.275274056,
     "through_month": 10
   },
   {
@@ -2039,10 +2039,10 @@
     "population_segment": "single_adults",
     "dimension": "race_asian",
     "category": "Included",
-    "median_days": 68.0,
+    "median_days": 68.5,
     "p25_days": 46.0,
     "p75_days": 191.0,
-    "mean_days": 188.7296248383,
+    "mean_days": 188.8911917098,
     "through_month": 10
   },
   {
@@ -2053,7 +2053,7 @@
     "median_days": 60.0,
     "p25_days": 43.0,
     "p75_days": 166.0,
-    "mean_days": 161.806883998,
+    "mean_days": 161.8721257237,
     "through_month": 10
   },
   {
@@ -2064,7 +2064,7 @@
     "median_days": 58.0,
     "p25_days": 43.0,
     "p75_days": 144.0,
-    "mean_days": 158.4157650696,
+    "mean_days": 158.3678516229,
     "through_month": 10
   },
   {
@@ -2074,8 +2074,8 @@
     "category": "Included",
     "median_days": 61.0,
     "p25_days": 45.0,
-    "p75_days": 183.75,
-    "mean_days": 188.9090698214,
+    "p75_days": 183.0,
+    "mean_days": 188.7917198191,
     "through_month": 10
   },
   {
@@ -2085,8 +2085,8 @@
     "category": "Included",
     "median_days": 61.0,
     "p25_days": 45.0,
-    "p75_days": 176.0,
-    "mean_days": 183.110021322,
+    "p75_days": 176.25,
+    "mean_days": 183.2299829642,
     "through_month": 10
   },
   {
@@ -2107,8 +2107,8 @@
     "category": "Included",
     "median_days": 62.0,
     "p25_days": 45.0,
-    "p75_days": 159.0,
-    "mean_days": 163.1807580175,
+    "p75_days": 157.5,
+    "mean_days": 163.3857808858,
     "through_month": 10
   },
   {
@@ -2119,7 +2119,7 @@
     "median_days": 59.0,
     "p25_days": 43.0,
     "p75_days": 147.0,
-    "mean_days": 156.2754682503,
+    "mean_days": 156.2318708105,
     "through_month": 10
   },
   {
@@ -2130,7 +2130,7 @@
     "median_days": 65.0,
     "p25_days": 46.0,
     "p75_days": 192.0,
-    "mean_days": 186.6511775939,
+    "mean_days": 186.7107250068,
     "through_month": 10
   },
   {
@@ -2139,9 +2139,9 @@
     "dimension": "gender_identity",
     "category": "Non-binary or Other",
     "median_days": 74.0,
-    "p25_days": 42.75,
+    "p25_days": 43.0,
     "p75_days": 184.0,
-    "mean_days": 150.8494318182,
+    "mean_days": 150.6090651558,
     "through_month": 10
   },
   {
@@ -2152,7 +2152,7 @@
     "median_days": 61.0,
     "p25_days": 44.0,
     "p75_days": 173.0,
-    "mean_days": 175.2545996446,
+    "mean_days": 175.2701106588,
     "through_month": 10
   },
   {
@@ -2185,7 +2185,7 @@
     "median_days": 15.0,
     "p25_days": null,
     "p75_days": null,
-    "mean_days": null,
+    "mean_days": 15.0,
     "through_month": 10
   },
   {
@@ -2196,7 +2196,7 @@
     "median_days": 60.0,
     "p25_days": 43.0,
     "p75_days": 131.0,
-    "mean_days": 121.2468230694,
+    "mean_days": 121.2793542074,
     "through_month": 10
   },
   {
@@ -2207,7 +2207,7 @@
     "median_days": 58.0,
     "p25_days": 43.0,
     "p75_days": 129.0,
-    "mean_days": 127.1379399586,
+    "mean_days": 127.1454827854,
     "through_month": 10
   },
   {
@@ -2218,7 +2218,7 @@
     "median_days": 60.0,
     "p25_days": 44.0,
     "p75_days": 159.0,
-    "mean_days": 153.8543364681,
+    "mean_days": 153.9926793558,
     "through_month": 10
   },
   {
@@ -2229,7 +2229,7 @@
     "median_days": 61.0,
     "p25_days": 44.0,
     "p75_days": 181.0,
-    "mean_days": 185.185520362,
+    "mean_days": 185.2186704385,
     "through_month": 10
   },
   {
@@ -2240,7 +2240,7 @@
     "median_days": 82.0,
     "p25_days": 46.0,
     "p75_days": 253.0,
-    "mean_days": 238.7415929204,
+    "mean_days": 238.7248583569,
     "through_month": 10
   },
   {
@@ -2251,7 +2251,7 @@
     "median_days": 102.0,
     "p25_days": 50.0,
     "p75_days": 316.0,
-    "mean_days": 303.6454935622,
+    "mean_days": 303.6188841202,
     "through_month": 10
   },
   {
@@ -2261,8 +2261,8 @@
     "category": "East King County",
     "median_days": 69.0,
     "p25_days": 45.0,
-    "p75_days": 179.0,
-    "mean_days": 161.4063811923,
+    "p75_days": 179.25,
+    "mean_days": 161.8462837838,
     "through_month": 10
   },
   {
@@ -2271,9 +2271,9 @@
     "dimension": "last_known_subregion",
     "category": "North King County",
     "median_days": 61.0,
-    "p25_days": 46.0,
+    "p25_days": 45.5,
     "p75_days": 162.0,
-    "mean_days": 166.9389067524,
+    "mean_days": 166.8392282958,
     "through_month": 10
   },
   {
@@ -2282,9 +2282,9 @@
     "dimension": "last_known_subregion",
     "category": "Outside King County (WA)",
     "median_days": 56.0,
-    "p25_days": 39.75,
-    "p75_days": 131.0,
-    "mean_days": 123.456043956,
+    "p25_days": 39.5,
+    "p75_days": 128.0,
+    "mean_days": 122.608815427,
     "through_month": 10
   },
   {
@@ -2292,10 +2292,10 @@
     "population_segment": "single_adults",
     "dimension": "last_known_subregion",
     "category": "Outside Washington State",
-    "median_days": 77.0,
+    "median_days": 76.5,
     "p25_days": 46.0,
-    "p75_days": 181.0,
-    "mean_days": 146.8708708709,
+    "p75_days": 180.25,
+    "mean_days": 146.696969697,
     "through_month": 10
   },
   {
@@ -2306,7 +2306,7 @@
     "median_days": 77.0,
     "p25_days": 47.0,
     "p75_days": 214.0,
-    "mean_days": 203.1553741497,
+    "mean_days": 202.8269143634,
     "through_month": 10
   },
   {
@@ -2327,8 +2327,8 @@
     "category": "South King County",
     "median_days": 53.0,
     "p25_days": 40.0,
-    "p75_days": 83.0,
-    "mean_days": 113.095586315,
+    "p75_days": 84.0,
+    "mean_days": 114.0724372385,
     "through_month": 10
   },
   {
@@ -2337,9 +2337,9 @@
     "dimension": "last_known_subregion",
     "category": "Southeast King County",
     "median_days": 54.0,
-    "p25_days": 38.75,
-    "p75_days": 113.0,
-    "mean_days": 132.7407407407,
+    "p25_days": 38.5,
+    "p75_days": 110.0,
+    "mean_days": 131.7196261682,
     "through_month": 10
   },
   {
@@ -2350,7 +2350,7 @@
     "median_days": 56.0,
     "p25_days": 42.0,
     "p75_days": 102.0,
-    "mean_days": 106.4082749955,
+    "mean_days": 106.441868823,
     "through_month": 10
   },
   {
@@ -2360,8 +2360,8 @@
     "category": "Not Included",
     "median_days": 120.0,
     "p25_days": 51.0,
-    "p75_days": 345.0,
-    "mean_days": 278.6648305085,
+    "p75_days": 343.5,
+    "mean_days": 278.5877453057,
     "through_month": 10
   },
   {
@@ -2372,7 +2372,7 @@
     "median_days": 144.0,
     "p25_days": 66.0,
     "p75_days": 312.0,
-    "mean_days": 269.1272329566,
+    "mean_days": 269.2568093385,
     "through_month": 10
   },
   {
@@ -2383,7 +2383,7 @@
     "median_days": 57.0,
     "p25_days": 41.0,
     "p75_days": 109.0,
-    "mean_days": 114.5486624929,
+    "mean_days": 114.5372794536,
     "through_month": 10
   },
   {
@@ -2393,8 +2393,8 @@
     "category": "Included",
     "median_days": 108.0,
     "p25_days": 52.0,
-    "p75_days": 230.0,
-    "mean_days": 195.9693349263,
+    "p75_days": 230.25,
+    "mean_days": 196.0805422648,
     "through_month": 10
   },
   {
@@ -2416,7 +2416,7 @@
     "median_days": 79.0,
     "p25_days": 48.0,
     "p75_days": 227.0,
-    "mean_days": 201.2260223826,
+    "mean_days": 201.6789115646,
     "through_month": 10
   },
   {
@@ -2426,8 +2426,8 @@
     "category": "Included",
     "median_days": 103.0,
     "p25_days": 52.0,
-    "p75_days": 205.5,
-    "mean_days": 173.6276674025,
+    "p75_days": 205.0,
+    "mean_days": 173.5898379971,
     "through_month": 10
   },
   {
@@ -2449,7 +2449,7 @@
     "median_days": 62.0,
     "p25_days": 44.0,
     "p75_days": 177.0,
-    "mean_days": 177.9681325261,
+    "mean_days": 178.029286475,
     "through_month": 10
   },
   {
@@ -2468,10 +2468,10 @@
     "population_segment": "single_adults",
     "dimension": "engaged_in_subregion_south",
     "category": "Included",
-    "median_days": 55.5,
+    "median_days": 56.0,
     "p25_days": 43.0,
-    "p75_days": 107.25,
-    "mean_days": 127.1477272727,
+    "p75_days": 107.0,
+    "mean_days": 127.161641127,
     "through_month": 10
   },
   {
@@ -2490,10 +2490,10 @@
     "population_segment": "veterans",
     "dimension": "overall",
     "category": "Overall",
-    "median_days": 69.5,
+    "median_days": 70.0,
     "p25_days": 44.0,
-    "p75_days": 169.75,
-    "mean_days": 145.7366412214,
+    "p75_days": 170.0,
+    "mean_days": 145.873088685,
     "through_month": 10
   },
   {
@@ -2524,9 +2524,9 @@
     "dimension": "race_black",
     "category": "Included",
     "median_days": 72.0,
-    "p25_days": 45.0,
-    "p75_days": 167.0,
-    "mean_days": 146.6531440162,
+    "p25_days": 45.5,
+    "p75_days": 168.0,
+    "mean_days": 147.0203665988,
     "through_month": 10
   },
   {
@@ -2589,10 +2589,10 @@
     "population_segment": "veterans",
     "dimension": "gender_identity",
     "category": "Female",
-    "median_days": 55.0,
-    "p25_days": 40.0,
+    "median_days": 55.5,
+    "p25_days": 40.25,
     "p75_days": 106.0,
-    "mean_days": 129.5096774194,
+    "mean_days": 130.1883116883,
     "through_month": 10
   },
   {
@@ -2602,8 +2602,8 @@
     "category": "Male",
     "median_days": 74.0,
     "p25_days": 45.0,
-    "p75_days": 178.0,
-    "mean_days": 149.3755575379,
+    "p75_days": 178.25,
+    "mean_days": 149.4303571429,
     "through_month": 10
   },
   {
@@ -2625,7 +2625,7 @@
     "median_days": 70.0,
     "p25_days": 44.0,
     "p75_days": 170.0,
-    "mean_days": 146.9992119779,
+    "mean_days": 147.1420678769,
     "through_month": 10
   },
   {
@@ -2689,9 +2689,9 @@
     "dimension": "age_category",
     "category": "35 to 44",
     "median_days": 69.0,
-    "p25_days": 44.0,
+    "p25_days": 44.5,
     "p75_days": 173.0,
-    "mean_days": 141.1047297297,
+    "mean_days": 141.2847457627,
     "through_month": 10
   },
   {
@@ -2701,8 +2701,8 @@
     "category": "45 to 54",
     "median_days": 61.0,
     "p25_days": 42.0,
-    "p75_days": 134.75,
-    "mean_days": 145.6774193548,
+    "p75_days": 135.5,
+    "mean_days": 146.1659919028,
     "through_month": 10
   },
   {
@@ -2766,9 +2766,9 @@
     "dimension": "last_known_subregion",
     "category": "Outside Washington State",
     "median_days": 56.0,
-    "p25_days": 48.0,
-    "p75_days": 92.0,
-    "mean_days": 80.4848484848,
+    "p25_days": 47.5,
+    "p75_days": 88.25,
+    "mean_days": 78.46875,
     "through_month": 10
   },
   {
@@ -2776,10 +2776,10 @@
     "population_segment": "veterans",
     "dimension": "last_known_subregion",
     "category": "Seattle Metro",
-    "median_days": 84.5,
+    "median_days": 85.0,
     "p25_days": 46.0,
-    "p75_days": 197.25,
-    "mean_days": 166.3458549223,
+    "p75_days": 195.5,
+    "mean_days": 162.551232166,
     "through_month": 10
   },
   {
@@ -2787,10 +2787,10 @@
     "population_segment": "veterans",
     "dimension": "last_known_subregion",
     "category": "Snoqualmie Valley",
-    "median_days": 77.0,
-    "p25_days": 55.0,
-    "p75_days": 183.0,
-    "mean_days": 129.9090909091,
+    "median_days": 77.5,
+    "p25_days": 57.0,
+    "p75_days": 221.75,
+    "mean_days": 136.9166666667,
     "through_month": 10
   },
   {
@@ -2800,8 +2800,8 @@
     "category": "South King County",
     "median_days": 59.0,
     "p25_days": 41.0,
-    "p75_days": 135.0,
-    "mean_days": 115.7114754098,
+    "p75_days": 135.25,
+    "mean_days": 125.6644736842,
     "through_month": 10
   },
   {
@@ -2821,9 +2821,9 @@
     "dimension": "unsheltered_in_period",
     "category": "Included",
     "median_days": 59.0,
-    "p25_days": 41.0,
-    "p75_days": 121.25,
-    "mean_days": 106.0322966507,
+    "p25_days": 41.25,
+    "p75_days": 121.75,
+    "mean_days": 106.1510791367,
     "through_month": 10
   },
   {
@@ -2864,10 +2864,10 @@
     "population_segment": "veterans",
     "dimension": "project_engaged_housing",
     "category": "Included",
-    "median_days": 92.0,
+    "median_days": 92.5,
     "p25_days": 51.0,
-    "p75_days": 198.0,
-    "mean_days": 152.2422018349,
+    "p75_days": 198.25,
+    "mean_days": 152.3915441176,
     "through_month": 10
   },
   {
@@ -2888,8 +2888,8 @@
     "category": "Included",
     "median_days": 78.0,
     "p25_days": 47.0,
-    "p75_days": 184.5,
-    "mean_days": 149.8713272543,
+    "p75_days": 185.5,
+    "mean_days": 153.0364741641,
     "through_month": 10
   },
   {
@@ -2919,10 +2919,10 @@
     "population_segment": "veterans",
     "dimension": "engaged_in_subregion_seattle",
     "category": "Included",
-    "median_days": 70.5,
+    "median_days": 71.0,
     "p25_days": 43.0,
     "p75_days": 170.0,
-    "mean_days": 143.2815699659,
+    "mean_days": 143.4299145299,
     "through_month": 10
   },
   {
@@ -2963,10 +2963,10 @@
     "population_segment": "veterans",
     "dimension": "household_type_adults_children",
     "category": "Included",
-    "median_days": 78.0,
-    "p25_days": 50.5,
+    "median_days": 76.5,
+    "p25_days": 49.75,
     "p75_days": 130.0,
-    "mean_days": 121.4285714286,
+    "mean_days": 120.6413043478,
     "through_month": 10
   },
   {
@@ -2974,10 +2974,10 @@
     "population_segment": "veterans",
     "dimension": "household_type_adults_only",
     "category": "Included",
-    "median_days": 68.0,
-    "p25_days": 43.0,
+    "median_days": 68.5,
+    "p25_days": 44.0,
     "p75_days": 172.0,
-    "mean_days": 147.3026851098,
+    "mean_days": 147.530995106,
     "through_month": 10
   },
   {
@@ -2988,7 +2988,7 @@
     "median_days": 64.0,
     "p25_days": 41.0,
     "p75_days": 220.0,
-    "mean_days": 191.4886299355,
+    "mean_days": 191.3446366,
     "through_month": 10
   },
   {
@@ -2996,10 +2996,10 @@
     "population_segment": "family",
     "dimension": "race_aian",
     "category": "Included",
-    "median_days": 60.5,
+    "median_days": 60.0,
     "p25_days": 38.0,
-    "p75_days": 158.5,
-    "mean_days": 142.6826923077,
+    "p75_days": 157.0,
+    "mean_days": 142.4580335731,
     "through_month": 10
   },
   {
@@ -3007,10 +3007,10 @@
     "population_segment": "family",
     "dimension": "race_asian",
     "category": "Included",
-    "median_days": 58.0,
+    "median_days": 57.5,
     "p25_days": 37.0,
-    "p75_days": 249.0,
-    "mean_days": 198.9292604502,
+    "p75_days": 246.0,
+    "mean_days": 198.4006410256,
     "through_month": 10
   },
   {
@@ -3021,7 +3021,7 @@
     "median_days": 59.0,
     "p25_days": 38.0,
     "p75_days": 199.0,
-    "mean_days": 187.4011950491,
+    "mean_days": 187.3401578162,
     "through_month": 10
   },
   {
@@ -3031,8 +3031,8 @@
     "category": "Included",
     "median_days": 100.0,
     "p25_days": 46.0,
-    "p75_days": 262.75,
-    "mean_days": 191.8296146045,
+    "p75_days": 262.25,
+    "mean_days": 191.6599190283,
     "through_month": 10
   },
   {
@@ -3043,7 +3043,7 @@
     "median_days": 60.0,
     "p25_days": 41.0,
     "p75_days": 194.0,
-    "mean_days": 193.958677686,
+    "mean_days": 193.8527696793,
     "through_month": 10
   },
   {
@@ -3051,10 +3051,10 @@
     "population_segment": "family",
     "dimension": "race_hl",
     "category": "Included",
-    "median_days": 87.0,
+    "median_days": 86.5,
     "p25_days": 45.0,
     "p75_days": 287.0,
-    "mean_days": 214.330134357,
+    "mean_days": 214.3687580026,
     "through_month": 10
   },
   {
@@ -3076,7 +3076,7 @@
     "median_days": 57.0,
     "p25_days": 38.0,
     "p75_days": 153.0,
-    "mean_days": 145.5662222222,
+    "mean_days": 145.4211932324,
     "through_month": 10
   },
   {
@@ -3086,8 +3086,8 @@
     "category": "Female",
     "median_days": 61.0,
     "p25_days": 41.0,
-    "p75_days": 214.75,
-    "mean_days": 186.724505043,
+    "p75_days": 214.25,
+    "mean_days": 186.6432835821,
     "through_month": 10
   },
   {
@@ -3095,10 +3095,10 @@
     "population_segment": "family",
     "dimension": "gender_identity",
     "category": "Male",
-    "median_days": 71.5,
+    "median_days": 71.0,
     "p25_days": 41.0,
-    "p75_days": 249.25,
-    "mean_days": 202.8779904306,
+    "p75_days": 248.0,
+    "mean_days": 202.7457424559,
     "through_month": 10
   },
   {
@@ -3120,7 +3120,7 @@
     "median_days": 65.0,
     "p25_days": 41.0,
     "p75_days": 222.0,
-    "mean_days": 192.9582566697,
+    "mean_days": 192.8565192418,
     "through_month": 10
   },
   {
@@ -3141,8 +3141,8 @@
     "category": "0 to 11",
     "median_days": 74.0,
     "p25_days": 42.0,
-    "p75_days": 249.0,
-    "mean_days": 191.7939485628,
+    "p75_days": 246.75,
+    "mean_days": 191.6683796856,
     "through_month": 10
   },
   {
@@ -3175,7 +3175,7 @@
     "median_days": 59.0,
     "p25_days": 39.0,
     "p75_days": 179.0,
-    "mean_days": 150.0231213873,
+    "mean_days": 149.8203976908,
     "through_month": 10
   },
   {
@@ -3185,8 +3185,8 @@
     "category": "35 to 44",
     "median_days": 64.0,
     "p25_days": 39.0,
-    "p75_days": 201.0,
-    "mean_days": 179.4862323707,
+    "p75_days": 199.5,
+    "mean_days": 179.2017426273,
     "through_month": 10
   },
   {
@@ -3229,8 +3229,8 @@
     "category": "East King County",
     "median_days": 173.0,
     "p25_days": 49.0,
-    "p75_days": 501.0,
-    "mean_days": 294.057113188,
+    "p75_days": 502.75,
+    "mean_days": 294.4813664596,
     "through_month": 10
   },
   {
@@ -3252,7 +3252,7 @@
     "median_days": 72.0,
     "p25_days": 44.0,
     "p75_days": 149.0,
-    "mean_days": 132.8487394958,
+    "mean_days": 132.3389121339,
     "through_month": 10
   },
   {
@@ -3273,8 +3273,8 @@
     "category": "Seattle Metro",
     "median_days": 72.0,
     "p25_days": 41.0,
-    "p75_days": 216.0,
-    "mean_days": 206.5551663748,
+    "p75_days": 215.25,
+    "mean_days": 206.1758741259,
     "through_month": 10
   },
   {
@@ -3285,7 +3285,7 @@
     "median_days": 66.0,
     "p25_days": 43.0,
     "p75_days": 136.0,
-    "mean_days": 156.3289473684,
+    "mean_days": 157.0779220779,
     "through_month": 10
   },
   {
@@ -3295,8 +3295,8 @@
     "category": "South King County",
     "median_days": 57.0,
     "p25_days": 38.0,
-    "p75_days": 180.0,
-    "mean_days": 148.4797261717,
+    "p75_days": 179.0,
+    "mean_days": 148.3956304291,
     "through_month": 10
   },
   {
@@ -3306,8 +3306,8 @@
     "category": "Southeast King County",
     "median_days": 55.0,
     "p25_days": 38.0,
-    "p75_days": 120.5,
-    "mean_days": 115.8344370861,
+    "p75_days": 123.75,
+    "mean_days": 118.0133333333,
     "through_month": 10
   },
   {
@@ -3318,7 +3318,7 @@
     "median_days": 50.0,
     "p25_days": 34.0,
     "p75_days": 78.0,
-    "mean_days": 77.5597171294,
+    "mean_days": 77.5422664224,
     "through_month": 10
   },
   {
@@ -3328,8 +3328,8 @@
     "category": "Not Included",
     "median_days": 151.0,
     "p25_days": 51.0,
-    "p75_days": 406.0,
-    "mean_days": 278.1208922525,
+    "p75_days": 403.0,
+    "mean_days": 277.8625149224,
     "through_month": 10
   },
   {
@@ -3339,8 +3339,8 @@
     "category": "Included",
     "median_days": 163.0,
     "p25_days": 74.0,
-    "p75_days": 317.25,
-    "mean_days": 230.6780864198,
+    "p75_days": 317.0,
+    "mean_days": 230.4670160296,
     "through_month": 10
   },
   {
@@ -3350,8 +3350,8 @@
     "category": "Included",
     "median_days": 53.0,
     "p25_days": 32.0,
-    "p75_days": 95.0,
-    "mean_days": 88.7421580928,
+    "p75_days": 94.0,
+    "mean_days": 87.412319296,
     "through_month": 10
   },
   {
@@ -3362,7 +3362,7 @@
     "median_days": 125.0,
     "p25_days": 51.0,
     "p75_days": 297.0,
-    "mean_days": 224.1790216843,
+    "mean_days": 224.1482602118,
     "through_month": 10
   },
   {
@@ -3373,7 +3373,7 @@
     "median_days": 429.0,
     "p25_days": 199.0,
     "p75_days": 683.0,
-    "mean_days": 528.791225416,
+    "mean_days": 528.7450832073,
     "through_month": 10
   },
   {
@@ -3384,7 +3384,7 @@
     "median_days": 80.0,
     "p25_days": 45.0,
     "p75_days": 259.0,
-    "mean_days": 196.5567789292,
+    "mean_days": 196.3153696917,
     "through_month": 10
   },
   {
@@ -3395,7 +3395,7 @@
     "median_days": 300.0,
     "p25_days": 81.0,
     "p75_days": 587.0,
-    "mean_days": 365.0234817814,
+    "mean_days": 364.9740890688,
     "through_month": 10
   },
   {
@@ -3417,7 +3417,7 @@
     "median_days": 57.0,
     "p25_days": 37.0,
     "p75_days": 169.0,
-    "mean_days": 158.4261099038,
+    "mean_days": 158.5447078878,
     "through_month": 10
   },
   {
@@ -3436,10 +3436,10 @@
     "population_segment": "family",
     "dimension": "engaged_in_subregion_south",
     "category": "Included",
-    "median_days": 163.0,
+    "median_days": 162.5,
     "p25_days": 74.0,
     "p75_days": 354.0,
-    "mean_days": 248.3070967742,
+    "mean_days": 248.2677419355,
     "through_month": 10
   },
   {

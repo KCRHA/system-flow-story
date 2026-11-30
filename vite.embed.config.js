@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 
 // Builds a single self-contained script for direct embedding on a host
 // page (e.g. via a WordPress template), as an alternative to the iframe
-// embed built by the default vite.config.js. React/ReactDOM/d3/scrollama
+// embed built by the default vite.config.js. React/ReactDOM/d3
 // are all bundled in (not externalized) — the host page isn't assumed to
 // provide any of them.
 export default defineConfig({

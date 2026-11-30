@@ -26,7 +26,18 @@ logic ever changes in build_flow.py, this copy needs the same change.
 """
 import pandas as pd
 
-from .config import dimensions_for_segment, DIMENSION_COLUMNS, OUTFLOW_TYPE_MAP, POPULATION_SEGMENTS, PROJECT_ENGAGEMENT_DIMENSIONS, SUBREGION_ENGAGEMENT_DIMENSIONS
+import numpy as np
+
+from .config import (
+    dimensions_for_segment,
+    DIMENSION_COLUMNS,
+    LENGTH_DISTRIBUTION_BUCKET_MONTHS,
+    LENGTH_DISTRIBUTION_MAX_MONTHS,
+    OUTFLOW_TYPE_MAP,
+    POPULATION_SEGMENTS,
+    PROJECT_ENGAGEMENT_DIMENSIONS,
+    SUBREGION_ENGAGEMENT_DIMENSIONS,
+)
 from .period_dimensions import (
     _BINARY_CATEGORIES,
     EXTENDED_DIMENSIONS,
@@ -38,6 +49,7 @@ from .period_dimensions import (
     _unsheltered_in_period_category,
     household_type_categories,
 )
+from .length_stats import class_days, length_stats
 from .population import filter_population
 
 _YYA_LABEL = "Youth and Young Adults"
@@ -71,18 +83,7 @@ def _stats_by_category(df: pd.DataFrame, dimension: str, all_categories: list) -
 
     out = []
     for category in all_categories:
-        group = groups.get(category)
-        durations = group["_duration_days"].dropna() if group is not None else pd.Series(dtype=float)
-        out.append(
-            {
-                "category": category,
-                "n": len(durations),
-                "median_days": durations.median() if len(durations) else None,
-                "p25_days": durations.quantile(0.25) if len(durations) else None,
-                "p75_days": durations.quantile(0.75) if len(durations) else None,
-                "mean_days": durations.mean() if len(durations) else None,
-            }
-        )
+        out.append({"category": category, **length_stats(groups.get(category), "_duration_days")})
     return out
 
 
@@ -95,6 +96,67 @@ def _dedupe_keep_longest_episode(df: pd.DataFrame) -> pd.DataFrame:
     counting each as its own data point would double-count that person in
     the median/percentile stats below."""
     return df.sort_values("_duration_days", ascending=False).drop_duplicates("PersonalID", keep="first")
+
+
+# Panels of dashboard_length_distribution_yearly, matching the run-chart
+# grid: deceased is left out, same as dashboard_length_by_exit_monthly.
+# "still_active" is anyone whose longest episode hadn't closed by the
+# period's last month (no exit_type on the combined row).
+_DISTRIBUTION_EXIT_TYPES = ["permanently_housed", "inactive", "still_active", "aged_out"]
+_MONTH_BUCKET_STARTS = list(range(0, LENGTH_DISTRIBUTION_MAX_MONTHS + 1, LENGTH_DISTRIBUTION_BUCKET_MONTHS))
+
+
+def _month_bucket_key(start: int) -> str:
+    if start >= LENGTH_DISTRIBUTION_MAX_MONTHS:
+        return f"{LENGTH_DISTRIBUTION_MAX_MONTHS}+"
+    return f"{start}-{start + LENGTH_DISTRIBUTION_BUCKET_MONTHS}"
+
+
+_DISTRIBUTION_BUCKETS = [_month_bucket_key(m) for m in _MONTH_BUCKET_STARTS]
+_DAYS_PER_MONTH = 365.25 / 12
+
+
+def _length_bucket(days: pd.Series) -> pd.Series:
+    """Bucket key for each row by `days`: 3-month buckets
+    ("0-3", "3-6", ..., "21-24") and a last "24+". Months are
+    average-length (365.25/12 days) so 24 months is exactly two years."""
+    months = days.astype(float) / _DAYS_PER_MONTH
+    start = (np.floor(months / LENGTH_DISTRIBUTION_BUCKET_MONTHS) * LENGTH_DISTRIBUTION_BUCKET_MONTHS).clip(0, LENGTH_DISTRIBUTION_MAX_MONTHS)
+    return start.astype(int).map(_month_bucket_key)
+
+
+def _distribution_by_category(df: pd.DataFrame, dimension: str, all_categories: list) -> pd.DataFrame:
+    """Full (category x exit_type x bucket) grid of person counts, zeros
+    included, so a panel's buckets always add up to its people. `df` is one
+    (year, population_segment)'s combined, already deduped to each person's
+    longest episode. Bucketed by `_class_days`: real days from episode start
+    to its end or the period's end, whichever is earlier."""
+    data = df[df["_class_days"].notna()]
+    exit_type = data["exit_type"].fillna("still_active") if "exit_type" in data.columns else pd.Series("still_active", index=data.index)
+    category = pd.Series("Overall", index=data.index) if dimension == "overall" else data[DIMENSION_COLUMNS[dimension]]
+    counts = (
+        pd.DataFrame({"category": category, "exit_type": exit_type, "bucket": _length_bucket(data["_class_days"])})
+        .groupby(["category", "exit_type", "bucket"])
+        .size()
+    )
+    grid = pd.MultiIndex.from_product(
+        [all_categories, _DISTRIBUTION_EXIT_TYPES, _DISTRIBUTION_BUCKETS], names=["category", "exit_type", "bucket"]
+    )
+    return counts.reindex(grid, fill_value=0).rename("count").reset_index()
+
+
+def _append_by_exit(by_exit_rows: list | None, combined: pd.DataFrame, dimension: str, categories: list, keys: dict) -> None:
+    """The headline's own population split by
+    how each person's longest episode ended, one row per exit type, so the
+    headline tiles can follow the section's outflow-type dropdown. Same
+    panels as the distribution (deceased left out). No-op unless the
+    caller asked for these rows."""
+    if by_exit_rows is None:
+        return
+    exit_type = combined["exit_type"].fillna("still_active") if "exit_type" in combined.columns else pd.Series("still_active", index=combined.index)
+    for panel in _DISTRIBUTION_EXIT_TYPES:
+        for stat_row in _stats_by_category(combined[exit_type == panel], dimension, categories):
+            by_exit_rows.append({**keys, "exit_type": panel, **stat_row})
 
 
 def _flag_outflow_rows(episodes: pd.DataFrame) -> pd.DataFrame:
@@ -115,6 +177,7 @@ def _real_exit_duration_df(episodes: pd.DataFrame) -> pd.DataFrame:
     exit_df["exit_type"] = exit_df["EpisodeOutflowType"].map(OUTFLOW_TYPE_MAP)
     exit_df = exit_df[exit_df["exit_type"].notna()]
     exit_df["_duration_days"] = exit_df["LengthOfTimeExperiencingHomelessness"]
+    exit_df["_class_days"] = class_days(exit_df["EpisodeStartDate"], exit_df["EpisodeEndDate"])
     return exit_df
 
 
@@ -194,10 +257,11 @@ def _aged_out_events_df(episodes: pd.DataFrame, window_start=None) -> pd.DataFra
         aged_out_rows["exit_type"] = "aged_out"
         aged_out_rows["_cutoff_date"] = aged_out_rows["PersonalID"].map(cutoffs)
         aged_out_rows["_duration_days"] = (aged_out_rows["_cutoff_date"] - aged_out_rows["EpisodeStartDate"]).dt.days
+        aged_out_rows["_class_days"] = aged_out_rows["_duration_days"]
         parts.append(aged_out_rows)
 
     if not parts:
-        return episodes.iloc[0:0].assign(exit_type=pd.Series(dtype=object), _cutoff_date=pd.Series(dtype="datetime64[ns]"), _duration_days=pd.Series(dtype=float))
+        return episodes.iloc[0:0].assign(exit_type=pd.Series(dtype=object), _cutoff_date=pd.Series(dtype="datetime64[ns]"), _duration_days=pd.Series(dtype=float), _class_days=pd.Series(dtype=float))
     return pd.concat(parts, ignore_index=True)
 
 
@@ -305,8 +369,36 @@ def build_length_headline_rows(
     window_start=None,
     only_year: int | None = None,
     through_month: int | None = None,
+    by_exit_rows: list | None = None,
 ) -> pd.DataFrame:
-    """dashboard_length_headline_yearly: one row per (year, population_segment,
+    """dashboard_length_headline_yearly alone — see
+    build_length_headline_yearly_tables, which also builds the
+    distribution table from the same pass. Used for
+    dashboard_length_headline_ytd_prior, which has no distribution."""
+    return build_length_headline_yearly_tables(
+        episodes, enrollments, events, window_start=window_start, only_year=only_year, through_month=through_month,
+        by_exit_rows=by_exit_rows,
+    )[0]
+
+
+def build_length_headline_yearly_tables(
+    episodes: pd.DataFrame,
+    enrollments: pd.DataFrame,
+    events: pd.DataFrame,
+    window_start=None,
+    only_year: int | None = None,
+    through_month: int | None = None,
+    by_exit_rows: list | None = None,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """(dashboard_length_headline_yearly, dashboard_length_distribution_yearly),
+    built from one pass over the same per-year population.
+
+    The distribution table is one row per (year, population_segment,
+    dimension, category, exit_type, bucket): how many of the people
+    counted in the headline fall in each 3-month length bucket, split by how
+    their longest episode ended (see _distribution_by_category).
+
+    dashboard_length_headline_yearly: one row per (year, population_segment,
     dimension, category) — a single pooled median/p25/p75 of days active,
     counting everyone active at any point that year: every real exit's
     duration (housed/inactive/deceased) for exits that fell in that year,
@@ -372,11 +464,13 @@ def build_length_headline_rows(
     group_events = _group_events_by_subregion(events)
 
     rows: list = []
+    dist_parts: list = []
     for year in years:
         year_end_month = last_month_of_year[year]
         year_end_month_df = episodes[episodes["TimePeriodStartDate"] == year_end_month]
         year_end_active = year_end_month_df[~year_end_month_df["_is_outflow_row"]].copy()
         year_end_active["_duration_days"] = year_end_active["LengthOfTimeExperiencingHomelessness"]
+        year_end_active["_class_days"] = class_days(year_end_active["EpisodeStartDate"], pd.Timestamp(year_end_month) + pd.offsets.MonthEnd(0))
 
         year_exit = exit_df[exit_df["TimePeriodStartDate"].apply(lambda m: pd.Timestamp(m).year) == year]
         year_aged_out = aged_out_df[aged_out_df["_year"] == year] if not aged_out_df.empty else aged_out_df
@@ -431,6 +525,7 @@ def build_length_headline_rows(
             )
             for dimension in dimensions_for_segment(segment_key, EXTENDED_DIMENSIONS):
                 categories = all_categories[dimension]
+                _append_by_exit(by_exit_rows, combined, dimension, categories, {"year": year, "population_segment": segment_key, "dimension": dimension})
                 for stat_row in _stats_by_category(combined, dimension, categories):
                     rows.append(
                         {
@@ -440,10 +535,17 @@ def build_length_headline_rows(
                             **stat_row,
                         }
                     )
+                dist_parts.append(
+                    _distribution_by_category(combined, dimension, categories).assign(
+                        year=year, population_segment=segment_key, dimension=dimension
+                    )
+                )
 
     df = pd.DataFrame(rows)
     df = df.rename(columns={"n": "count"})
-    return df
+    dist_cols = ["year", "population_segment", "dimension", "category", "exit_type", "bucket", "count"]
+    dist_df = pd.concat(dist_parts, ignore_index=True)[dist_cols] if dist_parts else pd.DataFrame(columns=dist_cols)
+    return df, dist_df
 
 
 def build_length_headline_monthly_rows(episodes: pd.DataFrame, enrollments: pd.DataFrame, events: pd.DataFrame, window_start=None) -> pd.DataFrame:
@@ -489,6 +591,7 @@ def build_length_headline_monthly_rows(episodes: pd.DataFrame, enrollments: pd.D
         # since this builder doesn't share that module's dataframe.
         month_active = month_full_df[~month_full_df["_is_outflow_row"]].copy()
         month_active["_duration_days"] = month_active["LengthOfTimeExperiencingHomelessness"]
+        month_active["_class_days"] = class_days(month_active["EpisodeStartDate"], pd.Timestamp(month) + pd.offsets.MonthEnd(0))
 
         month_exit = exit_df[exit_df["TimePeriodStartDate"] == month]
         month_aged_out = aged_out_df[aged_out_df["TimePeriodStartDate"] == month] if not aged_out_df.empty else aged_out_df
@@ -539,7 +642,9 @@ def build_length_headline_monthly_rows(episodes: pd.DataFrame, enrollments: pd.D
     return df
 
 
-def build_length_headline_quarterly_rows(episodes: pd.DataFrame, enrollments: pd.DataFrame, events: pd.DataFrame, window_start=None) -> pd.DataFrame:
+def build_length_headline_quarterly_rows(
+    episodes: pd.DataFrame, enrollments: pd.DataFrame, events: pd.DataFrame, window_start=None, by_exit_rows: list | None = None
+) -> pd.DataFrame:
     """Builds dashboard_length_headline_quarterly: one row per (quarter,
     population_segment, dimension, category) — same pooled definition as
     build_length_headline_monthly_rows above, grouped by calendar quarter
@@ -579,6 +684,7 @@ def build_length_headline_quarterly_rows(episodes: pd.DataFrame, enrollments: pd
         last_month_df = episodes[episodes["TimePeriodStartDate"] == last_month]
         quarter_active = last_month_df[~last_month_df["_is_outflow_row"]].copy()
         quarter_active["_duration_days"] = quarter_active["LengthOfTimeExperiencingHomelessness"]
+        quarter_active["_class_days"] = class_days(quarter_active["EpisodeStartDate"], pd.Timestamp(last_month) + pd.offsets.MonthEnd(0))
 
         quarter_exit = exit_df[exit_df["_quarter"] == quarter]
         quarter_aged_out = aged_out_df[aged_out_df["_quarter"] == quarter] if not aged_out_df.empty else aged_out_df
@@ -620,6 +726,7 @@ def build_length_headline_quarterly_rows(episodes: pd.DataFrame, enrollments: pd
 
             for dimension in dimensions_for_segment(segment_key, EXTENDED_DIMENSIONS):
                 categories = all_categories[dimension]
+                _append_by_exit(by_exit_rows, combined, dimension, categories, {"quarter": quarter, "population_segment": segment_key, "dimension": dimension})
                 for stat_row in _stats_by_category(combined, dimension, categories):
                     rows.append(
                         {

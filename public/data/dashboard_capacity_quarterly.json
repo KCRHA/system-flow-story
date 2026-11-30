@@ -532,9 +532,9 @@
     "project_type": "es",
     "subregion": "Overall",
     "units_in_system": 4229.0,
-    "enrolled": 2466.0,
-    "throughput_hh_per_unit": 0.583116576,
-    "pct_utilization": 0.762988856,
+    "enrolled": 2465.0,
+    "throughput_hh_per_unit": 0.5828801135,
+    "pct_utilization": 0.7629453991,
     "beds_in_system": 5420.0,
     "bed_pct_utilization": 0.7714635627,
     "enrolled_suppression_marker": null
@@ -544,8 +544,8 @@
     "project_type": "ph",
     "subregion": "Overall",
     "units_in_system": 7006.0,
-    "enrolled": 980.0,
-    "throughput_hh_per_unit": 0.1398801028,
+    "enrolled": 978.0,
+    "throughput_hh_per_unit": 0.1395946332,
     "pct_utilization": 0.7436755681,
     "beds_in_system": 10564.0,
     "bed_pct_utilization": 0.6153333087,
@@ -644,7 +644,7 @@
     "throughput_hh_per_unit": 0.0728744939,
     "pct_utilization": 0.7954751212,
     "beds_in_system": 11122.0,
-    "bed_pct_utilization": 0.6711663153,
+    "bed_pct_utilization": 0.6712460198,
     "enrolled_suppression_marker": null
   },
   {
@@ -688,11 +688,11 @@
     "project_type": "ph",
     "subregion": "Overall",
     "units_in_system": 7427.0,
-    "enrolled": 373.0,
-    "throughput_hh_per_unit": 0.0502221624,
+    "enrolled": 372.0,
+    "throughput_hh_per_unit": 0.0500875185,
     "pct_utilization": 0.8100143687,
     "beds_in_system": 11056.0,
-    "bed_pct_utilization": 0.6901511795,
+    "bed_pct_utilization": 0.6903331329,
     "enrolled_suppression_marker": null
   },
   {
@@ -724,9 +724,9 @@
     "project_type": "es",
     "subregion": "Overall",
     "units_in_system": 3694.0,
-    "enrolled": 2369.0,
-    "throughput_hh_per_unit": 0.6413102328,
-    "pct_utilization": 0.853084274,
+    "enrolled": 2367.0,
+    "throughput_hh_per_unit": 0.6407688143,
+    "pct_utilization": 0.8528978404,
     "beds_in_system": 4968.0,
     "bed_pct_utilization": 0.8658851637,
     "enrolled_suppression_marker": null
@@ -740,7 +740,7 @@
     "throughput_hh_per_unit": 0.049437299,
     "pct_utilization": 0.8226161928,
     "beds_in_system": 10970.0,
-    "bed_pct_utilization": 0.7016617572,
+    "bed_pct_utilization": 0.701906148,
     "enrolled_suppression_marker": null
   },
   {
@@ -788,7 +788,7 @@
     "throughput_hh_per_unit": 0.0479396714,
     "pct_utilization": 0.8207633839,
     "beds_in_system": 10858.0,
-    "bed_pct_utilization": 0.7033155277,
+    "bed_pct_utilization": 0.7035918217,
     "enrolled_suppression_marker": null
   },
   {
@@ -796,7 +796,7 @@
     "project_type": "rrh",
     "subregion": "Overall",
     "units_in_system": 0.0,
-    "enrolled": 647.0,
+    "enrolled": 646.0,
     "throughput_hh_per_unit": null,
     "pct_utilization": null,
     "beds_in_system": 0.0,
@@ -820,11 +820,11 @@
     "project_type": "es",
     "subregion": "Overall",
     "units_in_system": 3739.0,
-    "enrolled": 2287.0,
-    "throughput_hh_per_unit": 0.6116608719,
-    "pct_utilization": 0.8719454222,
+    "enrolled": 2288.0,
+    "throughput_hh_per_unit": 0.6119283231,
+    "pct_utilization": 0.8720169527,
     "beds_in_system": 4977.0,
-    "bed_pct_utilization": 0.8882373301,
+    "bed_pct_utilization": 0.8882909237,
     "enrolled_suppression_marker": null
   },
   {
@@ -836,7 +836,7 @@
     "throughput_hh_per_unit": 0.0479369742,
     "pct_utilization": 0.8163565559,
     "beds_in_system": 10918.0,
-    "bed_pct_utilization": 0.702384615,
+    "bed_pct_utilization": 0.7026618132,
     "enrolled_suppression_marker": null
   },
   {
@@ -870,9 +870,9 @@
     "units_in_system": 3663.0,
     "enrolled": 2199.0,
     "throughput_hh_per_unit": 0.6003276003,
-    "pct_utilization": 0.8784055105,
+    "pct_utilization": 0.8786836965,
     "beds_in_system": 4909.0,
-    "bed_pct_utilization": 0.8910532485,
+    "bed_pct_utilization": 0.8912598294,
     "enrolled_suppression_marker": null
   },
   {
@@ -884,7 +884,7 @@
     "throughput_hh_per_unit": 0.0485373213,
     "pct_utilization": 0.8026129248,
     "beds_in_system": 10983.0,
-    "bed_pct_utilization": 0.6940607817,
+    "bed_pct_utilization": 0.6942686128,
     "enrolled_suppression_marker": null
   },
   {
@@ -918,9 +918,9 @@
     "units_in_system": 3726.0,
     "enrolled": 2332.0,
     "throughput_hh_per_unit": 0.6258722491,
-    "pct_utilization": 0.8695968218,
+    "pct_utilization": 0.8698697808,
     "beds_in_system": 4981.0,
-    "bed_pct_utilization": 0.8775533208,
+    "bed_pct_utilization": 0.8777566582,
     "enrolled_suppression_marker": null
   },
   {
@@ -932,7 +932,7 @@
     "throughput_hh_per_unit": 0.0755761555,
     "pct_utilization": 0.8043318706,
     "beds_in_system": 11084.0,
-    "bed_pct_utilization": 0.6969258716,
+    "bed_pct_utilization": 0.6971070247,
     "enrolled_suppression_marker": null
   },
   {
@@ -966,9 +966,9 @@
     "units_in_system": 3924.0,
     "enrolled": 2506.0,
     "throughput_hh_per_unit": 0.6386340469,
-    "pct_utilization": 0.8349246631,
+    "pct_utilization": 0.8351835625,
     "beds_in_system": 5181.0,
-    "bed_pct_utilization": 0.861799839,
+    "bed_pct_utilization": 0.8619951704,
     "enrolled_suppression_marker": null
   },
   {
@@ -1012,11 +1012,11 @@
     "project_type": "es",
     "subregion": "Overall",
     "units_in_system": 3830.0,
-    "enrolled": 2000.0,
-    "throughput_hh_per_unit": 0.5221932115,
-    "pct_utilization": 0.8554894316,
+    "enrolled": 2003.0,
+    "throughput_hh_per_unit": 0.5229765013,
+    "pct_utilization": 0.8559965993,
     "beds_in_system": 5087.0,
-    "bed_pct_utilization": 0.8778016148,
+    "bed_pct_utilization": 0.8781814948,
     "enrolled_suppression_marker": null
   },
   {
@@ -1060,11 +1060,11 @@
     "project_type": "es",
     "subregion": "Overall",
     "units_in_system": 3731.0,
-    "enrolled": 2216.0,
-    "throughput_hh_per_unit": 0.5939426427,
-    "pct_utilization": 0.8589974746,
+    "enrolled": 2212.0,
+    "throughput_hh_per_unit": 0.5928705441,
+    "pct_utilization": 0.8594496975,
     "beds_in_system": 4921.0,
-    "bed_pct_utilization": 0.8908092974,
+    "bed_pct_utilization": 0.8911515044,
     "enrolled_suppression_marker": null
   },
   {
@@ -1156,11 +1156,11 @@
     "project_type": "es",
     "subregion": "Overall",
     "units_in_system": 3882.0,
-    "enrolled": 2496.0,
-    "throughput_hh_per_unit": 0.6429675425,
-    "pct_utilization": 0.8459779678,
-    "beds_in_system": 5125.0,
-    "bed_pct_utilization": 0.8563969017,
+    "enrolled": 2495.0,
+    "throughput_hh_per_unit": 0.6427099433,
+    "pct_utilization": 0.8459691171,
+    "beds_in_system": 5109.0,
+    "bed_pct_utilization": 0.8591505895,
     "enrolled_suppression_marker": null
   },
   {
@@ -1180,7 +1180,7 @@
     "project_type": "rrh",
     "subregion": "Overall",
     "units_in_system": 0.0,
-    "enrolled": 471.0,
+    "enrolled": 472.0,
     "throughput_hh_per_unit": null,
     "pct_utilization": null,
     "beds_in_system": 0.0,
@@ -1206,9 +1206,9 @@
     "units_in_system": 3748.0,
     "enrolled": 2001.0,
     "throughput_hh_per_unit": 0.5338847385,
-    "pct_utilization": 0.8662293479,
-    "beds_in_system": 5014.0,
-    "bed_pct_utilization": 0.8635598285,
+    "pct_utilization": 0.8662263291,
+    "beds_in_system": 4998.0,
+    "bed_pct_utilization": 0.8664240915,
     "enrolled_suppression_marker": null
   },
   {
@@ -1254,9 +1254,9 @@
     "units_in_system": 3791.0,
     "enrolled": 2055.0,
     "throughput_hh_per_unit": 0.5420733316,
-    "pct_utilization": 0.8521379358,
-    "beds_in_system": 4945.0,
-    "bed_pct_utilization": 0.8580912788,
+    "pct_utilization": 0.851871382,
+    "beds_in_system": 4929.0,
+    "bed_pct_utilization": 0.8607592053,
     "enrolled_suppression_marker": null
   },
   {
@@ -1299,12 +1299,12 @@
     "quarter": "2025-10-01",
     "project_type": "es",
     "subregion": "Overall",
-    "units_in_system": 3759.0,
+    "units_in_system": 3769.0,
     "enrolled": 2526.0,
-    "throughput_hh_per_unit": 0.6719872306,
-    "pct_utilization": 0.8622529988,
-    "beds_in_system": 4687.0,
-    "bed_pct_utilization": 0.8775522069,
+    "throughput_hh_per_unit": 0.6702042982,
+    "pct_utilization": 0.8628991134,
+    "beds_in_system": 4683.0,
+    "bed_pct_utilization": 0.8814858546,
     "enrolled_suppression_marker": null
   },
   {
@@ -1312,11 +1312,11 @@
     "project_type": "ph",
     "subregion": "Overall",
     "units_in_system": 7179.0,
-    "enrolled": 433.0,
-    "throughput_hh_per_unit": 0.0603148071,
-    "pct_utilization": 0.933383494,
+    "enrolled": 435.0,
+    "throughput_hh_per_unit": 0.0605933974,
+    "pct_utilization": 0.9335239031,
     "beds_in_system": 8587.0,
-    "bed_pct_utilization": 0.9217025756,
+    "bed_pct_utilization": 0.9218198082,
     "enrolled_suppression_marker": null
   },
   {
@@ -1324,7 +1324,7 @@
     "project_type": "rrh",
     "subregion": "Overall",
     "units_in_system": 0.0,
-    "enrolled": 476.0,
+    "enrolled": 477.0,
     "throughput_hh_per_unit": null,
     "pct_utilization": null,
     "beds_in_system": 0.0,
@@ -1347,12 +1347,12 @@
     "quarter": "2026-01-01",
     "project_type": "es",
     "subregion": "Overall",
-    "units_in_system": 3935.0,
-    "enrolled": 2900.0,
-    "throughput_hh_per_unit": 0.7369758577,
-    "pct_utilization": 0.8673670119,
-    "beds_in_system": 5014.0,
-    "bed_pct_utilization": 0.874175466,
+    "units_in_system": 3945.0,
+    "enrolled": 2897.0,
+    "throughput_hh_per_unit": 0.734347275,
+    "pct_utilization": 0.8692523318,
+    "beds_in_system": 4946.0,
+    "bed_pct_utilization": 0.8814845977,
     "enrolled_suppression_marker": null
   },
   {
@@ -1362,9 +1362,9 @@
     "units_in_system": 7445.0,
     "enrolled": 352.0,
     "throughput_hh_per_unit": 0.0472800537,
-    "pct_utilization": 0.9150914523,
+    "pct_utilization": 0.9157353761,
     "beds_in_system": 8811.0,
-    "bed_pct_utilization": 0.9113538947,
+    "bed_pct_utilization": 0.9118047502,
     "enrolled_suppression_marker": null
   },
   {
@@ -1372,7 +1372,7 @@
     "project_type": "rrh",
     "subregion": "Overall",
     "units_in_system": 0.0,
-    "enrolled": 486.0,
+    "enrolled": 485.0,
     "throughput_hh_per_unit": null,
     "pct_utilization": null,
     "beds_in_system": 0.0,
@@ -1386,9 +1386,9 @@
     "units_in_system": 605.0,
     "enrolled": 94.0,
     "throughput_hh_per_unit": 0.1553719008,
-    "pct_utilization": 0.8715919572,
+    "pct_utilization": 0.8719608928,
     "beds_in_system": 1280.0,
-    "bed_pct_utilization": 0.8920059151,
+    "bed_pct_utilization": 0.8921798887,
     "enrolled_suppression_marker": null
   },
   {
@@ -1396,11 +1396,11 @@
     "project_type": "es",
     "subregion": "Overall",
     "units_in_system": 3921.0,
-    "enrolled": 2297.0,
-    "throughput_hh_per_unit": 0.5858199439,
-    "pct_utilization": 0.8673515241,
-    "beds_in_system": 4972.0,
-    "bed_pct_utilization": 0.859028244,
+    "enrolled": 2295.0,
+    "throughput_hh_per_unit": 0.5853098699,
+    "pct_utilization": 0.8712024254,
+    "beds_in_system": 4892.0,
+    "bed_pct_utilization": 0.8776903126,
     "enrolled_suppression_marker": null
   },
   {
@@ -1410,9 +1410,9 @@
     "units_in_system": 7605.0,
     "enrolled": 335.0,
     "throughput_hh_per_unit": 0.0440499671,
-    "pct_utilization": 0.9040393031,
+    "pct_utilization": 0.9049654065,
     "beds_in_system": 9051.0,
-    "bed_pct_utilization": 0.8957498695,
+    "bed_pct_utilization": 0.8960803464,
     "enrolled_suppression_marker": null
   },
   {
@@ -1434,9 +1434,9 @@
     "units_in_system": 606.0,
     "enrolled": 99.0,
     "throughput_hh_per_unit": 0.1633663366,
-    "pct_utilization": 0.8295369984,
+    "pct_utilization": 0.832513567,
     "beds_in_system": 1284.0,
-    "bed_pct_utilization": 0.8463325561,
+    "bed_pct_utilization": 0.8477384953,
     "enrolled_suppression_marker": null
   },
   {
@@ -1444,11 +1444,11 @@
     "project_type": "es",
     "subregion": "Overall",
     "units_in_system": 3985.0,
-    "enrolled": 2094.0,
-    "throughput_hh_per_unit": 0.5254705144,
-    "pct_utilization": 0.8652890574,
-    "beds_in_system": 5074.0,
-    "bed_pct_utilization": 0.8461836641,
+    "enrolled": 2095.0,
+    "throughput_hh_per_unit": 0.5257214555,
+    "pct_utilization": 0.8708802376,
+    "beds_in_system": 4994.0,
+    "bed_pct_utilization": 0.8668856247,
     "enrolled_suppression_marker": null
   },
   {
@@ -1456,11 +1456,11 @@
     "project_type": "ph",
     "subregion": "Overall",
     "units_in_system": 7586.0,
-    "enrolled": 367.0,
-    "throughput_hh_per_unit": 0.0483785921,
-    "pct_utilization": 0.9090032943,
+    "enrolled": 375.0,
+    "throughput_hh_per_unit": 0.0494331664,
+    "pct_utilization": 0.9109795817,
     "beds_in_system": 9024.0,
-    "bed_pct_utilization": 0.9032639811,
+    "bed_pct_utilization": 0.9055258596,
     "enrolled_suppression_marker": null
   },
   {
@@ -1468,7 +1468,7 @@
     "project_type": "rrh",
     "subregion": "Overall",
     "units_in_system": 0.0,
-    "enrolled": 371.0,
+    "enrolled": 370.0,
     "throughput_hh_per_unit": null,
     "pct_utilization": null,
     "beds_in_system": 0.0,
@@ -1480,9 +1480,9 @@
     "project_type": "th",
     "subregion": "Overall",
     "units_in_system": 606.0,
-    "enrolled": 101.0,
-    "throughput_hh_per_unit": 0.1666666667,
-    "pct_utilization": 0.787630937,
+    "enrolled": 103.0,
+    "throughput_hh_per_unit": 0.1699669967,
+    "pct_utilization": 0.7891017363,
     "beds_in_system": 1284.0,
     "bed_pct_utilization": 0.8307090614,
     "enrolled_suppression_marker": null
@@ -3880,9 +3880,9 @@
     "project_type": "es",
     "subregion": "South King County",
     "units_in_system": 193.0,
-    "enrolled": 154.0,
-    "throughput_hh_per_unit": 0.7979274611,
-    "pct_utilization": 0.7574904258,
+    "enrolled": 153.0,
+    "throughput_hh_per_unit": 0.792746114,
+    "pct_utilization": 0.7565893219,
     "beds_in_system": 490.0,
     "bed_pct_utilization": 0.8343167702,
     "enrolled_suppression_marker": null
@@ -3916,8 +3916,8 @@
     "project_type": "ph",
     "subregion": "Seattle Metro",
     "units_in_system": 5886.0,
-    "enrolled": 839.0,
-    "throughput_hh_per_unit": 0.1425416242,
+    "enrolled": 837.0,
+    "throughput_hh_per_unit": 0.1422018349,
     "pct_utilization": 0.7508369529,
     "beds_in_system": 8267.0,
     "bed_pct_utilization": 0.6195035685,
@@ -4352,7 +4352,7 @@
     "throughput_hh_per_unit": 0.0500570683,
     "pct_utilization": 0.804334324,
     "beds_in_system": 8714.0,
-    "bed_pct_utilization": 0.66935489,
+    "bed_pct_utilization": 0.6694566363,
     "enrolled_suppression_marker": null
   },
   {
@@ -4540,8 +4540,8 @@
     "project_type": "ph",
     "subregion": "East King County",
     "units_in_system": 414.0,
-    "enrolled": 36.0,
-    "throughput_hh_per_unit": 0.0869565217,
+    "enrolled": 35.0,
+    "throughput_hh_per_unit": 0.0845410628,
     "pct_utilization": 0.8142383059,
     "beds_in_system": 794.0,
     "bed_pct_utilization": 0.7578200894,
@@ -4568,7 +4568,7 @@
     "throughput_hh_per_unit": 0.0432872254,
     "pct_utilization": 0.811696429,
     "beds_in_system": 8665.0,
-    "bed_pct_utilization": 0.6804753021,
+    "bed_pct_utilization": 0.6807069357,
     "enrolled_suppression_marker": null
   },
   {
@@ -4732,9 +4732,9 @@
     "project_type": "es",
     "subregion": "Snoqualmie Valley",
     "units_in_system": 27.0,
-    "enrolled": 75.0,
-    "throughput_hh_per_unit": 2.7777777778,
-    "pct_utilization": 1.0542193233,
+    "enrolled": 73.0,
+    "throughput_hh_per_unit": 2.7037037037,
+    "pct_utilization": 1.02894415,
     "beds_in_system": 44.0,
     "bed_pct_utilization": 0.9595311192,
     "enrolled_suppression_marker": null
@@ -4760,7 +4760,7 @@
     "throughput_hh_per_unit": null,
     "pct_utilization": 0.8230396851,
     "beds_in_system": 744.0,
-    "bed_pct_utilization": 0.8048812704,
+    "bed_pct_utilization": 0.8057765124,
     "enrolled_suppression_marker": "**"
   },
   {
@@ -4784,7 +4784,7 @@
     "throughput_hh_per_unit": 0.0471119716,
     "pct_utilization": 0.8240453509,
     "beds_in_system": 8658.0,
-    "bed_pct_utilization": 0.6906406558,
+    "bed_pct_utilization": 0.6908734376,
     "enrolled_suppression_marker": null
   },
   {
@@ -4976,7 +4976,7 @@
     "throughput_hh_per_unit": null,
     "pct_utilization": 0.8837229437,
     "beds_in_system": 679.0,
-    "bed_pct_utilization": 0.8820814924,
+    "bed_pct_utilization": 0.8835542464,
     "enrolled_suppression_marker": "**"
   },
   {
@@ -5000,7 +5000,7 @@
     "throughput_hh_per_unit": 0.0488394584,
     "pct_utilization": 0.8145067698,
     "beds_in_system": 8655.0,
-    "bed_pct_utilization": 0.6792631106,
+    "bed_pct_utilization": 0.6794941909,
     "enrolled_suppression_marker": null
   },
   {
@@ -5044,7 +5044,7 @@
     "project_type": "rrh",
     "subregion": "Seattle Metro",
     "units_in_system": 0.0,
-    "enrolled": 610.0,
+    "enrolled": 609.0,
     "throughput_hh_per_unit": null,
     "pct_utilization": null,
     "beds_in_system": 0.0,
@@ -5152,11 +5152,11 @@
     "project_type": "es",
     "subregion": "Seattle Metro",
     "units_in_system": 2889.0,
-    "enrolled": 1774.0,
-    "throughput_hh_per_unit": 0.6140533056,
-    "pct_utilization": 0.9012981087,
+    "enrolled": 1775.0,
+    "throughput_hh_per_unit": 0.6143994462,
+    "pct_utilization": 0.9013909136,
     "beds_in_system": 3402.0,
-    "bed_pct_utilization": 0.9233679452,
+    "bed_pct_utilization": 0.923446559,
     "enrolled_suppression_marker": null
   },
   {
@@ -5192,7 +5192,7 @@
     "throughput_hh_per_unit": null,
     "pct_utilization": 0.8599595407,
     "beds_in_system": 684.0,
-    "bed_pct_utilization": 0.8699727997,
+    "bed_pct_utilization": 0.8714461499,
     "enrolled_suppression_marker": "*"
   },
   {
@@ -5216,7 +5216,7 @@
     "throughput_hh_per_unit": 0.0496487867,
     "pct_utilization": 0.8135972425,
     "beds_in_system": 8715.0,
-    "bed_pct_utilization": 0.6817593411,
+    "bed_pct_utilization": 0.681991229,
     "enrolled_suppression_marker": null
   },
   {
@@ -5370,9 +5370,9 @@
     "units_in_system": 2817.0,
     "enrolled": 1701.0,
     "throughput_hh_per_unit": 0.6038338658,
-    "pct_utilization": 0.9036428057,
+    "pct_utilization": 0.9040066118,
     "beds_in_system": 3330.0,
-    "bed_pct_utilization": 0.9150587514,
+    "bed_pct_utilization": 0.9153653383,
     "enrolled_suppression_marker": null
   },
   {
@@ -5408,7 +5408,7 @@
     "throughput_hh_per_unit": 0.1025104603,
     "pct_utilization": 0.707787166,
     "beds_in_system": 760.0,
-    "bed_pct_utilization": 0.7794050343,
+    "bed_pct_utilization": 0.7797768879,
     "enrolled_suppression_marker": null
   },
   {
@@ -5432,7 +5432,7 @@
     "throughput_hh_per_unit": 0.0470905343,
     "pct_utilization": 0.8086615286,
     "beds_in_system": 8704.0,
-    "bed_pct_utilization": 0.6795776055,
+    "bed_pct_utilization": 0.6798073849,
     "enrolled_suppression_marker": null
   },
   {
@@ -5574,9 +5574,9 @@
     "units_in_system": 2921.0,
     "enrolled": 1846.0,
     "throughput_hh_per_unit": 0.6319753509,
-    "pct_utilization": 0.8858271451,
+    "pct_utilization": 0.8861762396,
     "beds_in_system": 3435.0,
-    "bed_pct_utilization": 0.8911413586,
+    "bed_pct_utilization": 0.8914373974,
     "enrolled_suppression_marker": null
   },
   {
@@ -5636,7 +5636,7 @@
     "throughput_hh_per_unit": 0.0623824451,
     "pct_utilization": 0.8063969319,
     "beds_in_system": 8770.0,
-    "bed_pct_utilization": 0.6777290357,
+    "bed_pct_utilization": 0.6779579991,
     "enrolled_suppression_marker": null
   },
   {
@@ -5790,9 +5790,9 @@
     "units_in_system": 3079.0,
     "enrolled": 1950.0,
     "throughput_hh_per_unit": 0.6333225073,
-    "pct_utilization": 0.8238044181,
+    "pct_utilization": 0.8241329391,
     "beds_in_system": 3581.0,
-    "bed_pct_utilization": 0.8514415165,
+    "bed_pct_utilization": 0.8517235288,
     "enrolled_suppression_marker": null
   },
   {
@@ -5992,11 +5992,11 @@
     "project_type": "es",
     "subregion": "Seattle Metro",
     "units_in_system": 2949.0,
-    "enrolled": 1508.0,
-    "throughput_hh_per_unit": 0.511359783,
-    "pct_utilization": 0.8482510152,
+    "enrolled": 1511.0,
+    "throughput_hh_per_unit": 0.512377077,
+    "pct_utilization": 0.8489057255,
     "beds_in_system": 3451.0,
-    "bed_pct_utilization": 0.8703002605,
+    "bed_pct_utilization": 0.8708586294,
     "enrolled_suppression_marker": null
   },
   {
@@ -6196,11 +6196,11 @@
     "project_type": "es",
     "subregion": "Seattle Metro",
     "units_in_system": 2862.0,
-    "enrolled": 1738.0,
-    "throughput_hh_per_unit": 0.607267645,
-    "pct_utilization": 0.8555662776,
+    "enrolled": 1734.0,
+    "throughput_hh_per_unit": 0.605870021,
+    "pct_utilization": 0.8561559906,
     "beds_in_system": 3333.0,
-    "bed_pct_utilization": 0.8889370591,
+    "bed_pct_utilization": 0.8894428461,
     "enrolled_suppression_marker": null
   },
   {
@@ -6607,8 +6607,8 @@
     "enrolled": 1932.0,
     "throughput_hh_per_unit": 0.6491935484,
     "pct_utilization": 0.8435211484,
-    "beds_in_system": 3481.0,
-    "bed_pct_utilization": 0.8576420531,
+    "beds_in_system": 3465.0,
+    "bed_pct_utilization": 0.8617096258,
     "enrolled_suppression_marker": null
   },
   {
@@ -6712,7 +6712,7 @@
     "project_type": "rrh",
     "subregion": "Seattle Metro",
     "units_in_system": 0.0,
-    "enrolled": 395.0,
+    "enrolled": 396.0,
     "throughput_hh_per_unit": null,
     "pct_utilization": null,
     "beds_in_system": 0.0,
@@ -6810,9 +6810,9 @@
     "units_in_system": 2855.0,
     "enrolled": 1483.0,
     "throughput_hh_per_unit": 0.5194395797,
-    "pct_utilization": 0.8751743209,
-    "beds_in_system": 3344.0,
-    "bed_pct_utilization": 0.879531301,
+    "pct_utilization": 0.8751703591,
+    "beds_in_system": 3328.0,
+    "bed_pct_utilization": 0.8838622987,
     "enrolled_suppression_marker": null
   },
   {
@@ -7026,9 +7026,9 @@
     "units_in_system": 2936.0,
     "enrolled": 1595.0,
     "throughput_hh_per_unit": 0.5432561308,
-    "pct_utilization": 0.8464440413,
-    "beds_in_system": 3425.0,
-    "bed_pct_utilization": 0.8585564943,
+    "pct_utilization": 0.8461034393,
+    "beds_in_system": 3409.0,
+    "bed_pct_utilization": 0.8622928238,
     "enrolled_suppression_marker": null
   },
   {
@@ -7218,9 +7218,9 @@
     "units_in_system": 304.0,
     "enrolled": 339.0,
     "throughput_hh_per_unit": 1.1151315789,
-    "pct_utilization": 0.9392907998,
+    "pct_utilization": 0.9412704477,
     "beds_in_system": 395.0,
-    "bed_pct_utilization": 0.9656128077,
+    "bed_pct_utilization": 0.971747612,
     "enrolled_suppression_marker": null
   },
   {
@@ -7242,20 +7242,20 @@
     "units_in_system": 2986.0,
     "enrolled": 1911.0,
     "throughput_hh_per_unit": 0.6399866042,
-    "pct_utilization": 0.8516685639,
-    "beds_in_system": 3502.0,
-    "bed_pct_utilization": 0.8624814555,
+    "pct_utilization": 0.8522761796,
+    "beds_in_system": 3486.0,
+    "bed_pct_utilization": 0.8669858771,
     "enrolled_suppression_marker": null
   },
   {
     "quarter": "2025-10-01",
     "project_type": "es",
     "subregion": "Snoqualmie Valley",
-    "units_in_system": 15.0,
+    "units_in_system": 25.0,
     "enrolled": 21.0,
-    "throughput_hh_per_unit": 1.4,
+    "throughput_hh_per_unit": 0.84,
     "pct_utilization": 1.0673913043,
-    "beds_in_system": 30.0,
+    "beds_in_system": 42.0,
     "bed_pct_utilization": 0.9278985507,
     "enrolled_suppression_marker": null
   },
@@ -7302,9 +7302,9 @@
     "units_in_system": 165.0,
     "enrolled": null,
     "throughput_hh_per_unit": null,
-    "pct_utilization": 0.9361001318,
+    "pct_utilization": 0.9374176548,
     "beds_in_system": 229.0,
-    "bed_pct_utilization": 0.9222517562,
+    "bed_pct_utilization": 0.9232010632,
     "enrolled_suppression_marker": "*"
   },
   {
@@ -7312,11 +7312,11 @@
     "project_type": "ph",
     "subregion": "Seattle Metro",
     "units_in_system": 5839.0,
-    "enrolled": 362.0,
-    "throughput_hh_per_unit": 0.0619969173,
-    "pct_utilization": 0.94890666,
+    "enrolled": 364.0,
+    "throughput_hh_per_unit": 0.0623394417,
+    "pct_utilization": 0.9490420116,
     "beds_in_system": 6524.0,
-    "bed_pct_utilization": 0.9438339541,
+    "bed_pct_utilization": 0.943954969,
     "enrolled_suppression_marker": null
   },
   {
@@ -7360,7 +7360,7 @@
     "project_type": "rrh",
     "subregion": "Seattle Metro",
     "units_in_system": 0.0,
-    "enrolled": 443.0,
+    "enrolled": 444.0,
     "throughput_hh_per_unit": null,
     "pct_utilization": null,
     "beds_in_system": 0.0,
@@ -7434,9 +7434,9 @@
     "units_in_system": 307.0,
     "enrolled": 307.0,
     "throughput_hh_per_unit": 1.0,
-    "pct_utilization": 0.9432977461,
+    "pct_utilization": 0.9463480766,
     "beds_in_system": 411.0,
-    "bed_pct_utilization": 0.9608645311,
+    "bed_pct_utilization": 0.970127364,
     "enrolled_suppression_marker": null
   },
   {
@@ -7456,22 +7456,22 @@
     "project_type": "es",
     "subregion": "Seattle Metro",
     "units_in_system": 3091.0,
-    "enrolled": 2277.0,
-    "throughput_hh_per_unit": 0.7366548043,
-    "pct_utilization": 0.8725047426,
+    "enrolled": 2276.0,
+    "throughput_hh_per_unit": 0.7363312844,
+    "pct_utilization": 0.8746824218,
     "beds_in_system": 3675.0,
-    "bed_pct_utilization": 0.8838159724,
+    "bed_pct_utilization": 0.8856712954,
     "enrolled_suppression_marker": null
   },
   {
     "quarter": "2026-01-01",
     "project_type": "es",
     "subregion": "Snoqualmie Valley",
-    "units_in_system": 25.0,
+    "units_in_system": 35.0,
     "enrolled": 54.0,
-    "throughput_hh_per_unit": 2.16,
+    "throughput_hh_per_unit": 1.5428571429,
     "pct_utilization": 0.8448453608,
-    "beds_in_system": 31.0,
+    "beds_in_system": 43.0,
     "bed_pct_utilization": 0.7810801015,
     "enrolled_suppression_marker": null
   },
@@ -7480,11 +7480,11 @@
     "project_type": "es",
     "subregion": "South King County",
     "units_in_system": 345.0,
-    "enrolled": 163.0,
-    "throughput_hh_per_unit": 0.4724637681,
-    "pct_utilization": 0.7608574416,
-    "beds_in_system": 645.0,
-    "bed_pct_utilization": 0.7627427899,
+    "enrolled": 161.0,
+    "throughput_hh_per_unit": 0.4666666667,
+    "pct_utilization": 0.7599163472,
+    "beds_in_system": 565.0,
+    "bed_pct_utilization": 0.8017529388,
     "enrolled_suppression_marker": null
   },
   {
@@ -7518,9 +7518,9 @@
     "units_in_system": 164.0,
     "enrolled": null,
     "throughput_hh_per_unit": null,
-    "pct_utilization": 0.9454607046,
+    "pct_utilization": 0.9547425474,
     "beds_in_system": 228.0,
-    "bed_pct_utilization": 0.9346003899,
+    "bed_pct_utilization": 0.9412768031,
     "enrolled_suppression_marker": "**"
   },
   {
@@ -7530,9 +7530,9 @@
     "units_in_system": 5941.0,
     "enrolled": 247.0,
     "throughput_hh_per_unit": 0.0415754923,
-    "pct_utilization": 0.937843238,
+    "pct_utilization": 0.9383871309,
     "beds_in_system": 6673.0,
-    "bed_pct_utilization": 0.9276985401,
+    "bed_pct_utilization": 0.9281822518,
     "enrolled_suppression_marker": null
   },
   {
@@ -7544,7 +7544,7 @@
     "throughput_hh_per_unit": null,
     "pct_utilization": 0.885380117,
     "beds_in_system": 66.0,
-    "bed_pct_utilization": 0.9141414141,
+    "bed_pct_utilization": 0.902020202,
     "enrolled_suppression_marker": "*"
   },
   {
@@ -7576,7 +7576,7 @@
     "project_type": "rrh",
     "subregion": "Seattle Metro",
     "units_in_system": 0.0,
-    "enrolled": 444.0,
+    "enrolled": 440.0,
     "throughput_hh_per_unit": null,
     "pct_utilization": null,
     "beds_in_system": 0.0,
@@ -7588,7 +7588,7 @@
     "project_type": "rrh",
     "subregion": "South King County",
     "units_in_system": 0.0,
-    "enrolled": 21.0,
+    "enrolled": 24.0,
     "throughput_hh_per_unit": null,
     "pct_utilization": null,
     "beds_in_system": 0.0,
@@ -7626,9 +7626,9 @@
     "units_in_system": 394.0,
     "enrolled": 65.0,
     "throughput_hh_per_unit": 0.1649746193,
-    "pct_utilization": 0.8453719478,
+    "pct_utilization": 0.8459398069,
     "beds_in_system": 677.0,
-    "bed_pct_utilization": 0.8695172187,
+    "bed_pct_utilization": 0.8698467622,
     "enrolled_suppression_marker": null
   },
   {
@@ -7650,9 +7650,9 @@
     "units_in_system": 307.0,
     "enrolled": 231.0,
     "throughput_hh_per_unit": 0.7524429967,
-    "pct_utilization": 0.9257257401,
+    "pct_utilization": 0.9297347604,
     "beds_in_system": 411.0,
-    "bed_pct_utilization": 0.9380230475,
+    "bed_pct_utilization": 0.9505628192,
     "enrolled_suppression_marker": null
   },
   {
@@ -7672,11 +7672,11 @@
     "project_type": "es",
     "subregion": "Seattle Metro",
     "units_in_system": 3077.0,
-    "enrolled": 1808.0,
-    "throughput_hh_per_unit": 0.5875853104,
-    "pct_utilization": 0.8816602499,
+    "enrolled": 1806.0,
+    "throughput_hh_per_unit": 0.5869353266,
+    "pct_utilization": 0.886769383,
     "beds_in_system": 3640.0,
-    "bed_pct_utilization": 0.8923644382,
+    "bed_pct_utilization": 0.8969097811,
     "enrolled_suppression_marker": null
   },
   {
@@ -7698,9 +7698,9 @@
     "units_in_system": 345.0,
     "enrolled": 165.0,
     "throughput_hh_per_unit": 0.4782608696,
-    "pct_utilization": 0.7149546106,
-    "beds_in_system": 645.0,
-    "bed_pct_utilization": 0.6323536928,
+    "pct_utilization": 0.7097945533,
+    "beds_in_system": 565.0,
+    "bed_pct_utilization": 0.7218904989,
     "enrolled_suppression_marker": null
   },
   {
@@ -7734,9 +7734,9 @@
     "units_in_system": 164.0,
     "enrolled": null,
     "throughput_hh_per_unit": null,
-    "pct_utilization": 0.941771643,
+    "pct_utilization": 0.9559769499,
     "beds_in_system": 228.0,
-    "bed_pct_utilization": 0.9227395412,
+    "bed_pct_utilization": 0.9329573935,
     "enrolled_suppression_marker": "*"
   },
   {
@@ -7746,9 +7746,9 @@
     "units_in_system": 6061.0,
     "enrolled": 212.0,
     "throughput_hh_per_unit": 0.0349777264,
-    "pct_utilization": 0.9285550026,
+    "pct_utilization": 0.929329519,
     "beds_in_system": 6793.0,
-    "bed_pct_utilization": 0.920652532,
+    "bed_pct_utilization": 0.9213424957,
     "enrolled_suppression_marker": null
   },
   {
@@ -7760,7 +7760,7 @@
     "throughput_hh_per_unit": null,
     "pct_utilization": 0.8820127241,
     "beds_in_system": 66.0,
-    "bed_pct_utilization": 0.9059274059,
+    "bed_pct_utilization": 0.8453213453,
     "enrolled_suppression_marker": "*"
   },
   {
@@ -7792,7 +7792,7 @@
     "project_type": "rrh",
     "subregion": "Seattle Metro",
     "units_in_system": 0.0,
-    "enrolled": 349.0,
+    "enrolled": 345.0,
     "throughput_hh_per_unit": null,
     "pct_utilization": null,
     "beds_in_system": 0.0,
@@ -7804,7 +7804,7 @@
     "project_type": "rrh",
     "subregion": "South King County",
     "units_in_system": 0.0,
-    "enrolled": 20.0,
+    "enrolled": 24.0,
     "throughput_hh_per_unit": null,
     "pct_utilization": null,
     "beds_in_system": 0.0,
@@ -7842,9 +7842,9 @@
     "units_in_system": 394.0,
     "enrolled": 50.0,
     "throughput_hh_per_unit": 0.1269035533,
-    "pct_utilization": 0.7786299994,
+    "pct_utilization": 0.7832041055,
     "beds_in_system": 677.0,
-    "bed_pct_utilization": 0.8057850569,
+    "bed_pct_utilization": 0.8084470921,
     "enrolled_suppression_marker": null
   },
   {
@@ -7866,9 +7866,9 @@
     "units_in_system": 307.0,
     "enrolled": 180.0,
     "throughput_hh_per_unit": 0.5863192182,
-    "pct_utilization": 0.9165132418,
+    "pct_utilization": 0.926533069,
     "beds_in_system": 411.0,
-    "bed_pct_utilization": 0.9029408653,
+    "bed_pct_utilization": 0.9322437321,
     "enrolled_suppression_marker": null
   },
   {
@@ -7888,11 +7888,11 @@
     "project_type": "es",
     "subregion": "Seattle Metro",
     "units_in_system": 3144.0,
-    "enrolled": 1676.0,
-    "throughput_hh_per_unit": 0.5330788804,
-    "pct_utilization": 0.8779395573,
+    "enrolled": 1677.0,
+    "throughput_hh_per_unit": 0.5333969466,
+    "pct_utilization": 0.8845037623,
     "beds_in_system": 3754.0,
-    "bed_pct_utilization": 0.8803518506,
+    "bed_pct_utilization": 0.886430185,
     "enrolled_suppression_marker": null
   },
   {
@@ -7914,9 +7914,9 @@
     "units_in_system": 345.0,
     "enrolled": 144.0,
     "throughput_hh_per_unit": 0.4173913043,
-    "pct_utilization": 0.7276307498,
-    "beds_in_system": 645.0,
-    "bed_pct_utilization": 0.6127569936,
+    "pct_utilization": 0.7236294896,
+    "beds_in_system": 565.0,
+    "bed_pct_utilization": 0.6988457099,
     "enrolled_suppression_marker": null
   },
   {
@@ -7936,11 +7936,11 @@
     "project_type": "ph",
     "subregion": "East King County",
     "units_in_system": 556.0,
-    "enrolled": 32.0,
-    "throughput_hh_per_unit": 0.0575539568,
-    "pct_utilization": 0.7735789577,
+    "enrolled": 39.0,
+    "throughput_hh_per_unit": 0.0701438849,
+    "pct_utilization": 0.7809082849,
     "beds_in_system": 819.0,
-    "bed_pct_utilization": 0.776213793,
+    "bed_pct_utilization": 0.7952795827,
     "enrolled_suppression_marker": null
   },
   {
@@ -7950,9 +7950,9 @@
     "units_in_system": 164.0,
     "enrolled": null,
     "throughput_hh_per_unit": null,
-    "pct_utilization": 0.9649390244,
+    "pct_utilization": 0.9846898197,
     "beds_in_system": 228.0,
-    "bed_pct_utilization": 0.9302536232,
+    "bed_pct_utilization": 0.9444603356,
     "enrolled_suppression_marker": "*"
   },
   {
@@ -7960,11 +7960,11 @@
     "project_type": "ph",
     "subregion": "Seattle Metro",
     "units_in_system": 6035.0,
-    "enrolled": 280.0,
-    "throughput_hh_per_unit": 0.0463960232,
-    "pct_utilization": 0.9234105504,
+    "enrolled": 279.0,
+    "throughput_hh_per_unit": 0.0462303231,
+    "pct_utilization": 0.9245727712,
     "beds_in_system": 6759.0,
-    "bed_pct_utilization": 0.9208630313,
+    "bed_pct_utilization": 0.9219017221,
     "enrolled_suppression_marker": null
   },
   {
@@ -7976,7 +7976,7 @@
     "throughput_hh_per_unit": null,
     "pct_utilization": 0.959382151,
     "beds_in_system": 66.0,
-    "bed_pct_utilization": 0.9606389987,
+    "bed_pct_utilization": 0.9000329381,
     "enrolled_suppression_marker": "*"
   },
   {
@@ -7984,11 +7984,11 @@
     "project_type": "ph",
     "subregion": "South King County",
     "units_in_system": 812.0,
-    "enrolled": 47.0,
-    "throughput_hh_per_unit": 0.0578817734,
-    "pct_utilization": 0.8815056757,
+    "enrolled": 49.0,
+    "throughput_hh_per_unit": 0.0603448276,
+    "pct_utilization": 0.8823490041,
     "beds_in_system": 1152.0,
-    "bed_pct_utilization": 0.8813688859,
+    "bed_pct_utilization": 0.880151721,
     "enrolled_suppression_marker": null
   },
   {
@@ -8008,7 +8008,7 @@
     "project_type": "rrh",
     "subregion": "Seattle Metro",
     "units_in_system": 0.0,
-    "enrolled": 323.0,
+    "enrolled": 322.0,
     "throughput_hh_per_unit": null,
     "pct_utilization": null,
     "beds_in_system": 0.0,
@@ -8034,9 +8034,9 @@
     "units_in_system": 93.0,
     "enrolled": 12.0,
     "throughput_hh_per_unit": 0.1290322581,
-    "pct_utilization": 0.9885460496,
+    "pct_utilization": 0.9837540907,
     "beds_in_system": 271.0,
-    "bed_pct_utilization": 0.9573640302,
+    "bed_pct_utilization": 0.9524306113,
     "enrolled_suppression_marker": null
   },
   {
@@ -8056,11 +8056,11 @@
     "project_type": "th",
     "subregion": "Seattle Metro",
     "units_in_system": 394.0,
-    "enrolled": 77.0,
-    "throughput_hh_per_unit": 0.1954314721,
-    "pct_utilization": 0.708977047,
+    "enrolled": 79.0,
+    "throughput_hh_per_unit": 0.2005076142,
+    "pct_utilization": 0.7123703377,
     "beds_in_system": 677.0,
-    "bed_pct_utilization": 0.759777792,
+    "bed_pct_utilization": 0.761752617,
     "enrolled_suppression_marker": null
   },
   {

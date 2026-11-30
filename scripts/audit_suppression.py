@@ -35,8 +35,11 @@ Checks
      number, a band that isn't 1-10/11-20/..., a band next to an inactive
      cell hidden by anything but "*", or a deceased count of 1..10 pinned
      by one dimension's categories vs overall
-  O  a length-of-time table publishing n (it never should: medians are
+  O  a length-of-time table publishing n (it never should: means are
      published for every group with anyone in it, so n is what identifies)
+  P  length distribution (dashboard_length_distribution_yearly): a
+     visible bucket or panel total of 1..10, or hidden buckets a reader can
+     pin from the panel total (one hidden, or k hidden summing to k or 10k)
   INFO  relationships whose hidden cells sum to < 11 (bounded, not exact)
 
 Not a finding: capacity pct_utilization/bed_pct_utilization are unit/bed
@@ -246,13 +249,38 @@ def audit_deceased(label, rows, vals, markers, cons):
 
 # ---------------------------------------------------------------- length
 def audit_length(path):
-    """O: length tables publish medians for every group with anyone in it,
+    """O: length tables publish means for every group with anyone in it,
     so they must never publish the group's size."""
     label = os.path.basename(path)
     for r in load(path):
         if "n" in r:
             k = (r[pcol(r)], r["population_segment"], r.get("exit_type"), r["dimension"], r["category"])
             findings["O. length table publishes n"].append(f"{label}: {k} n={r['n']}")
+
+
+def audit_length_distribution(path):
+    """P: each panel's buckets add up to its published total, so they're a
+    sibling group like any other: no visible 1..10, and the hidden ones
+    can't be solved for from the total."""
+    label = os.path.basename(path)
+    panels = collections.defaultdict(list)
+    for r in load(path):
+        panels[(r["year"], r["population_segment"], r["dimension"], r["category"], r["exit_type"])].append(r)
+    for k, rows in panels.items():
+        total = rows[0].get("total")
+        if isnum(total) and 0 < total < T:
+            findings["P. length distribution"].append(f"{label}: {k} total={total:g}")
+        for r in rows:
+            if isnum(r["count"]) and 0 < r["count"] < T:
+                findings["P. length distribution"].append(f"{label}: {k} bucket {r['bucket']}={r['count']:g}")
+        if not isnum(total):
+            continue
+        hidden = [r for r in rows if not isnum(r["count"])]
+        resid = total - sum(r["count"] for r in rows if isnum(r["count"]))
+        if len(hidden) == 1 and resid > 0:
+            findings["P. length distribution"].append(f"{label}: {k} bucket {hidden[0]['bucket']} = {resid:g} (from total)")
+        elif len(hidden) > 1 and all(r["suppression_marker"] == "*" for r in hidden) and resid in (len(hidden), 10 * len(hidden)):
+            findings["P. length distribution"].append(f"{label}: {k} {len(hidden)} hidden buckets forced to {resid // len(hidden):g} each")
 
 
 # ---------------------------------------------------------------- returns
@@ -327,7 +355,10 @@ def main():
     for p in sorted(glob.glob(f"{DATA}/dashboard_flow_monthly_*.json")):
         audit_flow(os.path.basename(p), [p])
     for p in sorted(glob.glob(f"{DATA}/dashboard_length*.json")):
-        audit_length(p)
+        if "distribution" in p:
+            audit_length_distribution(p)
+        else:
+            audit_length(p)
     audit_returns(f"{DATA}/dashboard_return_cohorts.json")
     for p in sorted(glob.glob(f"{DATA}/dashboard_capacity_*.json")):
         audit_capacity(p)

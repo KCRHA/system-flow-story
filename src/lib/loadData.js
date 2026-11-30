@@ -53,6 +53,10 @@ export async function loadDashboardData() {
     capacityYearly,
     flowYtdPrior,
     lengthHeadlineYtdPrior,
+    lengthDistribution,
+    lengthHeadlineByExit,
+    lengthHeadlineByExitQuarterly,
+    lengthHeadlineByExitYtdPrior,
   ] = await Promise.all([
     fetchJson("dashboard_flow_yearly.json"),
     // dashboard_flow_quarterly is NOT fetched here — it's pre-split one
@@ -83,10 +87,21 @@ export async function loadDashboardData() {
     // complete; a missing file resolves to [] the same way.
     fetchJson("dashboard_flow_ytd_prior.json").catch(() => []),
     fetchJson("dashboard_length_headline_ytd_prior.json").catch(() => []),
+    // LengthSection's per-status length distribution (yearly only). Not in
+    // every published data set yet, so a missing file resolves to [].
+    fetchJson("dashboard_length_distribution_yearly.json").catch(() => []),
+    // Length headline split by outflow type (LengthV4's dropdown).
+    fetchJson("dashboard_length_headline_by_exit_yearly.json").catch(() => []),
+    fetchJson("dashboard_length_headline_by_exit_quarterly.json").catch(() => []),
+    fetchJson("dashboard_length_headline_by_exit_ytd_prior.json").catch(() => []),
   ]);
   return {
     flowYtdPrior,
     lengthHeadlineYtdPrior,
+    lengthDistribution,
+    lengthHeadlineByExit,
+    lengthHeadlineByExitQuarterly,
+    lengthHeadlineByExitYtdPrior,
     flowYearly,
     length,
     lengthByExit,

@@ -1643,7 +1643,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 169.0,
+    "count": 168.0,
     "suppression_marker": null
   },
   {
@@ -1652,7 +1652,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 257.0,
+    "count": 258.0,
     "suppression_marker": null
   },
   {
@@ -2030,7 +2030,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 136.0,
+    "count": 135.0,
     "suppression_marker": null
   },
   {
@@ -2093,7 +2093,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 19.0,
+    "count": 18.0,
     "suppression_marker": null
   },
   {
@@ -2129,8 +2129,8 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 16.0,
-    "suppression_marker": null
+    "count": null,
+    "suppression_marker": "**"
   },
   {
     "quarter": "2019-04-01",
@@ -2192,8 +2192,8 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_housed_to_inactive",
-    "count": null,
-    "suppression_marker": "*"
+    "count": 0.0,
+    "suppression_marker": null
   },
   {
     "quarter": "2019-04-01",
@@ -2318,7 +2318,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 38.0,
+    "count": 37.0,
     "suppression_marker": null
   },
   {
@@ -2327,7 +2327,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 76.0,
+    "count": 77.0,
     "suppression_marker": null
   },
   {
@@ -2480,7 +2480,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 599.0,
+    "count": 598.0,
     "suppression_marker": null
   },
   {
@@ -2507,7 +2507,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 25.0,
+    "count": 24.0,
     "suppression_marker": null
   },
   {
@@ -2543,7 +2543,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 74.0,
+    "count": 73.0,
     "suppression_marker": null
   },
   {
@@ -3605,7 +3605,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 95.0,
+    "count": 94.0,
     "suppression_marker": null
   },
   {
@@ -3650,7 +3650,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 76.0,
+    "count": 75.0,
     "suppression_marker": null
   },
   {
@@ -4055,7 +4055,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 439.0,
+    "count": 438.0,
     "suppression_marker": null
   },
   {
@@ -4091,7 +4091,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 57.0,
+    "count": 56.0,
     "suppression_marker": null
   },
   {
@@ -4100,7 +4100,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 338.0,
+    "count": 337.0,
     "suppression_marker": null
   },
   {
@@ -4271,7 +4271,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 47.0,
+    "count": 46.0,
     "suppression_marker": null
   },
   {
@@ -5180,7 +5180,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 137.0,
+    "count": 136.0,
     "suppression_marker": null
   },
   {
@@ -5189,7 +5189,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 78.0,
+    "count": 77.0,
     "suppression_marker": null
   },
   {
@@ -5225,7 +5225,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 111.0,
+    "count": 110.0,
     "suppression_marker": null
   },
   {
@@ -5288,7 +5288,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 69.0,
+    "count": 68.0,
     "suppression_marker": null
   },
   {
@@ -5630,7 +5630,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 633.0,
+    "count": 632.0,
     "suppression_marker": null
   },
   {
@@ -5639,7 +5639,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 331.0,
+    "count": 330.0,
     "suppression_marker": null
   },
   {
@@ -5675,7 +5675,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 467.0,
+    "count": 466.0,
     "suppression_marker": null
   },
   {
@@ -5738,7 +5738,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 262.0,
+    "count": 261.0,
     "suppression_marker": null
   },
   {
@@ -6755,7 +6755,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 148.0,
+    "count": 147.0,
     "suppression_marker": null
   },
   {
@@ -6764,7 +6764,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 97.0,
+    "count": 96.0,
     "suppression_marker": null
   },
   {
@@ -6800,7 +6800,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 115.0,
+    "count": 114.0,
     "suppression_marker": null
   },
   {
@@ -6863,7 +6863,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 81.0,
+    "count": 80.0,
     "suppression_marker": null
   },
   {
@@ -7205,7 +7205,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 662.0,
+    "count": 660.0,
     "suppression_marker": null
   },
   {
@@ -7214,7 +7214,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 378.0,
+    "count": 376.0,
     "suppression_marker": null
   },
   {
@@ -7250,7 +7250,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 455.0,
+    "count": 453.0,
     "suppression_marker": null
   },
   {
@@ -7313,7 +7313,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 280.0,
+    "count": 278.0,
     "suppression_marker": null
   },
   {
@@ -8330,7 +8330,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 126.0,
+    "count": 125.0,
     "suppression_marker": null
   },
   {
@@ -8339,7 +8339,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 89.0,
+    "count": 88.0,
     "suppression_marker": null
   },
   {
@@ -8375,7 +8375,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 106.0,
+    "count": 105.0,
     "suppression_marker": null
   },
   {
@@ -8438,7 +8438,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 77.0,
+    "count": 76.0,
     "suppression_marker": null
   },
   {
@@ -8780,7 +8780,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 485.0,
+    "count": 484.0,
     "suppression_marker": null
   },
   {
@@ -8789,7 +8789,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 317.0,
+    "count": 316.0,
     "suppression_marker": null
   },
   {
@@ -8825,7 +8825,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 373.0,
+    "count": 372.0,
     "suppression_marker": null
   },
   {
@@ -8888,7 +8888,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 246.0,
+    "count": 245.0,
     "suppression_marker": null
   },
   {
@@ -9905,7 +9905,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 148.0,
+    "count": 147.0,
     "suppression_marker": null
   },
   {
@@ -9914,7 +9914,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 95.0,
+    "count": 94.0,
     "suppression_marker": null
   },
   {
@@ -9950,7 +9950,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 116.0,
+    "count": 115.0,
     "suppression_marker": null
   },
   {
@@ -10013,7 +10013,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 75.0,
+    "count": 74.0,
     "suppression_marker": null
   },
   {
@@ -10355,7 +10355,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 596.0,
+    "count": 595.0,
     "suppression_marker": null
   },
   {
@@ -10364,7 +10364,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 301.0,
+    "count": 300.0,
     "suppression_marker": null
   },
   {
@@ -10400,7 +10400,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 434.0,
+    "count": 433.0,
     "suppression_marker": null
   },
   {
@@ -10463,7 +10463,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 233.0,
+    "count": 232.0,
     "suppression_marker": null
   },
   {
@@ -11480,7 +11480,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 145.0,
+    "count": 144.0,
     "suppression_marker": null
   },
   {
@@ -11489,7 +11489,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 97.0,
+    "count": 96.0,
     "suppression_marker": null
   },
   {
@@ -11525,7 +11525,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 115.0,
+    "count": 114.0,
     "suppression_marker": null
   },
   {
@@ -11588,7 +11588,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 84.0,
+    "count": 83.0,
     "suppression_marker": null
   },
   {
@@ -11930,7 +11930,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 566.0,
+    "count": 565.0,
     "suppression_marker": null
   },
   {
@@ -11939,7 +11939,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 332.0,
+    "count": 331.0,
     "suppression_marker": null
   },
   {
@@ -11975,7 +11975,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 404.0,
+    "count": 403.0,
     "suppression_marker": null
   },
   {
@@ -12038,7 +12038,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 255.0,
+    "count": 254.0,
     "suppression_marker": null
   },
   {
@@ -13055,7 +13055,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 153.0,
+    "count": 152.0,
     "suppression_marker": null
   },
   {
@@ -13064,7 +13064,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 108.0,
+    "count": 107.0,
     "suppression_marker": null
   },
   {
@@ -13100,7 +13100,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 127.0,
+    "count": 126.0,
     "suppression_marker": null
   },
   {
@@ -13163,7 +13163,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 96.0,
+    "count": 95.0,
     "suppression_marker": null
   },
   {
@@ -13505,7 +13505,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 572.0,
+    "count": 571.0,
     "suppression_marker": null
   },
   {
@@ -13514,7 +13514,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 323.0,
+    "count": 322.0,
     "suppression_marker": null
   },
   {
@@ -13550,7 +13550,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 458.0,
+    "count": 457.0,
     "suppression_marker": null
   },
   {
@@ -13613,7 +13613,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 276.0,
+    "count": 275.0,
     "suppression_marker": null
   },
   {
@@ -14630,7 +14630,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 147.0,
+    "count": 146.0,
     "suppression_marker": null
   },
   {
@@ -14639,7 +14639,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 107.0,
+    "count": 106.0,
     "suppression_marker": null
   },
   {
@@ -14675,7 +14675,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 112.0,
+    "count": 111.0,
     "suppression_marker": null
   },
   {
@@ -14738,7 +14738,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 87.0,
+    "count": 86.0,
     "suppression_marker": null
   },
   {
@@ -15080,7 +15080,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 557.0,
+    "count": 556.0,
     "suppression_marker": null
   },
   {
@@ -15089,7 +15089,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 337.0,
+    "count": 336.0,
     "suppression_marker": null
   },
   {
@@ -15125,7 +15125,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 414.0,
+    "count": 413.0,
     "suppression_marker": null
   },
   {
@@ -15188,7 +15188,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 268.0,
+    "count": 267.0,
     "suppression_marker": null
   },
   {
@@ -16493,7 +16493,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 19.0,
+    "count": 20.0,
     "suppression_marker": null
   },
   {
@@ -16502,7 +16502,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 45.0,
+    "count": 44.0,
     "suppression_marker": null
   },
   {
@@ -16718,7 +16718,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 30.0,
+    "count": 31.0,
     "suppression_marker": null
   },
   {
@@ -16727,7 +16727,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 106.0,
+    "count": 105.0,
     "suppression_marker": null
   },
   {
@@ -19805,7 +19805,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 507.0,
+    "count": 506.0,
     "suppression_marker": null
   },
   {
@@ -19841,7 +19841,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 52.0,
+    "count": 51.0,
     "suppression_marker": null
   },
   {
@@ -19850,7 +19850,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 378.0,
+    "count": 377.0,
     "suppression_marker": null
   },
   {
@@ -21380,7 +21380,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 526.0,
+    "count": 525.0,
     "suppression_marker": null
   },
   {
@@ -21389,7 +21389,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 317.0,
+    "count": 316.0,
     "suppression_marker": null
   },
   {
@@ -21425,7 +21425,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 400.0,
+    "count": 399.0,
     "suppression_marker": null
   },
   {
@@ -21488,7 +21488,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 252.0,
+    "count": 251.0,
     "suppression_marker": null
   },
   {
@@ -22280,7 +22280,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 196.0,
+    "count": 195.0,
     "suppression_marker": null
   },
   {
@@ -22298,7 +22298,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 51.0,
+    "count": 50.0,
     "suppression_marker": null
   },
   {
@@ -22325,7 +22325,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 135.0,
+    "count": 134.0,
     "suppression_marker": null
   },
   {
@@ -22424,7 +22424,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 34.0,
+    "count": 33.0,
     "suppression_marker": null
   },
   {
@@ -22955,7 +22955,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 520.0,
+    "count": 519.0,
     "suppression_marker": null
   },
   {
@@ -22964,7 +22964,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 326.0,
+    "count": 325.0,
     "suppression_marker": null
   },
   {
@@ -23000,7 +23000,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 380.0,
+    "count": 379.0,
     "suppression_marker": null
   },
   {
@@ -23063,7 +23063,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 248.0,
+    "count": 247.0,
     "suppression_marker": null
   },
   {
@@ -23675,7 +23675,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 976.0,
+    "count": 975.0,
     "suppression_marker": null
   },
   {
@@ -23693,7 +23693,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 141.0,
+    "count": 142.0,
     "suppression_marker": null
   },
   {
@@ -23729,7 +23729,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 117.0,
+    "count": 118.0,
     "suppression_marker": null
   },
   {
@@ -23738,7 +23738,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 701.0,
+    "count": 700.0,
     "suppression_marker": null
   },
   {
@@ -23855,7 +23855,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 183.0,
+    "count": 182.0,
     "suppression_marker": null
   },
   {
@@ -23864,7 +23864,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 115.0,
+    "count": 114.0,
     "suppression_marker": null
   },
   {
@@ -23945,8 +23945,8 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": null,
-    "suppression_marker": "**"
+    "count": 17.0,
+    "suppression_marker": null
   },
   {
     "quarter": "2022-10-01",
@@ -24530,7 +24530,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 494.0,
+    "count": 493.0,
     "suppression_marker": null
   },
   {
@@ -24539,7 +24539,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 303.0,
+    "count": 302.0,
     "suppression_marker": null
   },
   {
@@ -24575,7 +24575,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 334.0,
+    "count": 332.0,
     "suppression_marker": null
   },
   {
@@ -24593,7 +24593,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 44.0,
+    "count": 45.0,
     "suppression_marker": null
   },
   {
@@ -24629,7 +24629,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 29.0,
+    "count": 30.0,
     "suppression_marker": null
   },
   {
@@ -24638,7 +24638,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 225.0,
+    "count": 223.0,
     "suppression_marker": null
   },
   {
@@ -25205,7 +25205,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1296.0,
+    "count": 1295.0,
     "suppression_marker": null
   },
   {
@@ -25214,7 +25214,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 871.0,
+    "count": 870.0,
     "suppression_marker": null
   },
   {
@@ -25250,7 +25250,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 1022.0,
+    "count": 1021.0,
     "suppression_marker": null
   },
   {
@@ -25313,7 +25313,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 699.0,
+    "count": 698.0,
     "suppression_marker": null
   },
   {
@@ -26105,7 +26105,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 475.0,
+    "count": 473.0,
     "suppression_marker": null
   },
   {
@@ -26114,7 +26114,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 278.0,
+    "count": 276.0,
     "suppression_marker": null
   },
   {
@@ -26150,7 +26150,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 353.0,
+    "count": 351.0,
     "suppression_marker": null
   },
   {
@@ -26213,7 +26213,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 217.0,
+    "count": 215.0,
     "suppression_marker": null
   },
   {
@@ -26780,7 +26780,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1319.0,
+    "count": 1318.0,
     "suppression_marker": null
   },
   {
@@ -26789,7 +26789,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 927.0,
+    "count": 926.0,
     "suppression_marker": null
   },
   {
@@ -26825,7 +26825,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 1034.0,
+    "count": 1033.0,
     "suppression_marker": null
   },
   {
@@ -26888,7 +26888,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 733.0,
+    "count": 732.0,
     "suppression_marker": null
   },
   {
@@ -27680,7 +27680,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 461.0,
+    "count": 460.0,
     "suppression_marker": null
   },
   {
@@ -27689,7 +27689,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 277.0,
+    "count": 276.0,
     "suppression_marker": null
   },
   {
@@ -27725,7 +27725,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 345.0,
+    "count": 344.0,
     "suppression_marker": null
   },
   {
@@ -27788,7 +27788,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 225.0,
+    "count": 224.0,
     "suppression_marker": null
   },
   {
@@ -28364,7 +28364,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 899.0,
+    "count": 898.0,
     "suppression_marker": null
   },
   {
@@ -28382,7 +28382,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 34.0,
+    "count": 35.0,
     "suppression_marker": null
   },
   {
@@ -28463,7 +28463,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 736.0,
+    "count": 735.0,
     "suppression_marker": null
   },
   {
@@ -29039,7 +29039,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 214.0,
+    "count": 213.0,
     "suppression_marker": null
   },
   {
@@ -29138,7 +29138,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 171.0,
+    "count": 170.0,
     "suppression_marker": null
   },
   {
@@ -29264,7 +29264,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 258.0,
+    "count": 257.0,
     "suppression_marker": null
   },
   {
@@ -29282,7 +29282,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_return_from_housed",
-    "count": 11.0,
+    "count": 12.0,
     "suppression_marker": null
   },
   {
@@ -29363,7 +29363,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 194.0,
+    "count": 193.0,
     "suppression_marker": null
   },
   {
@@ -36680,7 +36680,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 162.0,
+    "count": 161.0,
     "suppression_marker": null
   },
   {
@@ -36698,7 +36698,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 30.0,
+    "count": 29.0,
     "suppression_marker": null
   },
   {
@@ -36725,7 +36725,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 120.0,
+    "count": 119.0,
     "suppression_marker": null
   },
   {
@@ -36824,7 +36824,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 21.0,
+    "count": 20.0,
     "suppression_marker": null
   },
   {
@@ -37130,7 +37130,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 595.0,
+    "count": 594.0,
     "suppression_marker": null
   },
   {
@@ -37148,7 +37148,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 178.0,
+    "count": 177.0,
     "suppression_marker": null
   },
   {
@@ -37175,7 +37175,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 448.0,
+    "count": 447.0,
     "suppression_marker": null
   },
   {
@@ -37274,7 +37274,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 138.0,
+    "count": 137.0,
     "suppression_marker": null
   },
   {
@@ -38255,7 +38255,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 181.0,
+    "count": 180.0,
     "suppression_marker": null
   },
   {
@@ -38264,7 +38264,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 103.0,
+    "count": 102.0,
     "suppression_marker": null
   },
   {
@@ -38300,7 +38300,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 143.0,
+    "count": 142.0,
     "suppression_marker": null
   },
   {
@@ -38363,7 +38363,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 86.0,
+    "count": 85.0,
     "suppression_marker": null
   },
   {
@@ -38705,7 +38705,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 625.0,
+    "count": 624.0,
     "suppression_marker": null
   },
   {
@@ -38714,7 +38714,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 349.0,
+    "count": 348.0,
     "suppression_marker": null
   },
   {
@@ -38750,7 +38750,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 441.0,
+    "count": 440.0,
     "suppression_marker": null
   },
   {
@@ -38813,7 +38813,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 258.0,
+    "count": 257.0,
     "suppression_marker": null
   },
   {
@@ -39830,7 +39830,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 163.0,
+    "count": 162.0,
     "suppression_marker": null
   },
   {
@@ -39839,7 +39839,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 105.0,
+    "count": 104.0,
     "suppression_marker": null
   },
   {
@@ -39875,7 +39875,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 128.0,
+    "count": 127.0,
     "suppression_marker": null
   },
   {
@@ -39938,7 +39938,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 84.0,
+    "count": 83.0,
     "suppression_marker": null
   },
   {
@@ -40280,7 +40280,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 583.0,
+    "count": 582.0,
     "suppression_marker": null
   },
   {
@@ -40289,7 +40289,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 313.0,
+    "count": 312.0,
     "suppression_marker": null
   },
   {
@@ -40325,7 +40325,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 413.0,
+    "count": 412.0,
     "suppression_marker": null
   },
   {
@@ -40388,7 +40388,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 227.0,
+    "count": 226.0,
     "suppression_marker": null
   },
   {
@@ -40973,7 +40973,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 312.0,
+    "count": 311.0,
     "suppression_marker": null
   },
   {
@@ -40991,7 +40991,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 93.0,
+    "count": 94.0,
     "suppression_marker": null
   },
   {
@@ -41099,7 +41099,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 216.0,
+    "count": 215.0,
     "suppression_marker": null
   },
   {
@@ -41171,7 +41171,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 65.0,
+    "count": 66.0,
     "suppression_marker": null
   },
   {
@@ -41198,7 +41198,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 63.0,
+    "count": 62.0,
     "suppression_marker": null
   },
   {
@@ -41324,7 +41324,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 46.0,
+    "count": 45.0,
     "suppression_marker": null
   },
   {
@@ -41873,7 +41873,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 198.0,
+    "count": 197.0,
     "suppression_marker": null
   },
   {
@@ -41891,7 +41891,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_return_from_inactive",
-    "count": 67.0,
+    "count": 68.0,
     "suppression_marker": null
   },
   {
@@ -41999,7 +41999,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 138.0,
+    "count": 137.0,
     "suppression_marker": null
   },
   {
@@ -42071,7 +42071,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_return_from_inactive_to_still_active",
-    "count": 42.0,
+    "count": 43.0,
     "suppression_marker": null
   },
   {
@@ -42575,7 +42575,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 997.0,
+    "count": 1002.0,
     "suppression_marker": null
   },
   {
@@ -42593,7 +42593,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 131.0,
+    "count": 127.0,
     "suppression_marker": null
   },
   {
@@ -42602,7 +42602,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 133.0,
+    "count": 132.0,
     "suppression_marker": null
   },
   {
@@ -42620,7 +42620,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 45.0,
+    "count": 44.0,
     "suppression_marker": null
   },
   {
@@ -42629,7 +42629,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 102.0,
+    "count": 98.0,
     "suppression_marker": null
   },
   {
@@ -42638,7 +42638,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 625.0,
+    "count": 630.0,
     "suppression_marker": null
   },
   {
@@ -42800,7 +42800,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 131.0,
+    "count": 132.0,
     "suppression_marker": null
   },
   {
@@ -42827,7 +42827,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 36.0,
+    "count": 35.0,
     "suppression_marker": null
   },
   {
@@ -42863,7 +42863,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 64.0,
+    "count": 65.0,
     "suppression_marker": null
   },
   {
@@ -43025,7 +43025,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 146.0,
+    "count": 147.0,
     "suppression_marker": null
   },
   {
@@ -43043,7 +43043,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 20.0,
+    "count": 19.0,
     "suppression_marker": null
   },
   {
@@ -43088,7 +43088,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 91.0,
+    "count": 92.0,
     "suppression_marker": null
   },
   {
@@ -43475,7 +43475,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 555.0,
+    "count": 556.0,
     "suppression_marker": null
   },
   {
@@ -43502,7 +43502,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 100.0,
+    "count": 99.0,
     "suppression_marker": null
   },
   {
@@ -43520,7 +43520,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 32.0,
+    "count": 31.0,
     "suppression_marker": null
   },
   {
@@ -43538,7 +43538,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 260.0,
+    "count": 261.0,
     "suppression_marker": null
   },
   {
@@ -43655,7 +43655,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 34.0,
+    "count": 33.0,
     "suppression_marker": null
   },
   {
@@ -43673,7 +43673,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 13.0,
+    "count": 12.0,
     "suppression_marker": null
   },
   {
@@ -43925,7 +43925,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 420.0,
+    "count": 424.0,
     "suppression_marker": null
   },
   {
@@ -43943,7 +43943,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 63.0,
+    "count": 59.0,
     "suppression_marker": null
   },
   {
@@ -43979,7 +43979,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 52.0,
+    "count": 48.0,
     "suppression_marker": null
   },
   {
@@ -43988,7 +43988,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 354.0,
+    "count": 358.0,
     "suppression_marker": null
   },
   {
@@ -44105,7 +44105,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1306.0,
+    "count": 1310.0,
     "suppression_marker": null
   },
   {
@@ -44114,7 +44114,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 840.0,
+    "count": 844.0,
     "suppression_marker": null
   },
   {
@@ -44150,7 +44150,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 978.0,
+    "count": 982.0,
     "suppression_marker": null
   },
   {
@@ -44213,7 +44213,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 693.0,
+    "count": 697.0,
     "suppression_marker": null
   },
   {
@@ -45005,7 +45005,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 785.0,
+    "count": 784.0,
     "suppression_marker": null
   },
   {
@@ -45014,7 +45014,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 408.0,
+    "count": 407.0,
     "suppression_marker": null
   },
   {
@@ -45050,7 +45050,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 542.0,
+    "count": 541.0,
     "suppression_marker": null
   },
   {
@@ -45113,7 +45113,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 309.0,
+    "count": 308.0,
     "suppression_marker": null
   },
   {
@@ -45455,7 +45455,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 497.0,
+    "count": 502.0,
     "suppression_marker": null
   },
   {
@@ -45464,7 +45464,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 417.0,
+    "count": 422.0,
     "suppression_marker": null
   },
   {
@@ -45500,7 +45500,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 414.0,
+    "count": 419.0,
     "suppression_marker": null
   },
   {
@@ -45563,7 +45563,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 371.0,
+    "count": 376.0,
     "suppression_marker": null
   },
   {
@@ -45680,7 +45680,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1247.0,
+    "count": 1251.0,
     "suppression_marker": null
   },
   {
@@ -45689,7 +45689,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 771.0,
+    "count": 775.0,
     "suppression_marker": null
   },
   {
@@ -45725,7 +45725,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 955.0,
+    "count": 964.0,
     "suppression_marker": null
   },
   {
@@ -45743,7 +45743,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 125.0,
+    "count": 120.0,
     "suppression_marker": null
   },
   {
@@ -45779,7 +45779,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 85.0,
+    "count": 80.0,
     "suppression_marker": null
   },
   {
@@ -45788,7 +45788,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 632.0,
+    "count": 641.0,
     "suppression_marker": null
   },
   {
@@ -46580,7 +46580,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 690.0,
+    "count": 689.0,
     "suppression_marker": null
   },
   {
@@ -46589,7 +46589,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 363.0,
+    "count": 362.0,
     "suppression_marker": null
   },
   {
@@ -46625,7 +46625,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 506.0,
+    "count": 505.0,
     "suppression_marker": null
   },
   {
@@ -46688,7 +46688,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 286.0,
+    "count": 285.0,
     "suppression_marker": null
   },
   {
@@ -47030,7 +47030,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 533.0,
+    "count": 538.0,
     "suppression_marker": null
   },
   {
@@ -47039,7 +47039,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 392.0,
+    "count": 397.0,
     "suppression_marker": null
   },
   {
@@ -47075,7 +47075,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 430.0,
+    "count": 440.0,
     "suppression_marker": null
   },
   {
@@ -47093,7 +47093,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 74.0,
+    "count": 69.0,
     "suppression_marker": null
   },
   {
@@ -47138,7 +47138,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 335.0,
+    "count": 345.0,
     "suppression_marker": null
   },
   {
@@ -47255,7 +47255,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 1156.0,
+    "count": 1166.0,
     "suppression_marker": null
   },
   {
@@ -47264,7 +47264,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 763.0,
+    "count": 772.0,
     "suppression_marker": null
   },
   {
@@ -47273,7 +47273,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 279.0,
+    "count": 280.0,
     "suppression_marker": null
   },
   {
@@ -47300,7 +47300,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 886.0,
+    "count": 897.0,
     "suppression_marker": null
   },
   {
@@ -47318,7 +47318,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 96.0,
+    "count": 95.0,
     "suppression_marker": null
   },
   {
@@ -47354,7 +47354,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 61.0,
+    "count": 60.0,
     "suppression_marker": null
   },
   {
@@ -47363,7 +47363,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 625.0,
+    "count": 635.0,
     "suppression_marker": null
   },
   {
@@ -47399,7 +47399,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 185.0,
+    "count": 186.0,
     "suppression_marker": null
   },
   {
@@ -47705,7 +47705,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 172.0,
+    "count": 173.0,
     "suppression_marker": null
   },
   {
@@ -47714,7 +47714,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 110.0,
+    "count": 111.0,
     "suppression_marker": null
   },
   {
@@ -47750,7 +47750,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 137.0,
+    "count": 138.0,
     "suppression_marker": null
   },
   {
@@ -47813,7 +47813,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 93.0,
+    "count": 94.0,
     "suppression_marker": null
   },
   {
@@ -47930,7 +47930,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 316.0,
+    "count": 317.0,
     "suppression_marker": null
   },
   {
@@ -47948,7 +47948,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 45.0,
+    "count": 46.0,
     "suppression_marker": null
   },
   {
@@ -47975,7 +47975,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 258.0,
+    "count": 257.0,
     "suppression_marker": null
   },
   {
@@ -48002,7 +48002,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 37.0,
+    "count": 39.0,
     "suppression_marker": null
   },
   {
@@ -48020,7 +48020,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 20.0,
+    "count": 22.0,
     "suppression_marker": null
   },
   {
@@ -48038,7 +48038,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 203.0,
+    "count": 201.0,
     "suppression_marker": null
   },
   {
@@ -48074,7 +48074,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 33.0,
+    "count": 34.0,
     "suppression_marker": null
   },
   {
@@ -48200,7 +48200,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 488.0,
+    "count": 489.0,
     "suppression_marker": null
   },
   {
@@ -48227,7 +48227,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 146.0,
+    "count": 145.0,
     "suppression_marker": null
   },
   {
@@ -48245,7 +48245,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 58.0,
+    "count": 57.0,
     "suppression_marker": null
   },
   {
@@ -48263,7 +48263,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 286.0,
+    "count": 287.0,
     "suppression_marker": null
   },
   {
@@ -48605,7 +48605,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "experienced_homelessness",
-    "count": 453.0,
+    "count": 464.0,
     "suppression_marker": null
   },
   {
@@ -48614,7 +48614,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_already_active",
-    "count": 383.0,
+    "count": 393.0,
     "suppression_marker": null
   },
   {
@@ -48623,7 +48623,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_newly_homeless",
-    "count": 48.0,
+    "count": 49.0,
     "suppression_marker": null
   },
   {
@@ -48650,7 +48650,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_still_active",
-    "count": 379.0,
+    "count": 390.0,
     "suppression_marker": null
   },
   {
@@ -48668,7 +48668,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_permanently_housed",
-    "count": 49.0,
+    "count": 48.0,
     "suppression_marker": null
   },
   {
@@ -48677,7 +48677,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_inactive",
-    "count": 25.0,
+    "count": 26.0,
     "suppression_marker": null
   },
   {
@@ -48695,7 +48695,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_inactive",
-    "count": 16.0,
+    "count": 17.0,
     "suppression_marker": null
   },
   {
@@ -48704,7 +48704,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_permanently_housed",
-    "count": 36.0,
+    "count": 35.0,
     "suppression_marker": null
   },
   {
@@ -48713,7 +48713,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_already_active_to_still_active",
-    "count": 331.0,
+    "count": 341.0,
     "suppression_marker": null
   },
   {
@@ -48749,7 +48749,7 @@
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
     "flow_type": "indiv_flow_newly_homeless_to_still_active",
-    "count": 38.0,
+    "count": 39.0,
     "suppression_marker": null
   },
   {

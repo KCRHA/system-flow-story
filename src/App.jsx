@@ -416,8 +416,12 @@ export default function App() {
         lengthByExitRows={data.lengthByExit}
         lengthHeadlineRows={data.lengthHeadline}
         lengthHeadlineYtdPriorRows={data.lengthHeadlineYtdPrior}
+        lengthDistributionRows={data.lengthDistribution}
         lengthHeadlineMonthlyRows={data.lengthHeadlineMonthly}
         lengthHeadlineQuarterlyRows={data.lengthHeadlineQuarterly}
+        lengthHeadlineByExitRows={data.lengthHeadlineByExit}
+        lengthHeadlineByExitQuarterlyRows={data.lengthHeadlineByExitQuarterly}
+        lengthHeadlineByExitYtdPriorRows={data.lengthHeadlineByExitYtdPrior}
         returnCohortRows={data.returnCohorts}
         populationSegment={populationSegment}
         demographicType={demographicType}

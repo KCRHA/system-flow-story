@@ -401,9 +401,16 @@ DECEASED_BAND_WIDTH = 10
 
 # Length-of-time tables publish every group with at least one person (no
 # small-cell suppression, and n itself is never published), but a group
-# smaller than this gets only its median: with three or fewer people, the
-# percentiles and mean give away individual durations (user raised 3 -> 4).
+# smaller than this gets no percentiles: with three or fewer people, p25/p75
+# give away individual durations (user raised 3 -> 4). Medians and means
+# are published for any group with anyone in it.
 LENGTH_FULL_STATS_MIN_N = 4
+
+# dashboard_length_distribution_yearly: length-of-time buckets of this many
+# months each, with everything at or past LENGTH_DISTRIBUTION_MAX_MONTHS in one
+# last bucket ("24+"). Equal-width so bars compare on one scale.
+LENGTH_DISTRIBUTION_BUCKET_MONTHS = 3
+LENGTH_DISTRIBUTION_MAX_MONTHS = 24
 
 # HUD ProjectTypeCode legend (see Event_Systemwide_2026_01_21.ipynb header, and
 # confirmed again directly against All_Program_Enrollments_2026_01_22.ipynb,
