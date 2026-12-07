@@ -1,5 +1,5 @@
 """Builds dashboard_capacity_monthly: one row per (month, project_type,
-subregion), sourced from program_performance_metrics (TimePeriod = 'Month')
+population_segment, subregion), sourced from program_performance_metrics (TimePeriod = 'Month')
 joined to program_attributes on ProgramID for the HUD ProjectTypeCode
 rollup and the Subregion breakdown.
 
@@ -51,9 +51,10 @@ published right next to it.
 """
 import pandas as pd
 
-from .config import CAPACITY_PROJECT_TYPE_GROUPS, SUBREGION_DISPLAY_LABELS
+from .config import CAPACITY_POPULATION_HOUSEHOLD_TYPES, CAPACITY_PROJECT_TYPE_GROUPS, SUBREGION_DISPLAY_LABELS
 
 OVERALL_SUBREGION = "Overall"
+ALL_POPULATION = "all_population"
 
 
 def _project_type_bucket(hud_code) -> str | None:
@@ -61,6 +62,25 @@ def _project_type_bucket(hud_code) -> str | None:
         if hud_code in codes:
             return bucket
     return None
+
+
+def _with_scopes(joined: pd.DataFrame, group_cols: list[str], metrics_fn) -> pd.DataFrame:
+    """_with_subregion_scopes once per population scope: all programs
+    (ALL_POPULATION), then each CAPACITY_POPULATION_HOUSEHOLD_TYPES segment
+    restricted to programs whose HouseholdType is exactly that one type.
+    Adds a "population_segment" column."""
+    household_type = joined["HouseholdType"].fillna("").str.strip()
+    scopes = [(ALL_POPULATION, joined)] + [
+        (segment, joined[household_type == hh_type]) for segment, hh_type in CAPACITY_POPULATION_HOUSEHOLD_TYPES.items()
+    ]
+    frames = []
+    for segment, frame in scopes:
+        if frame.empty:
+            continue
+        scoped = _with_subregion_scopes(frame, group_cols, metrics_fn)
+        scoped["population_segment"] = segment
+        frames.append(scoped)
+    return pd.concat(frames, ignore_index=True)
 
 
 def _with_subregion_scopes(joined: pd.DataFrame, group_cols: list[str], metrics_fn) -> pd.DataFrame:
@@ -86,21 +106,44 @@ def _grouped_rate_metrics(df: pd.DataFrame, group_cols: list[str]) -> pd.DataFra
     grouped = df.groupby(group_cols).agg(
         units_in_system=("MaxUnitsAvailableDuringTimeframe", "sum"),
         enrolled=("EnrolledDuringTimeframe", "sum"),
-        unit_nights_used=("UnitNightsUsedNumerator", "sum"),
-        unit_nights_available=("UnitNightsAvailableDenominator", "sum"),
         beds_in_system=("MaxBedsAvailableDuringTimeframe", "sum"),
-        bed_nights_used=("BedNightsUsedNumerator", "sum"),
-        bed_nights_available=("BedNightsAvailableDenominator", "sum"),
+        **_NIGHTS_AGG,
     ).reset_index()
     grouped["throughput_hh_per_unit"] = grouped["enrolled"] / grouped["units_in_system"]
+    return _add_utilization(grouped)
+
+
+_NIGHTS_AGG = dict(
+    unit_nights_used=("UnitNightsUsedNumerator", "sum"),
+    unit_nights_available=("UnitNightsAvailableDenominator", "sum"),
+    bed_nights_used=("BedNightsUsedNumerator", "sum"),
+    bed_nights_available=("BedNightsAvailableDenominator", "sum"),
+)
+
+
+def _add_utilization(grouped: pd.DataFrame) -> pd.DataFrame:
+    """pct_utilization (unit nights) and bed_pct_utilization (bed nights,
+    Emergency Shelter's own figure — see module docstring) as a ratio of
+    the summed nights. Both are computed for every project type, same
+    reasoning as beds_in_system/units_in_system both always being
+    aggregated; CapacitySection.jsx is what actually picks one."""
     grouped["pct_utilization"] = grouped["unit_nights_used"] / grouped["unit_nights_available"]
-    # Emergency Shelter's own utilization figure — see module docstring —
-    # same unit-nights-used/available ratio shape, just the bed-nights pair
-    # of columns instead. Computed for every project type (not just "es"),
-    # same reasoning as beds_in_system/units_in_system both always being
-    # aggregated above; CapacitySection.jsx is what actually picks it.
     grouped["bed_pct_utilization"] = grouped["bed_nights_used"] / grouped["bed_nights_available"]
     return grouped
+
+
+def _nights_metrics(df: pd.DataFrame, group_cols: list[str]) -> pd.DataFrame:
+    return _add_utilization(df.groupby(group_cols).agg(**_NIGHTS_AGG).reset_index())
+
+
+def _join_program_attributes(df: pd.DataFrame, program_attributes: pd.DataFrame) -> pd.DataFrame:
+    joined = df.merge(
+        program_attributes[["ProgramID", "ProjectTypeCode", "Subregion", "HouseholdType"]],
+        on="ProgramID",
+        how="left",
+    )
+    joined["project_type"] = joined["ProjectTypeCode"].apply(_project_type_bucket)
+    return joined.dropna(subset=["project_type"])
 
 
 def _build_capacity_rows_for_period(performance_metrics: pd.DataFrame, program_attributes: pd.DataFrame, time_period: str, period_col: str, as_of: pd.Timestamp) -> pd.DataFrame:
@@ -115,15 +158,9 @@ def _build_capacity_rows_for_period(performance_metrics: pd.DataFrame, program_a
     # TimePeriodEndDate instead, which is unambiguous at any grain.
     scoped = scoped[scoped["TimePeriodEndDate"] < as_of]
 
-    joined = scoped.merge(
-        program_attributes[["ProgramID", "ProjectTypeCode", "Subregion"]],
-        on="ProgramID",
-        how="left",
-    )
-    joined["project_type"] = joined["ProjectTypeCode"].apply(_project_type_bucket)
-    joined = joined.dropna(subset=["project_type"])
+    joined = _join_program_attributes(scoped, program_attributes)
 
-    grouped = _with_subregion_scopes(joined, ["TimePeriodStartDate", "project_type"], _grouped_rate_metrics)
+    grouped = _with_scopes(joined, ["TimePeriodStartDate", "project_type"], _grouped_rate_metrics)
     grouped = grouped.rename(columns={"TimePeriodStartDate": period_col})
 
     # "enrolled" kept through to export.py (not dropped here) even though
@@ -132,7 +169,7 @@ def _build_capacity_rows_for_period(performance_metrics: pd.DataFrame, program_a
     # household count itself to suppress, not just the throughput_hh_per_unit
     # ratio derived from it. Published nulled-with-a-marker like every
     # other suppressed count in this pipeline, not hidden.
-    return grouped[[period_col, "project_type", "subregion", "units_in_system", "enrolled", "throughput_hh_per_unit", "pct_utilization", "beds_in_system", "bed_pct_utilization"]]
+    return grouped[[period_col, "project_type", "subregion", "population_segment", "units_in_system", "enrolled", "throughput_hh_per_unit", "pct_utilization", "beds_in_system", "bed_pct_utilization"]]
 
 
 def build_capacity_rows(performance_metrics: pd.DataFrame, program_attributes: pd.DataFrame, as_of: pd.Timestamp) -> pd.DataFrame:
@@ -140,7 +177,7 @@ def build_capacity_rows(performance_metrics: pd.DataFrame, program_attributes: p
 
 
 def build_capacity_quarterly_rows(performance_metrics: pd.DataFrame, program_attributes: pd.DataFrame, as_of: pd.Timestamp) -> pd.DataFrame:
-    """One row per (quarter, project_type, subregion) — for the Utilization chart's
+    """One row per (quarter, project_type, population_segment, subregion) — for the Utilization chart's
     quarterly trend. Unlike dashboard_capacity_yearly's Enrolled/Exited
     (monthly snapshots that would double-count if summed), UnitNightsUsed/
     Available are per-night counts with no such risk either way — using
@@ -158,7 +195,15 @@ def _grouped_yearly_metrics(df: pd.DataFrame, group_cols: list[str]) -> pd.DataF
         enrolled=("EnrolledDuringTimeframe", "sum"),
         exited=("ExitedDuringTimeframe", "sum"),
         active=("ActiveEnrollmentsInTimeframe", "sum"),
+        **_NIGHTS_AGG,
     ).reset_index()
+    # Annual utilization: the year's total nights used over its total
+    # nights available. The source notebook
+    # (DataHubDevelopment/Performance/Program_Performance_Metrics.ipynb)
+    # builds each Year row's nights as the sum of that program's monthly
+    # nights, so a shelter that opens mid-year only contributes available
+    # nights for the months it has inventory, not the whole year.
+    grouped = _add_utilization(grouped)
 
     # Both metrics below are built on `active` (ActiveEnrollmentsInTimeframe:
     # everyone touched by the project at any point in the year), not
@@ -188,9 +233,10 @@ def _grouped_yearly_metrics(df: pd.DataFrame, group_cols: list[str]) -> pd.DataF
     return grouped
 
 
-def build_capacity_yearly_rows(performance_metrics: pd.DataFrame, program_attributes: pd.DataFrame) -> pd.DataFrame:
-    """One row per (year, project_type, subregion), for the Turnover chart's
-    percent-exited and households-per-unit metrics.
+def build_capacity_yearly_rows(performance_metrics: pd.DataFrame, program_attributes: pd.DataFrame, as_of: pd.Timestamp) -> pd.DataFrame:
+    """One row per (year, project_type, population_segment, subregion), for the Turnover chart's
+    percent-exited and households-per-unit metrics and the capacity cards'
+    annual utilization.
 
     Sourced from program_performance_metrics's own TimePeriod='Year' rows
     — NOT derived by summing the 'Month' rows used above, because
@@ -202,18 +248,36 @@ def build_capacity_yearly_rows(performance_metrics: pd.DataFrame, program_attrib
     confirmed directly against a sample program's data (Enrolled and
     Exited both landed close to its real headcount, not a monthly-summed
     multiple of it).
+
+    The one exception is utilization for the year still in progress. The
+    source's Year row for it includes every month starting on or before
+    its run date, the in-progress month too, so its nights don't line up
+    with the "through {month}" label the dashboard shows. That year's
+    utilization is instead re-summed from its completed 'Month' rows,
+    which is the same sum the source does for a full year (night counts
+    don't double-count across months).
     """
     yearly = performance_metrics[performance_metrics["TimePeriod"] == "Year"].copy()
+    joined = _join_program_attributes(yearly, program_attributes)
 
-    joined = yearly.merge(
-        program_attributes[["ProgramID", "ProjectTypeCode", "Subregion"]],
-        on="ProgramID",
-        how="left",
-    )
-    joined["project_type"] = joined["ProjectTypeCode"].apply(_project_type_bucket)
-    joined = joined.dropna(subset=["project_type"])
-
-    grouped = _with_subregion_scopes(joined, ["TimePeriodStartDate", "project_type"], _grouped_yearly_metrics)
+    grouped = _with_scopes(joined, ["TimePeriodStartDate", "project_type"], _grouped_yearly_metrics)
     grouped["year"] = grouped["TimePeriodStartDate"].apply(lambda d: pd.Timestamp(d).year)
 
-    return grouped[["year", "project_type", "subregion", "enrolled", "exited", "active", "pct_exited", "units_in_system", "households_per_unit", "beds_in_system", "people_per_bed"]]
+    in_progress_years = set(yearly.loc[yearly["TimePeriodEndDate"] >= as_of, "TimePeriodStartDate"].apply(lambda d: pd.Timestamp(d).year))
+    if in_progress_years:
+        months = performance_metrics[
+            (performance_metrics["TimePeriod"] == "Month")
+            & (performance_metrics["TimePeriodEndDate"] < as_of)
+        ].copy()
+        months["year"] = months["TimePeriodStartDate"].apply(lambda d: pd.Timestamp(d).year)
+        months = months[months["year"].isin(in_progress_years)]
+        ytd = _with_scopes(_join_program_attributes(months, program_attributes), ["year", "project_type"], _nights_metrics)
+        keys = ["year", "project_type", "subregion", "population_segment"]
+        ytd = ytd.set_index(keys)[["pct_utilization", "bed_pct_utilization"]]
+        grouped = grouped.set_index(keys)
+        in_progress = grouped.index.get_level_values("year").isin(in_progress_years)
+        grouped.loc[in_progress, ["pct_utilization", "bed_pct_utilization"]] = None
+        grouped.update(ytd)
+        grouped = grouped.reset_index()
+
+    return grouped[["year", "project_type", "subregion", "population_segment", "enrolled", "exited", "active", "pct_exited", "units_in_system", "households_per_unit", "beds_in_system", "people_per_bed", "pct_utilization", "bed_pct_utilization"]]

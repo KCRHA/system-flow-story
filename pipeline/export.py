@@ -243,8 +243,8 @@ def _suppress_capacity_household_count(df: pd.DataFrame, period_col: str, count_
     unmodified, to one of dashboard_capacity_*'s household-count columns
     (enrolled/exited/active — see build_capacity.py's own module docstring
     for why units_in_system/beds_in_system, pure bed/unit inventory, never
-    go through this). Every row sharing (period_col, project_type) is one
-    sibling group — the "Overall" scope plus its 6 named subregions (see
+    go through this). Every row sharing (period_col, project_type,
+    population_segment) is one sibling group — the "Overall" scope plus its 6 named subregions (see
     build_capacity.py's _with_subregion_scopes) — the same "a visible total
     plus visible siblings can back-compute one hidden sibling" risk
     apply_sankey_marginal_suppression already guards against elsewhere,
@@ -261,7 +261,7 @@ def _suppress_capacity_household_count(df: pd.DataFrame, period_col: str, count_
     same row, same reasoning as apply_return_count_suppression's own
     marker_col — plus this column's own validate() violations, for the
     caller to fold into the pipeline's usual hard gate."""
-    group_cols = [period_col, "project_type"]
+    group_cols = [period_col, "project_type", "population_segment"]
     df = apply_full_suppression_pipeline(df, group_cols=group_cols, count_col=count_col)
     # A group only fails validate() when none of its rows is left visible to
     # hide as a secondary — e.g. a quarter with one TH program, where
@@ -496,7 +496,7 @@ def main():
     # than removed since it's now filtering an already-small frame.
     performance_metrics = _scope_to_window(performance_metrics, "TimePeriodStartDate", start, end)
 
-    program_attributes = connection.query(conn, "SELECT ProgramID, ProjectTypeCode, Subregion FROM program_attributes")
+    program_attributes = connection.query(conn, "SELECT ProgramID, ProjectTypeCode, Subregion, HouseholdType FROM program_attributes")
     t = _checkpoint("fetch program_attributes", t)
     # Synapse stores the human-readable HUD label here, not the numeric code
     # CAPACITY_PROJECT_TYPE_GROUPS is keyed by — see config.py.
@@ -808,8 +808,9 @@ def main():
     # (incomplete) year is intentionally included there, labeled
     # "year to date" by the frontend's existing Year selector, unlike
     # the quarterly/monthly charts which should only ever show complete
-    # periods.
-    capacity_yearly_df = build_capacity_yearly_rows(performance_metrics, program_attributes)
+    # periods. as_of is passed only so that year's utilization is
+    # re-summed from completed months (see build_capacity_yearly_rows).
+    capacity_yearly_df = build_capacity_yearly_rows(performance_metrics, program_attributes, as_of=as_of)
 
     capacity_df, capacity_violations = _suppress_capacity_household_count(capacity_df, "month", "enrolled")
     capacity_df.loc[capacity_df["enrolled_suppression_marker"].notna(), "throughput_hh_per_unit"] = None

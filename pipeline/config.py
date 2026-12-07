@@ -453,6 +453,18 @@ CAPACITY_PROJECT_TYPE_GROUPS = {
     "rrh": [13],
 }
 
+# --- Capacity population scoping (dashboard_capacity_*.population_segment) ---
+# Capacity is program-level, so a population selection scopes it to the
+# programs whose inventory serves ONLY that household type, by
+# program_attributes.HouseholdType (the program's unit configuration
+# household types, semicolon-joined when a program has several). A program
+# serving both is in neither scope, only in all_population. Every other
+# population segment shows all_population's rows.
+CAPACITY_POPULATION_HOUSEHOLD_TYPES = {
+    "single_adults": "Households without children",
+    "family": "Households with at least one adult and one child",
+}
+
 def get_export_window(today: date | None = None) -> tuple[date, date]:
     """Rolling window: last 5 completed calendar years, plus completed months
     of the current year (no partial/in-progress month). Recomputed on every

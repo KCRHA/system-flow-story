@@ -45,6 +45,16 @@
   margin-bottom: 0.25rem;
 }
 
+/* Filter-scope line under a section's question: same look as
+   .section-heading-note. */
+.section-filter-scope {
+  color: var(--text-gray);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1rem;
+  margin: 0 0 1rem;
+}
+
 .section-heading-note {
   color: var(--text-gray);
   font-style: italic;

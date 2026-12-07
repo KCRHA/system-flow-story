@@ -323,7 +323,7 @@ def audit_capacity(path):
     for c in counts:
         vals, markers = {}, {}
         for r in rows:
-            k = (r[pcol(r)], r["project_type"], r["subregion"])
+            k = (r[pcol(r)], r["project_type"], r.get("population_segment", "all_population"), r["subregion"])
             v = r[c]
             if isnum(v) and 0 < v < T:
                 findings["A. visible count 1..10"].append(f"{label}: {k} {c}={v:g}")
@@ -336,10 +336,10 @@ def audit_capacity(path):
             vals[k] = v if isnum(v) else None
             markers[k] = r.get(f"{c}_suppression_marker")
         cons = collections.defaultdict(list)
-        for (p, pt, sr) in vals:
+        for (p, pt, seg, sr) in vals:
             if sr != "Overall":
-                cons[(p, pt)].append((p, pt, sr))
-        selection_attack(f"{label}:{c}", vals, [("subregions", (p, pt, "Overall"), ks) for (p, pt), ks in cons.items()],
+                cons[(p, pt, seg)].append((p, pt, seg, sr))
+        selection_attack(f"{label}:{c}", vals, [("subregions", (p, pt, seg, "Overall"), ks) for (p, pt, seg), ks in cons.items()],
                          lambda k: "/".join(map(str, k)), markers)
 
 

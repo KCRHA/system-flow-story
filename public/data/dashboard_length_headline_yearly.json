@@ -21984,10 +21984,10 @@
     "population_segment": "all_population",
     "dimension": "overall",
     "category": "Overall",
-    "median_days": 68.0,
-    "p25_days": 46.0,
-    "p75_days": 201.0,
-    "mean_days": 189.4963949411
+    "median_days": 69.0,
+    "p25_days": 47.0,
+    "p75_days": 205.0,
+    "mean_days": 191.075978162
   },
   {
     "year": 2026,
@@ -21995,19 +21995,19 @@
     "dimension": "race_aian",
     "category": "Included",
     "median_days": 68.0,
-    "p25_days": 45.0,
-    "p75_days": 193.0,
-    "mean_days": 172.3406113537
+    "p25_days": 46.0,
+    "p75_days": 192.0,
+    "mean_days": 173.1593533487
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "race_asian",
     "category": "Included",
-    "median_days": 75.5,
+    "median_days": 75.0,
     "p25_days": 47.0,
-    "p75_days": 234.0,
-    "mean_days": 203.9782608696
+    "p75_days": 245.0,
+    "mean_days": 205.3066666667
   },
   {
     "year": 2026,
@@ -22017,47 +22017,47 @@
     "median_days": 69.0,
     "p25_days": 45.0,
     "p75_days": 198.0,
-    "mean_days": 185.2210720508
+    "mean_days": 186.2671905697
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "race_nhpi",
     "category": "Included",
-    "median_days": 79.0,
+    "median_days": 78.0,
     "p25_days": 47.0,
-    "p75_days": 214.0,
-    "mean_days": 181.6434558349
+    "p75_days": 225.0,
+    "mean_days": 183.8781852082
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "race_white",
     "category": "Included",
-    "median_days": 67.0,
-    "p25_days": 46.0,
-    "p75_days": 208.0,
-    "mean_days": 202.0606594267
+    "median_days": 68.0,
+    "p25_days": 47.0,
+    "p75_days": 212.0,
+    "mean_days": 204.0911411553
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "race_hl",
     "category": "Included",
-    "median_days": 70.0,
+    "median_days": 71.0,
     "p25_days": 47.0,
-    "p75_days": 211.0,
-    "mean_days": 202.7765120694
+    "p75_days": 214.0,
+    "mean_days": 204.4609947644
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "race_mena",
     "category": "Included",
-    "median_days": 80.0,
-    "p25_days": 49.0,
-    "p75_days": 220.0,
-    "mean_days": 173.1337579618
+    "median_days": 88.0,
+    "p25_days": 50.0,
+    "p75_days": 236.0,
+    "mean_days": 180.1698113208
   },
   {
     "year": 2026,
@@ -22065,139 +22065,139 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "median_days": 69.0,
-    "p25_days": 46.0,
-    "p75_days": 192.75,
-    "mean_days": 177.0545385202
+    "p25_days": 47.0,
+    "p75_days": 193.0,
+    "mean_days": 178.835716905
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "gender_identity",
     "category": "Female",
-    "median_days": 63.0,
-    "p25_days": 44.0,
-    "p75_days": 192.0,
-    "mean_days": 179.4366705787
+    "median_days": 64.0,
+    "p25_days": 45.0,
+    "p75_days": 193.0,
+    "mean_days": 181.1665364244
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "gender_identity",
     "category": "Male",
-    "median_days": 73.0,
+    "median_days": 74.0,
     "p25_days": 47.0,
-    "p75_days": 213.0,
-    "mean_days": 200.2565696943
+    "p75_days": 216.0,
+    "mean_days": 201.6500178126
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "gender_identity",
     "category": "Non-binary or Other",
-    "median_days": 78.0,
+    "median_days": 81.0,
     "p25_days": 49.0,
-    "p75_days": 195.5,
-    "mean_days": 169.4375
+    "p75_days": 207.0,
+    "mean_days": 171.7077294686
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "gender_alignment",
     "category": "Likely Cisgender",
-    "median_days": 68.0,
-    "p25_days": 46.0,
-    "p75_days": 203.0,
-    "mean_days": 190.783020795
+    "median_days": 69.0,
+    "p25_days": 47.0,
+    "p75_days": 207.0,
+    "mean_days": 192.3208333333
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "gender_alignment",
     "category": "Likely Transgender",
-    "median_days": 86.0,
-    "p25_days": 50.0,
-    "p75_days": 215.0,
-    "mean_days": 178.5166994106
+    "median_days": 89.0,
+    "p25_days": 49.25,
+    "p75_days": 217.0,
+    "mean_days": 180.7946768061
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "age_category",
     "category": "0 to 11",
-    "median_days": 84.5,
-    "p25_days": 45.0,
-    "p75_days": 238.0,
-    "mean_days": 194.3988684583
+    "median_days": 87.0,
+    "p25_days": 46.0,
+    "p75_days": 242.0,
+    "mean_days": 197.5159059474
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "age_category",
     "category": "12 to 17",
-    "median_days": 76.0,
-    "p25_days": 44.0,
-    "p75_days": 230.0,
-    "mean_days": 191.4051191527
+    "median_days": 78.0,
+    "p25_days": 46.0,
+    "p75_days": 230.75,
+    "mean_days": 197.7246127367
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "age_category",
     "category": "18 to 24",
-    "median_days": 63.0,
-    "p25_days": 45.0,
-    "p75_days": 169.25,
-    "mean_days": 156.058778626
+    "median_days": 65.0,
+    "p25_days": 46.0,
+    "p75_days": 173.0,
+    "mean_days": 158.5135332846
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "age_category",
     "category": "25 to 34",
-    "median_days": 60.0,
+    "median_days": 61.0,
     "p25_days": 44.0,
-    "p75_days": 156.0,
-    "mean_days": 142.8178601166
+    "p75_days": 159.0,
+    "mean_days": 144.5948379352
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "age_category",
     "category": "35 to 44",
-    "median_days": 62.0,
-    "p25_days": 45.0,
-    "p75_days": 177.0,
-    "mean_days": 161.213027868
+    "median_days": 63.0,
+    "p25_days": 46.0,
+    "p75_days": 180.0,
+    "mean_days": 162.4498937388
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "age_category",
     "category": "45 to 54",
-    "median_days": 72.0,
-    "p25_days": 47.0,
-    "p75_days": 228.0,
-    "mean_days": 214.9872676343
+    "median_days": 71.0,
+    "p25_days": 48.0,
+    "p75_days": 229.0,
+    "mean_days": 214.8659340659
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "age_category",
     "category": "55 to 64",
-    "median_days": 88.5,
-    "p25_days": 48.0,
-    "p75_days": 290.75,
-    "mean_days": 257.1643405443
+    "median_days": 89.0,
+    "p25_days": 49.0,
+    "p75_days": 292.0,
+    "mean_days": 258.1160295104
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "age_category",
     "category": "65 or Above",
-    "median_days": 101.0,
-    "p25_days": 49.0,
-    "p75_days": 342.25,
-    "mean_days": 322.5415384615
+    "median_days": 104.0,
+    "p25_days": 51.0,
+    "p75_days": 350.25,
+    "mean_days": 324.4820895522
   },
   {
     "year": 2026,
@@ -22205,59 +22205,59 @@
     "dimension": "last_known_subregion",
     "category": "East King County",
     "median_days": 86.0,
-    "p25_days": 48.0,
-    "p75_days": 297.0,
-    "mean_days": 228.9932221064
+    "p25_days": 49.0,
+    "p75_days": 291.0,
+    "mean_days": 231.0435443038
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "last_known_subregion",
     "category": "North King County",
-    "median_days": 67.0,
+    "median_days": 70.0,
     "p25_days": 46.0,
-    "p75_days": 224.5,
-    "mean_days": 208.0853080569
+    "p75_days": 242.5,
+    "mean_days": 210.3045454545
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "last_known_subregion",
     "category": "Outside King County (WA)",
-    "median_days": 60.0,
-    "p25_days": 42.5,
-    "p75_days": 117.0,
-    "mean_days": 123.7284768212
+    "median_days": 61.0,
+    "p25_days": 46.0,
+    "p75_days": 125.0,
+    "mean_days": 126.4477987421
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "last_known_subregion",
     "category": "Outside Washington State",
-    "median_days": 61.0,
-    "p25_days": 47.0,
-    "p75_days": 121.75,
-    "mean_days": 117.8450980392
+    "median_days": 66.0,
+    "p25_days": 49.0,
+    "p75_days": 122.0,
+    "mean_days": 120.5444444444
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "last_known_subregion",
     "category": "Seattle Metro",
-    "median_days": 89.0,
-    "p25_days": 49.0,
-    "p75_days": 243.0,
-    "mean_days": 219.5413803634
+    "median_days": 90.0,
+    "p25_days": 50.0,
+    "p75_days": 244.25,
+    "mean_days": 221.3744473917
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "last_known_subregion",
     "category": "Snoqualmie Valley",
-    "median_days": 53.0,
-    "p25_days": 39.25,
+    "median_days": 54.0,
+    "p25_days": 40.0,
     "p75_days": 81.0,
-    "mean_days": 84.7931034483
+    "mean_days": 87.6622073579
   },
   {
     "year": 2026,
@@ -22265,49 +22265,49 @@
     "dimension": "last_known_subregion",
     "category": "South King County",
     "median_days": 56.0,
-    "p25_days": 41.0,
-    "p75_days": 138.0,
-    "mean_days": 136.1051444679
+    "p25_days": 42.0,
+    "p75_days": 139.0,
+    "mean_days": 137.7998375964
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "last_known_subregion",
     "category": "Southeast King County",
-    "median_days": 60.0,
-    "p25_days": 44.0,
-    "p75_days": 203.75,
-    "mean_days": 164.9923664122
+    "median_days": 61.0,
+    "p25_days": 43.0,
+    "p75_days": 205.0,
+    "mean_days": 166.9963235294
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "unsheltered_in_period",
     "category": "Included",
-    "median_days": 56.0,
-    "p25_days": 41.0,
-    "p75_days": 111.0,
-    "mean_days": 109.8972486538
+    "median_days": 57.0,
+    "p25_days": 42.0,
+    "p75_days": 116.0,
+    "mean_days": 112.4986004199
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "unsheltered_in_period",
     "category": "Not Included",
-    "median_days": 125.0,
-    "p25_days": 53.0,
-    "p75_days": 352.0,
-    "mean_days": 280.762094046
+    "median_days": 127.0,
+    "p25_days": 54.0,
+    "p75_days": 358.0,
+    "mean_days": 283.9827072646
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "project_engaged_es",
     "category": "Included",
-    "median_days": 137.0,
-    "p25_days": 64.0,
-    "p75_days": 291.0,
-    "mean_days": 247.3451312589
+    "median_days": 139.0,
+    "p25_days": 67.0,
+    "p75_days": 296.0,
+    "mean_days": 251.6629304743
   },
   {
     "year": 2026,
@@ -22315,59 +22315,59 @@
     "dimension": "project_engaged_so",
     "category": "Included",
     "median_days": 61.0,
-    "p25_days": 44.0,
-    "p75_days": 135.0,
-    "mean_days": 117.7073346117
+    "p25_days": 46.0,
+    "p75_days": 139.75,
+    "mean_days": 121.0243902439
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "project_engaged_housing",
     "category": "Included",
-    "median_days": 143.0,
+    "median_days": 144.0,
     "p25_days": 58.0,
-    "p75_days": 294.75,
-    "mean_days": 231.5858955588
+    "p75_days": 297.0,
+    "mean_days": 232.1619685767
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "project_engaged_th",
     "category": "Included",
-    "median_days": 445.0,
-    "p25_days": 242.0,
-    "p75_days": 717.0,
-    "mean_days": 559.1752516282
+    "median_days": 452.0,
+    "p25_days": 247.0,
+    "p75_days": 726.75,
+    "mean_days": 568.2711962834
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "project_engaged_ce",
     "category": "Included",
-    "median_days": 95.0,
+    "median_days": 97.0,
     "p25_days": 51.0,
-    "p75_days": 253.0,
-    "mean_days": 214.7539460766
+    "p75_days": 258.0,
+    "mean_days": 216.5524961959
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
-    "median_days": 130.0,
-    "p25_days": 55.0,
-    "p75_days": 326.0,
-    "mean_days": 247.9541284404
+    "median_days": 135.0,
+    "p25_days": 57.0,
+    "p75_days": 331.0,
+    "mean_days": 252.9361099879
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "engaged_in_subregion_north",
     "category": "Included",
-    "median_days": 233.0,
-    "p25_days": 126.0,
-    "p75_days": 388.0,
-    "mean_days": 290.7081967213
+    "median_days": 229.0,
+    "p25_days": 119.5,
+    "p75_days": 395.0,
+    "mean_days": 296.0123839009
   },
   {
     "year": 2026,
@@ -22375,9 +22375,9 @@
     "dimension": "engaged_in_subregion_seattle",
     "category": "Included",
     "median_days": 70.0,
-    "p25_days": 45.0,
-    "p75_days": 198.0,
-    "mean_days": 187.0290152253
+    "p25_days": 46.0,
+    "p75_days": 200.0,
+    "mean_days": 188.2267299599
   },
   {
     "year": 2026,
@@ -22385,109 +22385,109 @@
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
     "median_days": 56.0,
-    "p25_days": 40.0,
-    "p75_days": 86.0,
-    "mean_days": 74.2256410256
+    "p25_days": 41.0,
+    "p75_days": 87.5,
+    "mean_days": 78.4341463415
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "engaged_in_subregion_south",
     "category": "Included",
-    "median_days": 66.0,
-    "p25_days": 47.0,
-    "p75_days": 202.0,
-    "mean_days": 176.5369458128
+    "median_days": 68.0,
+    "p25_days": 48.0,
+    "p75_days": 213.0,
+    "mean_days": 180.8792474024
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "engaged_in_subregion_southeast",
     "category": "Included",
-    "median_days": 112.0,
-    "p25_days": 82.0,
-    "p75_days": 199.5,
-    "mean_days": 141.1139240506
+    "median_days": 123.0,
+    "p25_days": 86.75,
+    "p75_days": 205.0,
+    "mean_days": 153.6455696203
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "household_type_adults_children",
     "category": "Included",
-    "median_days": 76.0,
-    "p25_days": 44.0,
-    "p75_days": 231.0,
-    "mean_days": 196.7031578947
+    "median_days": 75.0,
+    "p25_days": 45.0,
+    "p75_days": 233.0,
+    "mean_days": 199.1479079232
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "household_type_adults_only",
     "category": "Included",
-    "median_days": 67.0,
-    "p25_days": 46.0,
-    "p75_days": 192.0,
-    "mean_days": 186.5066387932
+    "median_days": 68.0,
+    "p25_days": 47.0,
+    "p75_days": 195.0,
+    "mean_days": 187.6958715347
   },
   {
     "year": 2026,
     "population_segment": "all_population",
     "dimension": "household_type_children_only",
     "category": "Included",
-    "median_days": 66.0,
-    "p25_days": 40.0,
-    "p75_days": 148.0,
-    "mean_days": 141.4046511628
+    "median_days": 69.0,
+    "p25_days": 45.5,
+    "p75_days": 158.0,
+    "mean_days": 145.4439461883
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "overall",
     "category": "Overall",
-    "median_days": 65.0,
-    "p25_days": 45.0,
-    "p75_days": 153.0,
-    "mean_days": 137.5762096774
+    "median_days": 67.0,
+    "p25_days": 46.0,
+    "p75_days": 158.0,
+    "mean_days": 140.0193348801
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "race_aian",
     "category": "Included",
-    "median_days": 62.0,
-    "p25_days": 45.0,
-    "p75_days": 149.5,
-    "mean_days": 122.1787234043
+    "median_days": 63.0,
+    "p25_days": 46.0,
+    "p75_days": 151.5,
+    "mean_days": 126.1707317073
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "race_asian",
     "category": "Included",
-    "median_days": 58.0,
+    "median_days": 57.5,
     "p25_days": 44.0,
-    "p75_days": 143.25,
-    "mean_days": 121.3818181818
+    "p75_days": 127.25,
+    "mean_days": 121.0847457627
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "race_black",
     "category": "Included",
-    "median_days": 64.0,
-    "p25_days": 44.0,
-    "p75_days": 150.75,
-    "mean_days": 132.0054249548
+    "median_days": 65.5,
+    "p25_days": 45.25,
+    "p75_days": 153.75,
+    "mean_days": 134.7252173913
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "race_nhpi",
     "category": "Included",
-    "median_days": 58.0,
-    "p25_days": 45.5,
-    "p75_days": 157.5,
-    "mean_days": 139.3545454545
+    "median_days": 67.0,
+    "p25_days": 47.0,
+    "p75_days": 176.0,
+    "mean_days": 140.8017241379
   },
   {
     "year": 2026,
@@ -22496,28 +22496,28 @@
     "category": "Included",
     "median_days": 67.0,
     "p25_days": 46.0,
-    "p75_days": 157.0,
-    "mean_days": 146.7391304348
+    "p75_days": 158.25,
+    "mean_days": 148.8859649123
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "race_hl",
     "category": "Included",
-    "median_days": 70.0,
-    "p25_days": 48.0,
-    "p75_days": 167.0,
-    "mean_days": 156.8174097665
+    "median_days": 71.5,
+    "p25_days": 50.0,
+    "p75_days": 167.25,
+    "mean_days": 158.2601626016
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "race_mena",
     "category": "Included",
-    "median_days": 95.0,
+    "median_days": 110.0,
     "p25_days": 53.75,
-    "p75_days": 157.0,
-    "mean_days": 155.0833333333
+    "p75_days": 164.5,
+    "mean_days": 160.0833333333
   },
   {
     "year": 2026,
@@ -22525,59 +22525,59 @@
     "dimension": "race_multiracial",
     "category": "Included",
     "median_days": 62.0,
-    "p25_days": 46.0,
-    "p75_days": 149.0,
-    "mean_days": 133.3852691218
+    "p25_days": 48.0,
+    "p75_days": 153.0,
+    "mean_days": 135.8157181572
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "gender_identity",
     "category": "Female",
-    "median_days": 60.0,
-    "p25_days": 43.0,
-    "p75_days": 144.0,
-    "mean_days": 131.0927927928
+    "median_days": 61.0,
+    "p25_days": 45.0,
+    "p75_days": 143.0,
+    "mean_days": 133.6992221262
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "gender_identity",
     "category": "Male",
-    "median_days": 70.0,
-    "p25_days": 46.0,
-    "p75_days": 162.5,
-    "mean_days": 142.6288927336
+    "median_days": 71.5,
+    "p25_days": 47.0,
+    "p75_days": 169.0,
+    "mean_days": 145.0149253731
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "gender_identity",
     "category": "Non-binary or Other",
-    "median_days": 75.0,
-    "p25_days": 51.0,
-    "p75_days": 192.25,
-    "mean_days": 155.1575342466
+    "median_days": 78.0,
+    "p25_days": 49.0,
+    "p75_days": 196.5,
+    "mean_days": 156.8947368421
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "gender_alignment",
     "category": "Likely Cisgender",
-    "median_days": 64.0,
-    "p25_days": 44.0,
-    "p75_days": 150.5,
-    "mean_days": 135.1619686801
+    "median_days": 66.0,
+    "p25_days": 46.0,
+    "p75_days": 153.0,
+    "mean_days": 137.7812097812
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "gender_alignment",
     "category": "Likely Transgender",
-    "median_days": 78.0,
-    "p25_days": 53.0,
-    "p75_days": 217.0,
-    "mean_days": 174.9039548023
+    "median_days": 87.5,
+    "p25_days": 50.0,
+    "p75_days": 219.5,
+    "mean_days": 175.3152173913
   },
   {
     "year": 2026,
@@ -22594,30 +22594,30 @@
     "population_segment": "yya",
     "dimension": "age_category",
     "category": "12 to 17",
-    "median_days": 72.0,
-    "p25_days": 44.5,
-    "p75_days": 143.5,
-    "mean_days": 127.7914110429
+    "median_days": 75.0,
+    "p25_days": 46.5,
+    "p75_days": 155.5,
+    "mean_days": 130.0359281437
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "age_category",
     "category": "18 to 24",
-    "median_days": 64.0,
-    "p25_days": 45.0,
-    "p75_days": 152.0,
-    "mean_days": 136.6257805531
+    "median_days": 66.0,
+    "p25_days": 46.0,
+    "p75_days": 153.0,
+    "mean_days": 139.2967549103
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "age_category",
     "category": "25 to 34",
-    "median_days": 102.0,
-    "p25_days": 38.0,
-    "p75_days": 232.0,
-    "mean_days": 187.2533333333
+    "median_days": 100.0,
+    "p25_days": 34.0,
+    "p75_days": 223.0,
+    "mean_days": 183.6493506494
   },
   {
     "year": 2026,
@@ -22664,60 +22664,60 @@
     "population_segment": "yya",
     "dimension": "last_known_subregion",
     "category": "East King County",
-    "median_days": 76.0,
-    "p25_days": 51.5,
-    "p75_days": 182.0,
-    "mean_days": 147.9659574468
+    "median_days": 74.0,
+    "p25_days": 52.0,
+    "p75_days": 184.0,
+    "mean_days": 150.316872428
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "last_known_subregion",
     "category": "North King County",
-    "median_days": 61.0,
+    "median_days": 81.0,
     "p25_days": 42.0,
-    "p75_days": 186.5,
-    "mean_days": 201.6046511628
+    "p75_days": 191.75,
+    "mean_days": 203.2954545455
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "last_known_subregion",
     "category": "Outside King County (WA)",
-    "median_days": 61.0,
-    "p25_days": 47.5,
-    "p75_days": 107.0,
-    "mean_days": 91.5913043478
+    "median_days": 62.0,
+    "p25_days": 49.0,
+    "p75_days": 113.5,
+    "mean_days": 96.5798319328
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "last_known_subregion",
     "category": "Outside Washington State",
-    "median_days": 75.5,
-    "p25_days": 46.25,
-    "p75_days": 139.5,
-    "mean_days": 111.9285714286
+    "median_days": 76.0,
+    "p25_days": 47.5,
+    "p75_days": 147.0,
+    "mean_days": 119.023255814
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "last_known_subregion",
     "category": "Seattle Metro",
-    "median_days": 82.5,
-    "p25_days": 49.0,
-    "p75_days": 200.0,
-    "mean_days": 163.4695121951
+    "median_days": 87.5,
+    "p25_days": 50.0,
+    "p75_days": 206.0,
+    "mean_days": 166.5336134454
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "last_known_subregion",
     "category": "Snoqualmie Valley",
-    "median_days": 50.0,
-    "p25_days": 33.75,
+    "median_days": 50.5,
+    "p25_days": 34.0,
     "p75_days": 92.5,
-    "mean_days": 59.9
+    "mean_days": 64.65
   },
   {
     "year": 2026,
@@ -22725,99 +22725,99 @@
     "dimension": "last_known_subregion",
     "category": "South King County",
     "median_days": 59.0,
-    "p25_days": 42.0,
+    "p25_days": 44.0,
     "p75_days": 134.0,
-    "mean_days": 120.1539657854
+    "mean_days": 122.6826347305
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "last_known_subregion",
     "category": "Southeast King County",
-    "median_days": 69.5,
-    "p25_days": 34.0,
+    "median_days": 80.0,
+    "p25_days": 36.5,
     "p75_days": 130.0,
-    "mean_days": 106.4090909091
+    "mean_days": 114.5909090909
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "unsheltered_in_period",
     "category": "Included",
-    "median_days": 55.5,
-    "p25_days": 40.0,
-    "p75_days": 92.0,
-    "mean_days": 84.1006423983
+    "median_days": 56.0,
+    "p25_days": 41.0,
+    "p75_days": 95.0,
+    "mean_days": 87.5357502518
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "unsheltered_in_period",
     "category": "Not Included",
-    "median_days": 85.0,
-    "p25_days": 49.0,
-    "p75_days": 205.75,
-    "mean_days": 169.882923674
+    "median_days": 88.0,
+    "p25_days": 50.0,
+    "p75_days": 214.0,
+    "mean_days": 172.7350910232
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "project_engaged_es",
     "category": "Included",
-    "median_days": 92.0,
-    "p25_days": 54.0,
-    "p75_days": 181.0,
-    "mean_days": 136.7540983607
+    "median_days": 95.0,
+    "p25_days": 55.0,
+    "p75_days": 183.0,
+    "mean_days": 141.5715355805
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "project_engaged_so",
     "category": "Included",
-    "median_days": 55.5,
-    "p25_days": 41.75,
-    "p75_days": 90.5,
-    "mean_days": 85.2261904762
+    "median_days": 56.0,
+    "p25_days": 42.0,
+    "p75_days": 95.5,
+    "mean_days": 87.1558935361
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "project_engaged_housing",
     "category": "Included",
-    "median_days": 135.0,
-    "p25_days": 64.0,
-    "p75_days": 278.5,
-    "mean_days": 223.3143382353
+    "median_days": 134.0,
+    "p25_days": 68.0,
+    "p75_days": 280.0,
+    "mean_days": 224.4332755633
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "project_engaged_th",
     "category": "Included",
-    "median_days": 319.0,
-    "p25_days": 179.0,
-    "p75_days": 519.0,
-    "mean_days": 388.3879003559
+    "median_days": 309.0,
+    "p25_days": 183.0,
+    "p75_days": 518.0,
+    "mean_days": 393.133105802
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "project_engaged_ce",
     "category": "Included",
-    "median_days": 91.0,
-    "p25_days": 52.0,
-    "p75_days": 201.0,
-    "mean_days": 167.1788953009
+    "median_days": 94.0,
+    "p25_days": 53.0,
+    "p75_days": 206.0,
+    "mean_days": 169.8339920949
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
-    "median_days": 88.0,
-    "p25_days": 53.0,
-    "p75_days": 184.0,
-    "mean_days": 146.207852194
+    "median_days": 89.0,
+    "p25_days": 55.0,
+    "p75_days": 187.0,
+    "mean_days": 148.652173913
   },
   {
     "year": 2026,
@@ -22825,79 +22825,79 @@
     "dimension": "engaged_in_subregion_north",
     "category": "Included",
     "median_days": 320.0,
-    "p25_days": 194.0,
-    "p75_days": 397.5,
-    "mean_days": 366.95
+    "p25_days": 219.0,
+    "p75_days": 405.0,
+    "mean_days": 383.45
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "engaged_in_subregion_seattle",
     "category": "Included",
-    "median_days": 70.0,
-    "p25_days": 45.0,
-    "p75_days": 169.75,
-    "mean_days": 142.8905759162
+    "median_days": 72.0,
+    "p25_days": 46.0,
+    "p75_days": 172.0,
+    "mean_days": 145.5442278861
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
-    "median_days": 56.0,
-    "p25_days": 33.75,
+    "median_days": 58.5,
+    "p25_days": 42.75,
     "p75_days": 119.25,
-    "mean_days": 84.7916666667
+    "mean_days": 92.5
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "engaged_in_subregion_south",
     "category": "Included",
-    "median_days": 66.0,
-    "p25_days": 47.5,
-    "p75_days": 133.0,
-    "mean_days": 122.9449035813
+    "median_days": 67.0,
+    "p25_days": 49.0,
+    "p75_days": 138.0,
+    "mean_days": 130.5225464191
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "engaged_in_subregion_southeast",
     "category": "Included",
-    "median_days": 118.0,
-    "p25_days": 100.0,
-    "p75_days": 182.5,
-    "mean_days": 146.0
+    "median_days": 122.0,
+    "p25_days": 104.75,
+    "p75_days": 207.0,
+    "mean_days": 156.0
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "household_type_adults_children",
     "category": "Included",
-    "median_days": 84.0,
-    "p25_days": 46.0,
-    "p75_days": 196.0,
-    "mean_days": 170.1993569132
+    "median_days": 76.0,
+    "p25_days": 47.0,
+    "p75_days": 200.0,
+    "mean_days": 170.4801223242
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "household_type_adults_only",
     "category": "Included",
-    "median_days": 62.0,
-    "p25_days": 45.0,
-    "p75_days": 145.75,
-    "mean_days": 130.6828908555
+    "median_days": 65.0,
+    "p25_days": 46.0,
+    "p75_days": 148.25,
+    "mean_days": 133.3589622642
   },
   {
     "year": 2026,
     "population_segment": "yya",
     "dimension": "household_type_children_only",
     "category": "Included",
-    "median_days": 81.0,
-    "p25_days": 45.0,
-    "p75_days": 184.0,
-    "mean_days": 156.0359281437
+    "median_days": 87.0,
+    "p25_days": 47.0,
+    "p75_days": 182.0,
+    "mean_days": 159.4161849711
   },
   {
     "year": 2026,
@@ -22905,29 +22905,29 @@
     "dimension": "overall",
     "category": "Overall",
     "median_days": 92.0,
-    "p25_days": 48.0,
-    "p75_days": 303.75,
-    "mean_days": 276.9538056486
+    "p25_days": 49.0,
+    "p75_days": 304.0,
+    "mean_days": 277.9561909154
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "race_aian",
     "category": "Included",
-    "median_days": 99.0,
-    "p25_days": 48.0,
-    "p75_days": 291.0,
-    "mean_days": 245.7912772586
+    "median_days": 98.5,
+    "p25_days": 49.75,
+    "p75_days": 310.5,
+    "mean_days": 246.3869047619
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "race_asian",
     "category": "Included",
-    "median_days": 132.0,
-    "p25_days": 56.0,
-    "p75_days": 375.5,
-    "mean_days": 325.625698324
+    "median_days": 121.0,
+    "p25_days": 52.0,
+    "p75_days": 376.0,
+    "mean_days": 326.0378378378
   },
   {
     "year": 2026,
@@ -22935,19 +22935,19 @@
     "dimension": "race_black",
     "category": "Included",
     "median_days": 92.0,
-    "p25_days": 47.0,
-    "p75_days": 244.0,
-    "mean_days": 241.2179902755
+    "p25_days": 48.0,
+    "p75_days": 251.5,
+    "mean_days": 242.9223602484
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "race_nhpi",
     "category": "Included",
-    "median_days": 89.5,
-    "p25_days": 42.25,
-    "p75_days": 272.0,
-    "mean_days": 262.8684210526
+    "median_days": 80.0,
+    "p25_days": 43.75,
+    "p75_days": 277.25,
+    "mean_days": 261.825
   },
   {
     "year": 2026,
@@ -22955,69 +22955,69 @@
     "dimension": "race_white",
     "category": "Included",
     "median_days": 92.0,
-    "p25_days": 48.75,
-    "p75_days": 334.25,
-    "mean_days": 306.839708561
+    "p25_days": 50.0,
+    "p75_days": 337.0,
+    "mean_days": 308.5502202643
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "race_hl",
     "category": "Included",
-    "median_days": 122.0,
+    "median_days": 130.5,
     "p25_days": 55.0,
-    "p75_days": 443.0,
-    "mean_days": 375.3486682809
+    "p75_days": 457.0,
+    "mean_days": 376.6061320755
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "race_mena",
     "category": "Included",
-    "median_days": 116.5,
-    "p25_days": 56.75,
-    "p75_days": 262.75,
-    "mean_days": 238.85
+    "median_days": 104.0,
+    "p25_days": 53.0,
+    "p75_days": 270.0,
+    "mean_days": 233.8095238095
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "race_multiracial",
     "category": "Included",
-    "median_days": 117.0,
-    "p25_days": 51.0,
-    "p75_days": 390.0,
-    "mean_days": 302.8365758755
+    "median_days": 121.5,
+    "p25_days": 52.25,
+    "p75_days": 390.75,
+    "mean_days": 309.6315789474
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "gender_identity",
     "category": "Female",
-    "median_days": 83.5,
-    "p25_days": 46.0,
-    "p75_days": 272.25,
-    "mean_days": 257.9796918768
+    "median_days": 82.0,
+    "p25_days": 47.0,
+    "p75_days": 277.0,
+    "mean_days": 259.2626603646
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "gender_identity",
     "category": "Male",
-    "median_days": 97.0,
-    "p25_days": 50.0,
-    "p75_days": 317.0,
-    "mean_days": 289.3772811918
+    "median_days": 100.0,
+    "p25_days": 51.0,
+    "p75_days": 316.0,
+    "mean_days": 290.134815346
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "gender_identity",
     "category": "Non-binary or Other",
-    "median_days": 124.0,
+    "median_days": 154.0,
     "p25_days": 54.5,
-    "p75_days": 321.0,
-    "mean_days": 246.9473684211
+    "p75_days": 336.0,
+    "mean_days": 254.8421052632
   },
   {
     "year": 2026,
@@ -23025,19 +23025,19 @@
     "dimension": "gender_alignment",
     "category": "Likely Cisgender",
     "median_days": 92.0,
-    "p25_days": 48.0,
-    "p75_days": 306.75,
-    "mean_days": 278.3105802048
+    "p25_days": 49.0,
+    "p75_days": 307.5,
+    "mean_days": 279.2347969007
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "gender_alignment",
     "category": "Likely Transgender",
-    "median_days": 127.5,
-    "p25_days": 53.25,
-    "p75_days": 295.0,
-    "mean_days": 281.1666666667
+    "median_days": 142.5,
+    "p25_days": 54.25,
+    "p75_days": 325.0,
+    "mean_days": 291.1666666667
   },
   {
     "year": 2026,
@@ -23105,19 +23105,19 @@
     "dimension": "age_category",
     "category": "55 to 64",
     "median_days": 88.0,
-    "p25_days": 48.0,
-    "p75_days": 289.75,
-    "mean_days": 256.3617095205
+    "p25_days": 49.0,
+    "p75_days": 290.0,
+    "mean_days": 257.1538204872
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "age_category",
     "category": "65 or Above",
-    "median_days": 101.0,
-    "p25_days": 49.0,
-    "p75_days": 342.25,
-    "mean_days": 322.5415384615
+    "median_days": 104.0,
+    "p25_days": 51.0,
+    "p75_days": 350.25,
+    "mean_days": 324.4820895522
   },
   {
     "year": 2026,
@@ -23125,49 +23125,49 @@
     "dimension": "last_known_subregion",
     "category": "East King County",
     "median_days": 110.0,
-    "p25_days": 50.0,
-    "p75_days": 429.0,
-    "mean_days": 302.8730650155
+    "p25_days": 51.5,
+    "p75_days": 447.5,
+    "mean_days": 305.7880597015
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "last_known_subregion",
     "category": "North King County",
-    "median_days": 69.0,
-    "p25_days": 46.0,
-    "p75_days": 223.0,
-    "mean_days": 225.9647058824
+    "median_days": 92.0,
+    "p25_days": 47.0,
+    "p75_days": 244.0,
+    "mean_days": 231.4494382022
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "last_known_subregion",
     "category": "Outside King County (WA)",
-    "median_days": 76.0,
-    "p25_days": 44.0,
-    "p75_days": 160.0,
-    "mean_days": 188.1401869159
+    "median_days": 75.5,
+    "p25_days": 47.5,
+    "p75_days": 166.75,
+    "mean_days": 189.0087719298
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "last_known_subregion",
     "category": "Outside Washington State",
-    "median_days": 70.0,
-    "p25_days": 43.0,
-    "p75_days": 119.5,
-    "mean_days": 137.578313253
+    "median_days": 69.0,
+    "p25_days": 51.0,
+    "p75_days": 139.25,
+    "mean_days": 139.625
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "last_known_subregion",
     "category": "Seattle Metro",
-    "median_days": 128.0,
-    "p25_days": 53.0,
-    "p75_days": 360.0,
-    "mean_days": 316.4749286588
+    "median_days": 130.0,
+    "p25_days": 55.0,
+    "p75_days": 365.0,
+    "mean_days": 319.1842625544
   },
   {
     "year": 2026,
@@ -23175,9 +23175,9 @@
     "dimension": "last_known_subregion",
     "category": "Snoqualmie Valley",
     "median_days": 58.0,
-    "p25_days": 40.5,
-    "p75_days": 100.0,
-    "mean_days": 111.223880597
+    "p25_days": 41.0,
+    "p75_days": 108.0,
+    "mean_days": 113.5217391304
   },
   {
     "year": 2026,
@@ -23186,48 +23186,48 @@
     "category": "South King County",
     "median_days": 56.0,
     "p25_days": 42.0,
-    "p75_days": 163.0,
-    "mean_days": 183.2197928654
+    "p75_days": 159.0,
+    "mean_days": 181.9014238773
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "last_known_subregion",
     "category": "Southeast King County",
-    "median_days": 49.5,
-    "p25_days": 34.0,
-    "p75_days": 287.25,
-    "mean_days": 254.2857142857
+    "median_days": 53.5,
+    "p25_days": 39.75,
+    "p75_days": 246.75,
+    "mean_days": 249.3333333333
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "unsheltered_in_period",
     "category": "Included",
-    "median_days": 59.0,
-    "p25_days": 43.0,
-    "p75_days": 151.0,
-    "mean_days": 147.2229699417
+    "median_days": 60.0,
+    "p25_days": 45.0,
+    "p75_days": 153.0,
+    "mean_days": 149.7963917526
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "unsheltered_in_period",
     "category": "Not Included",
-    "median_days": 201.0,
+    "median_days": 195.0,
     "p25_days": 61.0,
-    "p75_days": 527.0,
-    "mean_days": 425.3222165213
+    "p75_days": 540.0,
+    "mean_days": 426.4659034345
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "project_engaged_es",
     "category": "Included",
-    "median_days": 207.0,
-    "p25_days": 90.0,
-    "p75_days": 469.0,
-    "mean_days": 404.1309469869
+    "median_days": 211.0,
+    "p25_days": 92.0,
+    "p75_days": 473.0,
+    "mean_days": 408.8634962572
   },
   {
     "year": 2026,
@@ -23235,209 +23235,209 @@
     "dimension": "project_engaged_so",
     "category": "Included",
     "median_days": 67.0,
-    "p25_days": 47.0,
-    "p75_days": 161.0,
-    "mean_days": 136.6066878981
+    "p25_days": 47.25,
+    "p75_days": 167.0,
+    "mean_days": 139.2097264438
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "project_engaged_housing",
     "category": "Included",
-    "median_days": 145.0,
-    "p25_days": 59.0,
-    "p75_days": 307.0,
-    "mean_days": 272.3064770932
+    "median_days": 143.5,
+    "p25_days": 57.0,
+    "p75_days": 305.25,
+    "mean_days": 266.6804733728
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "project_engaged_th",
     "category": "Included",
-    "median_days": 461.0,
-    "p25_days": 242.0,
-    "p75_days": 895.0,
-    "mean_days": 606.76
+    "median_days": 448.0,
+    "p25_days": 229.0,
+    "p75_days": 898.5,
+    "mean_days": 599.5038167939
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "project_engaged_ce",
     "category": "Included",
-    "median_days": 123.0,
+    "median_days": 126.0,
     "p25_days": 52.0,
-    "p75_days": 347.25,
-    "mean_days": 293.2951559934
+    "p75_days": 350.0,
+    "mean_days": 295.0410904781
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
-    "median_days": 138.0,
-    "p25_days": 55.0,
-    "p75_days": 343.0,
-    "mean_days": 285.1915492958
+    "median_days": 141.0,
+    "p25_days": 61.0,
+    "p75_days": 351.0,
+    "mean_days": 292.9643835616
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "engaged_in_subregion_north",
     "category": "Included",
-    "median_days": 241.5,
-    "p25_days": 157.25,
-    "p75_days": 331.75,
-    "mean_days": 275.6025641026
+    "median_days": 258.0,
+    "p25_days": 167.0,
+    "p75_days": 361.0,
+    "mean_days": 286.9135802469
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "engaged_in_subregion_seattle",
     "category": "Included",
-    "median_days": 97.0,
-    "p25_days": 50.0,
-    "p75_days": 296.0,
-    "mean_days": 282.3551946062
+    "median_days": 99.0,
+    "p25_days": 51.0,
+    "p75_days": 299.0,
+    "mean_days": 283.2535169988
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
-    "median_days": 58.0,
-    "p25_days": 40.0,
-    "p75_days": 89.0,
-    "mean_days": 72.6818181818
+    "median_days": 57.0,
+    "p25_days": 40.25,
+    "p75_days": 90.25,
+    "mean_days": 73.3617021277
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "engaged_in_subregion_south",
     "category": "Included",
-    "median_days": 59.0,
+    "median_days": 58.0,
     "p25_days": 45.0,
-    "p75_days": 227.25,
-    "mean_days": 224.1820175439
+    "p75_days": 221.0,
+    "mean_days": 225.5932914046
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "engaged_in_subregion_southeast",
     "category": "Included",
-    "median_days": 81.5,
+    "median_days": 111.5,
     "p25_days": null,
     "p75_days": null,
-    "mean_days": 81.5
+    "mean_days": 111.5
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "household_type_adults_children",
     "category": "Included",
-    "median_days": 92.5,
-    "p25_days": 41.25,
-    "p75_days": 296.0,
-    "mean_days": 249.2133333333
+    "median_days": 99.0,
+    "p25_days": 42.0,
+    "p75_days": 326.0,
+    "mean_days": 252.1337579618
   },
   {
     "year": 2026,
     "population_segment": "seniors",
     "dimension": "household_type_adults_only",
     "category": "Included",
-    "median_days": 91.0,
-    "p25_days": 48.0,
-    "p75_days": 302.0,
-    "mean_days": 277.3501608513
+    "median_days": 92.0,
+    "p25_days": 50.0,
+    "p75_days": 303.0,
+    "mean_days": 278.3529692344
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "overall",
     "category": "Overall",
-    "median_days": 84.0,
-    "p25_days": 48.0,
-    "p75_days": 251.0,
-    "mean_days": 228.7059478726
+    "median_days": 86.0,
+    "p25_days": 49.0,
+    "p75_days": 253.0,
+    "mean_days": 229.7473175966
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "race_aian",
     "category": "Included",
-    "median_days": 89.0,
-    "p25_days": 48.0,
-    "p75_days": 261.5,
-    "mean_days": 215.234772979
+    "median_days": 94.0,
+    "p25_days": 49.75,
+    "p75_days": 258.5,
+    "mean_days": 217.2596153846
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "race_asian",
     "category": "Included",
-    "median_days": 107.0,
-    "p25_days": 49.5,
-    "p75_days": 299.5,
-    "mean_days": 245.4428969359
+    "median_days": 101.5,
+    "p25_days": 50.75,
+    "p75_days": 308.0,
+    "mean_days": 246.5
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "race_black",
     "category": "Included",
-    "median_days": 86.0,
-    "p25_days": 48.0,
-    "p75_days": 229.0,
-    "mean_days": 216.7116864941
+    "median_days": 87.0,
+    "p25_days": 49.0,
+    "p75_days": 231.0,
+    "mean_days": 217.9969686763
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "race_nhpi",
     "category": "Included",
-    "median_days": 106.5,
+    "median_days": 94.0,
     "p25_days": 51.0,
-    "p75_days": 232.25,
-    "mean_days": 224.3858695652
+    "p75_days": 245.0,
+    "mean_days": 223.0337662338
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "race_white",
     "category": "Included",
-    "median_days": 80.0,
-    "p25_days": 48.0,
-    "p75_days": 261.0,
-    "mean_days": 240.3354218881
+    "median_days": 82.5,
+    "p25_days": 49.0,
+    "p75_days": 265.0,
+    "mean_days": 241.6620967742
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "race_hl",
     "category": "Included",
-    "median_days": 85.0,
-    "p25_days": 50.0,
-    "p75_days": 247.0,
-    "mean_days": 237.005352364
+    "median_days": 86.0,
+    "p25_days": 51.0,
+    "p75_days": 250.0,
+    "mean_days": 239.2808988764
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "race_mena",
     "category": "Included",
-    "median_days": 79.0,
+    "median_days": 85.0,
     "p25_days": 54.0,
-    "p75_days": 320.0,
-    "mean_days": 250.5111111111
+    "p75_days": 327.0,
+    "mean_days": 258.5111111111
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "race_multiracial",
     "category": "Included",
-    "median_days": 77.0,
+    "median_days": 80.0,
     "p25_days": 48.0,
     "p75_days": 235.0,
-    "mean_days": 206.347826087
+    "mean_days": 208.4417520969
   },
   {
     "year": 2026,
@@ -23446,38 +23446,38 @@
     "category": "Female",
     "median_days": 80.0,
     "p25_days": 48.0,
-    "p75_days": 243.0,
-    "mean_days": 218.5024474518
+    "p75_days": 244.0,
+    "mean_days": 219.3856390352
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "gender_identity",
     "category": "Male",
-    "median_days": 89.0,
+    "median_days": 91.0,
     "p25_days": 50.0,
-    "p75_days": 258.0,
-    "mean_days": 239.0664234978
+    "p75_days": 261.0,
+    "mean_days": 240.187453738
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "gender_identity",
     "category": "Non-binary or Other",
-    "median_days": 100.0,
-    "p25_days": 51.75,
-    "p75_days": 294.75,
-    "mean_days": 206.2065217391
+    "median_days": 104.0,
+    "p25_days": 52.0,
+    "p75_days": 274.0,
+    "mean_days": 209.671957672
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "gender_alignment",
     "category": "Likely Cisgender",
-    "median_days": 85.0,
-    "p25_days": 48.0,
-    "p75_days": 254.0,
-    "mean_days": 230.8793003591
+    "median_days": 87.0,
+    "p25_days": 49.0,
+    "p75_days": 256.0,
+    "mean_days": 231.9328050006
   },
   {
     "year": 2026,
@@ -23486,48 +23486,48 @@
     "category": "Likely Transgender",
     "median_days": 101.0,
     "p25_days": 52.0,
-    "p75_days": 249.0,
-    "mean_days": 209.9442060086
+    "p75_days": 256.0,
+    "mean_days": 211.7800829876
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "age_category",
     "category": "0 to 11",
-    "median_days": 117.0,
-    "p25_days": 53.0,
+    "median_days": 123.0,
+    "p25_days": 55.0,
     "p75_days": 264.0,
-    "mean_days": 227.3918128655
+    "mean_days": 231.1542857143
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "age_category",
     "category": "12 to 17",
-    "median_days": 137.0,
-    "p25_days": 53.25,
-    "p75_days": 266.0,
-    "mean_days": 222.6621621622
+    "median_days": 135.0,
+    "p25_days": 51.75,
+    "p75_days": 270.75,
+    "mean_days": 223.7012987013
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "age_category",
     "category": "18 to 24",
-    "median_days": 87.0,
-    "p25_days": 51.0,
-    "p75_days": 208.5,
-    "mean_days": 186.4752981261
+    "median_days": 88.5,
+    "p25_days": 52.0,
+    "p75_days": 210.0,
+    "mean_days": 188.3655737705
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "age_category",
     "category": "25 to 34",
-    "median_days": 67.0,
+    "median_days": 68.0,
     "p25_days": 47.0,
-    "p75_days": 201.0,
-    "mean_days": 165.5573465592
+    "p75_days": 200.0,
+    "mean_days": 166.7800953516
   },
   {
     "year": 2026,
@@ -23535,29 +23535,29 @@
     "dimension": "age_category",
     "category": "35 to 44",
     "median_days": 74.0,
-    "p25_days": 46.0,
-    "p75_days": 212.0,
-    "mean_days": 185.6221048354
+    "p25_days": 47.0,
+    "p75_days": 214.25,
+    "mean_days": 186.3190993789
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "age_category",
     "category": "45 to 54",
-    "median_days": 87.0,
-    "p25_days": 50.0,
-    "p75_days": 276.0,
-    "mean_days": 244.0814774579
+    "median_days": 86.0,
+    "p25_days": 51.0,
+    "p75_days": 279.25,
+    "mean_days": 244.4428721174
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "age_category",
     "category": "55 to 64",
-    "median_days": 109.0,
-    "p25_days": 50.75,
-    "p75_days": 341.25,
-    "mean_days": 296.4610951009
+    "median_days": 111.0,
+    "p25_days": 52.0,
+    "p75_days": 349.0,
+    "mean_days": 299.8392732355
   },
   {
     "year": 2026,
@@ -23565,59 +23565,59 @@
     "dimension": "age_category",
     "category": "65 or Above",
     "median_days": 149.0,
-    "p25_days": 55.0,
-    "p75_days": 471.5,
-    "mean_days": 421.7461669506
+    "p25_days": 56.0,
+    "p75_days": 482.0,
+    "mean_days": 423.8918469218
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "last_known_subregion",
     "category": "East King County",
-    "median_days": 136.0,
+    "median_days": 137.0,
     "p25_days": 54.0,
-    "p75_days": 423.5,
-    "mean_days": 294.9861660079
+    "p75_days": 426.0,
+    "mean_days": 298.1818181818
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "last_known_subregion",
     "category": "North King County",
-    "median_days": 132.0,
-    "p25_days": 48.0,
-    "p75_days": 454.0,
-    "mean_days": 284.4044117647
+    "median_days": 129.0,
+    "p25_days": 47.0,
+    "p75_days": 376.0,
+    "mean_days": 279.9517241379
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "last_known_subregion",
     "category": "Outside King County (WA)",
-    "median_days": 56.0,
-    "p25_days": 40.0,
-    "p75_days": 88.25,
-    "mean_days": 120.7857142857
+    "median_days": 58.0,
+    "p25_days": 45.75,
+    "p75_days": 107.0,
+    "mean_days": 123.2611111111
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "last_known_subregion",
     "category": "Outside Washington State",
-    "median_days": 57.0,
-    "p25_days": 40.0,
-    "p75_days": 103.0,
-    "mean_days": 96.2886597938
+    "median_days": 60.0,
+    "p25_days": 43.0,
+    "p75_days": 99.0,
+    "mean_days": 98.9719626168
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "last_known_subregion",
     "category": "Seattle Metro",
-    "median_days": 104.0,
-    "p25_days": 52.0,
-    "p75_days": 279.0,
-    "mean_days": 248.9466802513
+    "median_days": 108.0,
+    "p25_days": 54.0,
+    "p75_days": 285.0,
+    "mean_days": 251.4761434682
   },
   {
     "year": 2026,
@@ -23625,9 +23625,9 @@
     "dimension": "last_known_subregion",
     "category": "Snoqualmie Valley",
     "median_days": 61.0,
-    "p25_days": 44.0,
-    "p75_days": 110.0,
-    "mean_days": 138.2602739726
+    "p25_days": 46.0,
+    "p75_days": 113.75,
+    "mean_days": 138.8026315789
   },
   {
     "year": 2026,
@@ -23636,128 +23636,128 @@
     "category": "South King County",
     "median_days": 57.0,
     "p25_days": 44.0,
-    "p75_days": 159.0,
-    "mean_days": 159.8731070496
+    "p75_days": 156.0,
+    "mean_days": 159.8233233233
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "last_known_subregion",
     "category": "Southeast King County",
-    "median_days": 56.5,
-    "p25_days": 39.0,
-    "p75_days": 210.75,
-    "mean_days": 181.6
+    "median_days": 59.5,
+    "p25_days": 42.5,
+    "p75_days": 205.0,
+    "mean_days": 183.5483870968
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "unsheltered_in_period",
     "category": "Included",
-    "median_days": 60.0,
+    "median_days": 61.0,
     "p25_days": 46.0,
-    "p75_days": 146.0,
-    "mean_days": 135.3985837127
+    "p75_days": 152.0,
+    "mean_days": 138.4232311888
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "unsheltered_in_period",
     "category": "Not Included",
-    "median_days": 234.0,
-    "p25_days": 75.0,
-    "p75_days": 509.5,
-    "mean_days": 410.3291762389
+    "median_days": 236.0,
+    "p25_days": 74.0,
+    "p75_days": 520.0,
+    "mean_days": 414.1409135083
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "project_engaged_es",
     "category": "Included",
-    "median_days": 179.0,
-    "p25_days": 80.0,
-    "p75_days": 363.0,
-    "mean_days": 311.4359135725
+    "median_days": 181.0,
+    "p25_days": 82.0,
+    "p75_days": 366.0,
+    "mean_days": 314.9733956133
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "project_engaged_so",
     "category": "Included",
-    "median_days": 74.0,
-    "p25_days": 48.0,
-    "p75_days": 179.0,
-    "mean_days": 141.6662106703
+    "median_days": 75.0,
+    "p25_days": 49.0,
+    "p75_days": 182.0,
+    "mean_days": 144.8772845953
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "project_engaged_housing",
     "category": "Included",
-    "median_days": 177.0,
-    "p25_days": 67.0,
-    "p75_days": 323.0,
-    "mean_days": 280.3589403974
+    "median_days": 176.0,
+    "p25_days": 64.25,
+    "p75_days": 328.75,
+    "mean_days": 279.8462515883
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "project_engaged_th",
     "category": "Included",
-    "median_days": 498.0,
-    "p25_days": 234.75,
+    "median_days": 510.0,
+    "p25_days": 240.5,
     "p75_days": 828.0,
-    "mean_days": 642.3614130435
+    "mean_days": 644.2163588391
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "project_engaged_ce",
     "category": "Included",
-    "median_days": 118.0,
+    "median_days": 120.0,
     "p25_days": 54.0,
-    "p75_days": 305.0,
-    "mean_days": 254.6639879458
+    "p75_days": 308.0,
+    "mean_days": 256.9326223946
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
-    "median_days": 157.0,
-    "p25_days": 64.5,
-    "p75_days": 426.0,
-    "mean_days": 302.2785185185
+    "median_days": 162.0,
+    "p25_days": 66.0,
+    "p75_days": 416.0,
+    "mean_days": 304.9617021277
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "engaged_in_subregion_north",
     "category": "Included",
-    "median_days": 192.0,
-    "p25_days": 103.5,
-    "p75_days": 284.0,
-    "mean_days": 223.6534090909
+    "median_days": 196.5,
+    "p25_days": 99.25,
+    "p75_days": 289.25,
+    "mean_days": 229.9578947368
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "engaged_in_subregion_seattle",
     "category": "Included",
-    "median_days": 92.0,
+    "median_days": 93.0,
     "p25_days": 50.0,
-    "p75_days": 251.0,
-    "mean_days": 231.5058139535
+    "p75_days": 256.0,
+    "mean_days": 232.5987278028
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
-    "median_days": 68.0,
-    "p25_days": 46.5,
-    "p75_days": 116.0,
-    "mean_days": 92.3529411765
+    "median_days": 66.0,
+    "p25_days": 46.75,
+    "p75_days": 123.25,
+    "mean_days": 95.2822580645
   },
   {
     "year": 2026,
@@ -23766,8 +23766,8 @@
     "category": "Included",
     "median_days": 59.0,
     "p25_days": 47.0,
-    "p75_days": 179.0,
-    "mean_days": 172.7063197026
+    "p75_days": 182.0,
+    "mean_days": 175.6303249097
   },
   {
     "year": 2026,
@@ -23775,19 +23775,19 @@
     "dimension": "engaged_in_subregion_southeast",
     "category": "Included",
     "median_days": 205.0,
-    "p25_days": 92.0,
+    "p25_days": 113.0,
     "p75_days": 251.0,
-    "mean_days": 209.56
+    "mean_days": 223.96
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "household_type_adults_children",
     "category": "Included",
-    "median_days": 122.0,
-    "p25_days": 53.0,
-    "p75_days": 295.0,
-    "mean_days": 247.0724106324
+    "median_days": 123.5,
+    "p25_days": 54.0,
+    "p75_days": 293.75,
+    "mean_days": 249.0053285968
   },
   {
     "year": 2026,
@@ -23795,29 +23795,29 @@
     "dimension": "household_type_adults_only",
     "category": "Included",
     "median_days": 81.0,
-    "p25_days": 48.0,
+    "p25_days": 49.0,
     "p75_days": 244.0,
-    "mean_days": 225.5324839157
+    "mean_days": 226.5120233179
   },
   {
     "year": 2026,
     "population_segment": "chronic",
     "dimension": "household_type_children_only",
     "category": "Included",
-    "median_days": 75.0,
-    "p25_days": 43.0,
-    "p75_days": 136.75,
-    "mean_days": 152.75
+    "median_days": 70.0,
+    "p25_days": 45.25,
+    "p75_days": 142.25,
+    "mean_days": 149.8181818182
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "overall",
     "category": "Overall",
-    "median_days": 66.0,
-    "p25_days": 46.0,
-    "p75_days": 192.0,
-    "mean_days": 186.0251991638
+    "median_days": 67.0,
+    "p25_days": 47.0,
+    "p75_days": 193.0,
+    "mean_days": 187.199696197
   },
   {
     "year": 2026,
@@ -23825,19 +23825,19 @@
     "dimension": "race_aian",
     "category": "Included",
     "median_days": 67.0,
-    "p25_days": 45.0,
+    "p25_days": 47.0,
     "p75_days": 193.0,
-    "mean_days": 172.8744794765
+    "mean_days": 173.4590163934
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "race_asian",
     "category": "Included",
-    "median_days": 67.5,
-    "p25_days": 47.0,
-    "p75_days": 219.25,
-    "mean_days": 201.3244680851
+    "median_days": 64.0,
+    "p25_days": 46.5,
+    "p75_days": 214.5,
+    "mean_days": 201.4763729246
   },
   {
     "year": 2026,
@@ -23846,38 +23846,38 @@
     "category": "Included",
     "median_days": 69.0,
     "p25_days": 46.0,
-    "p75_days": 186.0,
-    "mean_days": 171.202955163
+    "p75_days": 188.0,
+    "mean_days": 172.1129503408
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "race_nhpi",
     "category": "Included",
-    "median_days": 58.0,
+    "median_days": 59.0,
     "p25_days": 45.0,
-    "p75_days": 194.25,
-    "mean_days": 177.6748366013
+    "p75_days": 194.0,
+    "mean_days": 177.1760124611
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "race_white",
     "category": "Included",
-    "median_days": 66.0,
-    "p25_days": 47.0,
-    "p75_days": 204.0,
-    "mean_days": 202.7476657888
+    "median_days": 68.0,
+    "p25_days": 48.0,
+    "p75_days": 209.0,
+    "mean_days": 204.5180903942
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "race_hl",
     "category": "Included",
-    "median_days": 67.0,
+    "median_days": 68.0,
     "p25_days": 48.0,
-    "p75_days": 185.0,
-    "mean_days": 203.0035587189
+    "p75_days": 188.0,
+    "mean_days": 203.9056603774
   },
   {
     "year": 2026,
@@ -23885,29 +23885,29 @@
     "dimension": "race_mena",
     "category": "Included",
     "median_days": 73.5,
-    "p25_days": 50.0,
-    "p75_days": 199.0,
-    "mean_days": 175.5803571429
+    "p25_days": 52.0,
+    "p75_days": 211.0,
+    "mean_days": 179.8245614035
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "race_multiracial",
     "category": "Included",
-    "median_days": 66.5,
-    "p25_days": 47.0,
-    "p75_days": 187.25,
-    "mean_days": 179.1056511057
+    "median_days": 67.0,
+    "p25_days": 48.0,
+    "p75_days": 189.0,
+    "mean_days": 180.3748524203
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "gender_identity",
     "category": "Female",
-    "median_days": 60.0,
-    "p25_days": 44.0,
-    "p75_days": 168.0,
-    "mean_days": 167.6978875427
+    "median_days": 61.0,
+    "p25_days": 46.0,
+    "p75_days": 170.0,
+    "mean_days": 169.262263307
   },
   {
     "year": 2026,
@@ -23915,39 +23915,39 @@
     "dimension": "gender_identity",
     "category": "Male",
     "median_days": 72.0,
-    "p25_days": 47.0,
-    "p75_days": 208.0,
-    "mean_days": 199.6921263555
+    "p25_days": 48.0,
+    "p75_days": 210.0,
+    "mean_days": 200.598985691
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "gender_identity",
     "category": "Non-binary or Other",
-    "median_days": 75.0,
-    "p25_days": 48.5,
-    "p75_days": 196.0,
-    "mean_days": 169.1013333333
+    "median_days": 77.0,
+    "p25_days": 48.0,
+    "p75_days": 209.0,
+    "mean_days": 171.0796915167
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "gender_alignment",
     "category": "Likely Cisgender",
-    "median_days": 66.0,
-    "p25_days": 46.0,
-    "p75_days": 192.0,
-    "mean_days": 187.4418069088
+    "median_days": 67.0,
+    "p25_days": 47.0,
+    "p75_days": 194.0,
+    "mean_days": 188.58646105
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "gender_alignment",
     "category": "Likely Transgender",
-    "median_days": 81.0,
-    "p25_days": 49.5,
-    "p75_days": 215.0,
-    "mean_days": 179.0062111801
+    "median_days": 86.0,
+    "p25_days": 49.0,
+    "p75_days": 217.75,
+    "mean_days": 181.036
   },
   {
     "year": 2026,
@@ -23974,10 +23974,10 @@
     "population_segment": "single_adults",
     "dimension": "age_category",
     "category": "18 to 24",
-    "median_days": 61.0,
-    "p25_days": 45.0,
-    "p75_days": 144.0,
-    "mean_days": 129.8543403629
+    "median_days": 62.0,
+    "p25_days": 46.0,
+    "p75_days": 145.5,
+    "mean_days": 132.7409326425
   },
   {
     "year": 2026,
@@ -23986,48 +23986,48 @@
     "category": "25 to 34",
     "median_days": 60.0,
     "p25_days": 45.0,
-    "p75_days": 144.0,
-    "mean_days": 132.8280581694
+    "p75_days": 142.0,
+    "mean_days": 134.2625958379
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "age_category",
     "category": "35 to 44",
-    "median_days": 61.0,
-    "p25_days": 46.0,
-    "p75_days": 164.0,
-    "mean_days": 152.4125298071
+    "median_days": 62.0,
+    "p25_days": 47.0,
+    "p75_days": 166.0,
+    "mean_days": 153.769278607
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "age_category",
     "category": "45 to 54",
-    "median_days": 71.0,
-    "p25_days": 47.0,
-    "p75_days": 221.0,
-    "mean_days": 210.6960364984
+    "median_days": 70.0,
+    "p25_days": 48.0,
+    "p75_days": 223.25,
+    "mean_days": 211.0558598028
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "age_category",
     "category": "55 to 64",
-    "median_days": 87.0,
-    "p25_days": 48.0,
-    "p75_days": 290.0,
-    "mean_days": 257.7146473779
+    "median_days": 88.0,
+    "p25_days": 49.0,
+    "p75_days": 291.75,
+    "mean_days": 258.7216423104
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "age_category",
     "category": "65 or Above",
-    "median_days": 100.0,
-    "p25_days": 49.0,
-    "p75_days": 338.0,
-    "mean_days": 321.4333070245
+    "median_days": 103.0,
+    "p25_days": 51.0,
+    "p75_days": 341.0,
+    "mean_days": 323.1514919663
   },
   {
     "year": 2026,
@@ -24035,59 +24035,59 @@
     "dimension": "last_known_subregion",
     "category": "East King County",
     "median_days": 77.0,
-    "p25_days": 49.0,
-    "p75_days": 223.0,
-    "mean_days": 193.233102253
+    "p25_days": 50.0,
+    "p75_days": 225.75,
+    "mean_days": 195.2504187605
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "last_known_subregion",
     "category": "North King County",
-    "median_days": 61.0,
-    "p25_days": 43.0,
-    "p75_days": 157.5,
-    "mean_days": 158.4562737643
+    "median_days": 66.5,
+    "p25_days": 44.0,
+    "p75_days": 156.75,
+    "mean_days": 160.0935251799
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "last_known_subregion",
     "category": "Outside King County (WA)",
-    "median_days": 58.0,
-    "p25_days": 42.0,
-    "p75_days": 100.75,
-    "mean_days": 116.0456273764
+    "median_days": 59.0,
+    "p25_days": 46.0,
+    "p75_days": 103.5,
+    "mean_days": 117.7821428571
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "last_known_subregion",
     "category": "Outside Washington State",
-    "median_days": 66.0,
-    "p25_days": 47.0,
-    "p75_days": 124.0,
-    "mean_days": 121.5800970874
+    "median_days": 67.0,
+    "p25_days": 49.0,
+    "p75_days": 132.25,
+    "mean_days": 123.9318181818
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "last_known_subregion",
     "category": "Seattle Metro",
-    "median_days": 88.0,
-    "p25_days": 50.0,
-    "p75_days": 243.0,
-    "mean_days": 218.3904968417
+    "median_days": 89.0,
+    "p25_days": 51.0,
+    "p75_days": 244.0,
+    "mean_days": 220.1388535032
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "last_known_subregion",
     "category": "Snoqualmie Valley",
-    "median_days": 51.5,
-    "p25_days": 40.0,
+    "median_days": 52.0,
+    "p25_days": 41.0,
     "p75_days": 67.0,
-    "mean_days": 84.4112149533
+    "mean_days": 86.2432432432
   },
   {
     "year": 2026,
@@ -24095,19 +24095,19 @@
     "dimension": "last_known_subregion",
     "category": "South King County",
     "median_days": 54.0,
-    "p25_days": 41.0,
-    "p75_days": 93.0,
-    "mean_days": 122.9916306695
+    "p25_days": 42.0,
+    "p75_days": 95.5,
+    "mean_days": 124.2086889061
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "last_known_subregion",
     "category": "Southeast King County",
-    "median_days": 52.5,
-    "p25_days": 38.0,
-    "p75_days": 99.0,
-    "mean_days": 138.712962963
+    "median_days": 54.0,
+    "p25_days": 39.75,
+    "p75_days": 104.75,
+    "mean_days": 141.4107142857
   },
   {
     "year": 2026,
@@ -24115,59 +24115,59 @@
     "dimension": "unsheltered_in_period",
     "category": "Included",
     "median_days": 58.0,
-    "p25_days": 43.0,
-    "p75_days": 118.0,
-    "mean_days": 116.5139399806
+    "p25_days": 44.0,
+    "p75_days": 122.0,
+    "mean_days": 119.1168365941
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "unsheltered_in_period",
     "category": "Not Included",
-    "median_days": 117.0,
-    "p25_days": 53.0,
-    "p75_days": 342.0,
-    "mean_days": 283.4673632786
+    "median_days": 118.0,
+    "p25_days": 54.0,
+    "p75_days": 348.75,
+    "mean_days": 285.4263185794
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "project_engaged_es",
     "category": "Included",
-    "median_days": 143.0,
-    "p25_days": 66.0,
-    "p75_days": 317.0,
-    "mean_days": 273.1734308906
+    "median_days": 145.0,
+    "p25_days": 68.0,
+    "p75_days": 320.0,
+    "mean_days": 276.9770941684
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "project_engaged_so",
     "category": "Included",
-    "median_days": 61.0,
+    "median_days": 62.0,
     "p25_days": 47.0,
-    "p75_days": 139.0,
-    "mean_days": 122.8509537666
+    "p75_days": 145.0,
+    "mean_days": 126.4099937927
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "project_engaged_housing",
     "category": "Included",
-    "median_days": 137.0,
-    "p25_days": 57.0,
+    "median_days": 134.0,
+    "p25_days": 56.0,
     "p75_days": 292.0,
-    "mean_days": 233.437704918
+    "mean_days": 231.9528046422
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "project_engaged_th",
     "category": "Included",
-    "median_days": 332.5,
-    "p25_days": 178.0,
-    "p75_days": 624.0,
-    "mean_days": 484.9959677419
+    "median_days": 323.0,
+    "p25_days": 178.75,
+    "p75_days": 625.0,
+    "mean_days": 486.492248062
   },
   {
     "year": 2026,
@@ -24176,48 +24176,48 @@
     "category": "Included",
     "median_days": 92.0,
     "p25_days": 50.0,
-    "p75_days": 251.0,
-    "mean_days": 216.099545118
+    "p75_days": 256.0,
+    "mean_days": 216.8289034866
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
-    "median_days": 90.0,
-    "p25_days": 51.0,
-    "p75_days": 203.0,
-    "mean_days": 179.7573435504
+    "median_days": 96.0,
+    "p25_days": 53.0,
+    "p75_days": 211.0,
+    "mean_days": 184.430504305
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "engaged_in_subregion_north",
     "category": "Included",
-    "median_days": 199.5,
-    "p25_days": 106.75,
-    "p75_days": 287.75,
-    "mean_days": 223.7284482759
+    "median_days": 201.5,
+    "p25_days": 104.25,
+    "p75_days": 297.75,
+    "mean_days": 229.54
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "engaged_in_subregion_seattle",
     "category": "Included",
-    "median_days": 73.0,
-    "p25_days": 47.0,
-    "p75_days": 205.0,
-    "mean_days": 195.4313314038
+    "median_days": 74.0,
+    "p25_days": 48.0,
+    "p75_days": 209.0,
+    "mean_days": 196.3555310193
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
-    "median_days": 52.0,
-    "p25_days": 40.0,
-    "p75_days": 77.0,
-    "mean_days": 69.3096085409
+    "median_days": 53.0,
+    "p25_days": 41.0,
+    "p75_days": 77.5,
+    "mean_days": 72.7525423729
   },
   {
     "year": 2026,
@@ -24225,39 +24225,39 @@
     "dimension": "engaged_in_subregion_south",
     "category": "Included",
     "median_days": 56.0,
-    "p25_days": 44.0,
-    "p75_days": 110.0,
-    "mean_days": 132.5475543478
+    "p25_days": 46.0,
+    "p75_days": 112.0,
+    "mean_days": 135.2591943958
   },
   {
     "year": 2026,
     "population_segment": "single_adults",
     "dimension": "engaged_in_subregion_southeast",
     "category": "Included",
-    "median_days": 87.5,
+    "median_days": 117.5,
     "p25_days": 59.0,
-    "p75_days": 109.5,
-    "mean_days": 92.75
+    "p75_days": 133.75,
+    "mean_days": 107.75
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "overall",
     "category": "Overall",
-    "median_days": 73.0,
-    "p25_days": 47.0,
-    "p75_days": 178.0,
-    "mean_days": 154.3677313677
+    "median_days": 75.0,
+    "p25_days": 48.0,
+    "p75_days": 179.0,
+    "mean_days": 156.2694422624
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "race_aian",
     "category": "Included",
-    "median_days": 81.0,
-    "p25_days": 50.0,
-    "p75_days": 233.0,
-    "mean_days": 176.038961039
+    "median_days": 65.5,
+    "p25_days": 49.0,
+    "p75_days": 235.25,
+    "mean_days": 175.987804878
   },
   {
     "year": 2026,
@@ -24265,49 +24265,49 @@
     "dimension": "race_asian",
     "category": "Included",
     "median_days": 58.0,
-    "p25_days": 47.75,
-    "p75_days": 109.75,
-    "mean_days": 100.75
+    "p25_days": 47.25,
+    "p75_days": 106.0,
+    "mean_days": 101.12
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "race_black",
     "category": "Included",
-    "median_days": 75.0,
+    "median_days": 81.0,
     "p25_days": 47.0,
-    "p75_days": 180.0,
-    "mean_days": 151.6866359447
+    "p75_days": 180.5,
+    "mean_days": 153.8137472284
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "race_nhpi",
     "category": "Included",
-    "median_days": 96.0,
+    "median_days": 93.0,
     "p25_days": 55.0,
-    "p75_days": 251.0,
-    "mean_days": 189.0769230769
+    "p75_days": 259.75,
+    "mean_days": 184.5714285714
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "race_white",
     "category": "Included",
-    "median_days": 72.5,
-    "p25_days": 46.75,
-    "p75_days": 173.0,
-    "mean_days": 157.7875
+    "median_days": 74.0,
+    "p25_days": 48.0,
+    "p75_days": 173.5,
+    "mean_days": 159.8980509745
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "race_hl",
     "category": "Included",
-    "median_days": 82.0,
-    "p25_days": 51.0,
-    "p75_days": 164.0,
-    "mean_days": 172.9784946237
+    "median_days": 83.0,
+    "p25_days": 55.0,
+    "p75_days": 168.0,
+    "mean_days": 176.9473684211
   },
   {
     "year": 2026,
@@ -24317,37 +24317,37 @@
     "median_days": 105.0,
     "p25_days": 55.75,
     "p75_days": 164.75,
-    "mean_days": 133.1666666667
+    "mean_days": 138.1666666667
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "race_multiracial",
     "category": "Included",
-    "median_days": 84.0,
-    "p25_days": 49.0,
-    "p75_days": 200.0,
-    "mean_days": 153.021978022
+    "median_days": 73.5,
+    "p25_days": 48.0,
+    "p75_days": 202.25,
+    "mean_days": 153.8645833333
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "gender_identity",
     "category": "Female",
-    "median_days": 58.0,
-    "p25_days": 41.25,
-    "p75_days": 109.75,
-    "mean_days": 132.4879518072
+    "median_days": 59.0,
+    "p25_days": 43.0,
+    "p75_days": 110.0,
+    "mean_days": 134.2601156069
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "gender_identity",
     "category": "Male",
-    "median_days": 81.0,
-    "p25_days": 48.0,
-    "p75_days": 184.75,
-    "mean_days": 158.5205479452
+    "median_days": 82.0,
+    "p25_days": 49.0,
+    "p75_days": 187.5,
+    "mean_days": 160.2530459231
   },
   {
     "year": 2026,
@@ -24355,29 +24355,29 @@
     "dimension": "gender_identity",
     "category": "Non-binary or Other",
     "median_days": 86.0,
-    "p25_days": 47.0,
+    "p25_days": 48.0,
     "p75_days": 270.0,
-    "mean_days": 169.380952381
+    "mean_days": 177.9523809524
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "gender_alignment",
     "category": "Likely Cisgender",
-    "median_days": 74.0,
-    "p25_days": 47.0,
-    "p75_days": 177.0,
-    "mean_days": 155.0219409283
+    "median_days": 75.0,
+    "p25_days": 48.0,
+    "p75_days": 177.5,
+    "mean_days": 156.8729773463
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "gender_alignment",
     "category": "Likely Transgender",
-    "median_days": 78.5,
+    "median_days": 77.0,
     "p25_days": 47.0,
-    "p75_days": 222.0,
-    "mean_days": 160.7083333333
+    "p75_days": 236.0,
+    "mean_days": 162.36
   },
   {
     "year": 2026,
@@ -24404,80 +24404,80 @@
     "population_segment": "veterans",
     "dimension": "age_category",
     "category": "18 to 24",
-    "median_days": 59.5,
-    "p25_days": 50.25,
-    "p75_days": 132.5,
-    "mean_days": 94.8888888889
+    "median_days": 61.0,
+    "p25_days": 44.0,
+    "p75_days": 113.0,
+    "mean_days": 88.9047619048
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "age_category",
     "category": "25 to 34",
-    "median_days": 76.0,
+    "median_days": 79.0,
     "p25_days": 52.0,
-    "p75_days": 153.75,
-    "mean_days": 131.0755813953
+    "p75_days": 156.5,
+    "mean_days": 132.0726256983
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "age_category",
     "category": "35 to 44",
-    "median_days": 72.5,
-    "p25_days": 45.0,
-    "p75_days": 173.0,
-    "mean_days": 140.6711409396
+    "median_days": 75.0,
+    "p25_days": 47.0,
+    "p75_days": 174.75,
+    "mean_days": 143.2987012987
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "age_category",
     "category": "45 to 54",
-    "median_days": 68.0,
-    "p25_days": 47.0,
-    "p75_days": 187.0,
-    "mean_days": 168.8396624473
+    "median_days": 69.0,
+    "p25_days": 48.0,
+    "p75_days": 202.0,
+    "mean_days": 173.6857142857
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "age_category",
     "category": "55 to 64",
-    "median_days": 76.0,
+    "median_days": 75.0,
     "p25_days": 47.0,
-    "p75_days": 199.0,
-    "mean_days": 161.1947565543
+    "p75_days": 193.0,
+    "mean_days": 160.2775800712
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "age_category",
     "category": "65 or Above",
-    "median_days": 72.0,
-    "p25_days": 46.0,
-    "p75_days": 184.0,
-    "mean_days": 171.423580786
+    "median_days": 80.0,
+    "p25_days": 48.0,
+    "p75_days": 182.5,
+    "mean_days": 174.460251046
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "last_known_subregion",
     "category": "East King County",
-    "median_days": 74.0,
-    "p25_days": 47.0,
-    "p75_days": 146.0,
-    "mean_days": 169.0120481928
+    "median_days": 77.0,
+    "p25_days": 49.0,
+    "p75_days": 161.0,
+    "mean_days": 173.0588235294
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "last_known_subregion",
     "category": "North King County",
-    "median_days": 55.0,
-    "p25_days": 40.0,
-    "p75_days": 93.0,
-    "mean_days": 100.5757575758
+    "median_days": 58.0,
+    "p25_days": 43.25,
+    "p75_days": 120.5,
+    "mean_days": 107.5588235294
   },
   {
     "year": 2026,
@@ -24485,39 +24485,39 @@
     "dimension": "last_known_subregion",
     "category": "Outside King County (WA)",
     "median_days": 60.0,
-    "p25_days": 44.0,
-    "p75_days": 87.0,
-    "mean_days": 103.737704918
+    "p25_days": 42.0,
+    "p75_days": 85.0,
+    "mean_days": 98.0724637681
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "last_known_subregion",
     "category": "Outside Washington State",
-    "median_days": 58.0,
-    "p25_days": 48.5,
-    "p75_days": 79.5,
-    "mean_days": 70.8823529412
+    "median_days": 58.5,
+    "p25_days": 48.75,
+    "p75_days": 85.25,
+    "mean_days": 72.7857142857
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "last_known_subregion",
     "category": "Seattle Metro",
-    "median_days": 95.0,
+    "median_days": 100.0,
     "p25_days": 51.0,
-    "p75_days": 218.0,
-    "mean_days": 176.8315946349
+    "p75_days": 226.75,
+    "mean_days": 179.7219020173
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "last_known_subregion",
     "category": "Snoqualmie Valley",
-    "median_days": 68.5,
-    "p25_days": 44.75,
-    "p75_days": 140.75,
-    "mean_days": 100.75
+    "median_days": 62.0,
+    "p25_days": 37.0,
+    "p75_days": 129.0,
+    "mean_days": 93.2142857143
   },
   {
     "year": 2026,
@@ -24525,9 +24525,9 @@
     "dimension": "last_known_subregion",
     "category": "South King County",
     "median_days": 61.0,
-    "p25_days": 45.0,
-    "p75_days": 167.0,
-    "mean_days": 137.2877192982
+    "p25_days": 46.0,
+    "p75_days": 170.0,
+    "mean_days": 140.4644067797
   },
   {
     "year": 2026,
@@ -24537,37 +24537,37 @@
     "median_days": 49.5,
     "p25_days": 43.75,
     "p75_days": 112.5,
-    "mean_days": 102.7142857143
+    "mean_days": 104.8571428571
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "unsheltered_in_period",
     "category": "Included",
-    "median_days": 61.0,
-    "p25_days": 46.0,
-    "p75_days": 135.0,
-    "mean_days": 118.5240793201
+    "median_days": 63.0,
+    "p25_days": 47.0,
+    "p75_days": 139.0,
+    "mean_days": 120.9918367347
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "unsheltered_in_period",
     "category": "Not Included",
-    "median_days": 103.0,
-    "p25_days": 50.0,
-    "p75_days": 259.0,
-    "mean_days": 203.5048543689
+    "median_days": 106.5,
+    "p25_days": 49.25,
+    "p75_days": 264.25,
+    "mean_days": 204.4646840149
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "project_engaged_es",
     "category": "Included",
-    "median_days": 128.5,
-    "p25_days": 67.0,
-    "p75_days": 245.0,
-    "mean_days": 218.0387931034
+    "median_days": 134.5,
+    "p25_days": 68.0,
+    "p75_days": 247.25,
+    "mean_days": 220.4545454545
   },
   {
     "year": 2026,
@@ -24575,19 +24575,19 @@
     "dimension": "project_engaged_so",
     "category": "Included",
     "median_days": 86.0,
-    "p25_days": 56.0,
-    "p75_days": 169.0,
-    "mean_days": 143.4494382022
+    "p25_days": 58.5,
+    "p75_days": 164.5,
+    "mean_days": 148.032967033
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "project_engaged_housing",
     "category": "Included",
-    "median_days": 111.0,
+    "median_days": 108.5,
     "p25_days": 52.0,
-    "p75_days": 204.5,
-    "mean_days": 157.6241900648
+    "p75_days": 204.0,
+    "mean_days": 157.343373494
   },
   {
     "year": 2026,
@@ -24595,49 +24595,49 @@
     "dimension": "project_engaged_th",
     "category": "Included",
     "median_days": 245.0,
-    "p25_days": 117.5,
-    "p75_days": 360.5,
-    "mean_days": 283.6396396396
+    "p25_days": 126.0,
+    "p75_days": 361.0,
+    "mean_days": 285.0085470085
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "project_engaged_ce",
     "category": "Included",
-    "median_days": 85.0,
-    "p25_days": 50.0,
-    "p75_days": 191.0,
-    "mean_days": 158.0826985854
+    "median_days": 86.0,
+    "p25_days": 51.0,
+    "p75_days": 193.0,
+    "mean_days": 160.7008368201
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
-    "median_days": 117.0,
-    "p25_days": 54.0,
-    "p75_days": 203.0,
-    "mean_days": 155.2063492063
+    "median_days": 125.5,
+    "p25_days": 65.5,
+    "p75_days": 216.0,
+    "mean_days": 164.609375
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "engaged_in_subregion_north",
     "category": "Included",
-    "median_days": 193.0,
-    "p25_days": 167.0,
-    "p75_days": 297.0,
-    "mean_days": 228.4
+    "median_days": 180.0,
+    "p25_days": 156.5,
+    "p75_days": 271.0,
+    "mean_days": 201.5
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "engaged_in_subregion_seattle",
     "category": "Included",
-    "median_days": 78.5,
-    "p25_days": 47.75,
-    "p75_days": 180.25,
-    "mean_days": 156.5275735294
+    "median_days": 81.0,
+    "p25_days": 49.0,
+    "p75_days": 182.0,
+    "mean_days": 159.0078878177
   },
   {
     "year": 2026,
@@ -24645,9 +24645,9 @@
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
     "median_days": 62.5,
-    "p25_days": 33.75,
-    "p75_days": 72.75,
-    "mean_days": 66.8
+    "p25_days": 37.5,
+    "p75_days": 82.5,
+    "mean_days": 86.8333333333
   },
   {
     "year": 2026,
@@ -24655,9 +24655,9 @@
     "dimension": "engaged_in_subregion_south",
     "category": "Included",
     "median_days": 71.0,
-    "p25_days": 46.0,
-    "p75_days": 189.0,
-    "mean_days": 182.975308642
+    "p25_days": 51.0,
+    "p75_days": 196.0,
+    "mean_days": 185.8941176471
   },
   {
     "year": 2026,
@@ -24674,50 +24674,50 @@
     "population_segment": "veterans",
     "dimension": "household_type_adults_children",
     "category": "Included",
-    "median_days": 83.5,
-    "p25_days": 47.0,
-    "p75_days": 178.75,
-    "mean_days": 145.0
+    "median_days": 86.0,
+    "p25_days": 45.0,
+    "p75_days": 188.0,
+    "mean_days": 146.2465753425
   },
   {
     "year": 2026,
     "population_segment": "veterans",
     "dimension": "household_type_adults_only",
     "category": "Included",
-    "median_days": 72.0,
-    "p25_days": 47.0,
-    "p75_days": 178.25,
-    "mean_days": 154.8589965398
+    "median_days": 75.0,
+    "p25_days": 48.0,
+    "p75_days": 177.0,
+    "mean_days": 156.820746888
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "overall",
     "category": "Overall",
-    "median_days": 74.5,
-    "p25_days": 43.0,
-    "p75_days": 230.0,
-    "mean_days": 196.1761842105
+    "median_days": 74.0,
+    "p25_days": 44.0,
+    "p75_days": 231.0,
+    "mean_days": 198.6024418161
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "race_aian",
     "category": "Included",
-    "median_days": 77.0,
-    "p25_days": 42.0,
-    "p75_days": 182.0,
-    "mean_days": 166.4095744681
+    "median_days": 76.0,
+    "p25_days": 43.0,
+    "p75_days": 183.0,
+    "mean_days": 168.5191815857
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "race_asian",
     "category": "Included",
-    "median_days": 113.0,
-    "p25_days": 48.0,
+    "median_days": 121.0,
+    "p25_days": 49.0,
     "p75_days": 280.5,
-    "mean_days": 207.5984251969
+    "mean_days": 211.2786259542
   },
   {
     "year": 2026,
@@ -24725,19 +24725,19 @@
     "dimension": "race_black",
     "category": "Included",
     "median_days": 68.0,
-    "p25_days": 41.0,
-    "p75_days": 218.0,
-    "mean_days": 205.12490242
+    "p25_days": 42.0,
+    "p75_days": 216.0,
+    "mean_days": 206.1388541406
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "race_nhpi",
     "category": "Included",
-    "median_days": 92.0,
-    "p25_days": 47.0,
-    "p75_days": 229.0,
-    "mean_days": 183.094279661
+    "median_days": 94.0,
+    "p25_days": 48.0,
+    "p75_days": 242.0,
+    "mean_days": 186.9938335046
   },
   {
     "year": 2026,
@@ -24745,79 +24745,79 @@
     "dimension": "race_white",
     "category": "Included",
     "median_days": 66.0,
-    "p25_days": 43.0,
-    "p75_days": 215.0,
-    "mean_days": 196.9080522307
+    "p25_days": 45.0,
+    "p75_days": 225.0,
+    "mean_days": 200.255408971
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "race_hl",
     "category": "Included",
-    "median_days": 78.0,
-    "p25_days": 44.0,
-    "p75_days": 256.0,
-    "mean_days": 202.245576787
+    "median_days": 81.0,
+    "p25_days": 45.0,
+    "p75_days": 260.0,
+    "mean_days": 205.2849315068
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "race_mena",
     "category": "Included",
-    "median_days": 84.5,
-    "p25_days": 31.0,
+    "median_days": 99.0,
+    "p25_days": 40.0,
     "p75_days": 242.0,
-    "mean_days": 165.8409090909
+    "mean_days": 179.4772727273
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "race_multiracial",
     "category": "Included",
-    "median_days": 70.0,
+    "median_days": 71.0,
     "p25_days": 44.0,
     "p75_days": 197.0,
-    "mean_days": 173.1544799176
+    "mean_days": 175.3135509397
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "gender_identity",
     "category": "Female",
-    "median_days": 72.0,
-    "p25_days": 43.0,
-    "p75_days": 224.0,
-    "mean_days": 193.7780904958
+    "median_days": 70.0,
+    "p25_days": 44.0,
+    "p75_days": 227.0,
+    "mean_days": 195.6237479132
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "gender_identity",
     "category": "Male",
-    "median_days": 81.0,
-    "p25_days": 44.0,
-    "p75_days": 238.0,
-    "mean_days": 201.6235622168
+    "median_days": 82.0,
+    "p25_days": 45.0,
+    "p75_days": 242.0,
+    "mean_days": 204.7724814064
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "gender_identity",
     "category": "Non-binary or Other",
-    "median_days": 102.0,
+    "median_days": 112.0,
     "p25_days": 90.0,
-    "p75_days": 169.5,
-    "mean_days": 159.4444444444
+    "p75_days": 196.0,
+    "mean_days": 169.1666666667
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "gender_alignment",
     "category": "Likely Cisgender",
-    "median_days": 75.0,
-    "p25_days": 43.0,
-    "p75_days": 230.0,
-    "mean_days": 196.8045946307
+    "median_days": 74.0,
+    "p25_days": 44.0,
+    "p75_days": 231.0,
+    "mean_days": 199.1357594528
   },
   {
     "year": 2026,
@@ -24826,38 +24826,38 @@
     "category": "Likely Transgender",
     "median_days": 102.0,
     "p25_days": 74.0,
-    "p75_days": 168.0,
-    "mean_days": 153.3157894737
+    "p75_days": 191.0,
+    "mean_days": 162.5263157895
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "age_category",
     "category": "0 to 11",
-    "median_days": 86.0,
-    "p25_days": 45.0,
-    "p75_days": 242.0,
-    "mean_days": 196.4814814815
+    "median_days": 89.0,
+    "p25_days": 47.0,
+    "p75_days": 244.0,
+    "mean_days": 199.563841013
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "age_category",
     "category": "12 to 17",
-    "median_days": 77.0,
-    "p25_days": 45.0,
-    "p75_days": 240.0,
-    "mean_days": 201.2909090909
+    "median_days": 79.0,
+    "p25_days": 46.0,
+    "p75_days": 242.0,
+    "mean_days": 208.1633858268
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "age_category",
     "category": "18 to 24",
-    "median_days": 68.0,
+    "median_days": 67.5,
     "p25_days": 43.0,
-    "p75_days": 242.75,
-    "mean_days": 230.986440678
+    "p75_days": 244.0,
+    "mean_days": 230.8983870968
   },
   {
     "year": 2026,
@@ -24865,9 +24865,9 @@
     "dimension": "age_category",
     "category": "25 to 34",
     "median_days": 61.0,
-    "p25_days": 40.0,
-    "p75_days": 184.0,
-    "mean_days": 165.0096296296
+    "p25_days": 41.0,
+    "p75_days": 186.25,
+    "mean_days": 167.6768901569
   },
   {
     "year": 2026,
@@ -24877,37 +24877,37 @@
     "median_days": 67.0,
     "p25_days": 42.0,
     "p75_days": 214.0,
-    "mean_days": 186.5038402458
+    "mean_days": 187.07771261
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "age_category",
     "category": "45 to 54",
-    "median_days": 76.0,
-    "p25_days": 43.0,
-    "p75_days": 266.0,
-    "mean_days": 241.8177676538
+    "median_days": 70.0,
+    "p25_days": 42.5,
+    "p75_days": 261.5,
+    "mean_days": 237.4881209503
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "age_category",
     "category": "55 to 64",
-    "median_days": 89.0,
-    "p25_days": 42.0,
-    "p75_days": 264.0,
-    "mean_days": 221.3716814159
+    "median_days": 90.0,
+    "p25_days": 41.75,
+    "p75_days": 264.25,
+    "mean_days": 223.225
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "age_category",
     "category": "65 or Above",
-    "median_days": 193.0,
-    "p25_days": 36.0,
+    "median_days": 210.0,
+    "p25_days": 50.0,
     "p75_days": 472.0,
-    "mean_days": 365.0909090909
+    "mean_days": 377.1818181818
   },
   {
     "year": 2026,
@@ -24915,59 +24915,59 @@
     "dimension": "last_known_subregion",
     "category": "East King County",
     "median_days": 110.0,
-    "p25_days": 47.0,
-    "p75_days": 439.0,
-    "mean_days": 282.9228723404
+    "p25_days": 48.0,
+    "p75_days": 448.0,
+    "mean_days": 285.6319895969
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "last_known_subregion",
     "category": "North King County",
-    "median_days": 110.0,
+    "median_days": 114.0,
     "p25_days": 47.0,
-    "p75_days": 482.0,
-    "mean_days": 285.4025157233
+    "p75_days": 484.0,
+    "mean_days": 291.5987654321
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "last_known_subregion",
     "category": "Outside King County (WA)",
-    "median_days": 77.0,
-    "p25_days": 43.0,
-    "p75_days": 163.5,
-    "mean_days": 143.1506849315
+    "median_days": 86.0,
+    "p25_days": 47.0,
+    "p75_days": 159.0,
+    "mean_days": 148.5466666667
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "last_known_subregion",
     "category": "Outside Washington State",
-    "median_days": 59.5,
-    "p25_days": 47.0,
+    "median_days": 61.0,
+    "p25_days": 51.0,
     "p75_days": 116.0,
-    "mean_days": 107.3522727273
+    "mean_days": 110.5168539326
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "last_known_subregion",
     "category": "Seattle Metro",
-    "median_days": 88.0,
-    "p25_days": 43.0,
-    "p75_days": 242.0,
-    "mean_days": 221.6398390342
+    "median_days": 90.0,
+    "p25_days": 45.0,
+    "p75_days": 244.0,
+    "mean_days": 223.9347319347
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "last_known_subregion",
     "category": "Snoqualmie Valley",
-    "median_days": 56.5,
+    "median_days": 55.0,
     "p25_days": 37.0,
-    "p75_days": 104.75,
-    "mean_days": 83.8048780488
+    "p75_days": 122.0,
+    "mean_days": 88.9277108434
   },
   {
     "year": 2026,
@@ -24975,19 +24975,19 @@
     "dimension": "last_known_subregion",
     "category": "South King County",
     "median_days": 60.0,
-    "p25_days": 40.0,
-    "p75_days": 178.0,
-    "mean_days": 147.2326674501
+    "p25_days": 41.0,
+    "p75_days": 179.0,
+    "mean_days": 149.3281558882
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "last_known_subregion",
     "category": "Southeast King County",
-    "median_days": 96.5,
-    "p25_days": 47.75,
-    "p75_days": 237.0,
-    "mean_days": 181.6346153846
+    "median_days": 123.0,
+    "p25_days": 47.0,
+    "p75_days": 236.0,
+    "mean_days": 183.1666666667
   },
   {
     "year": 2026,
@@ -24996,78 +24996,78 @@
     "category": "Included",
     "median_days": 51.0,
     "p25_days": 37.0,
-    "p75_days": 89.0,
-    "mean_days": 86.7054545455
+    "p75_days": 92.0,
+    "mean_days": 89.1917886879
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "unsheltered_in_period",
     "category": "Not Included",
-    "median_days": 144.0,
-    "p25_days": 54.0,
-    "p75_days": 374.0,
-    "mean_days": 280.1886046512
+    "median_days": 147.0,
+    "p25_days": 55.0,
+    "p75_days": 384.0,
+    "mean_days": 285.6063926941
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "project_engaged_es",
     "category": "Included",
-    "median_days": 121.0,
-    "p25_days": 59.0,
-    "p75_days": 237.0,
-    "mean_days": 175.5062161301
+    "median_days": 127.0,
+    "p25_days": 61.0,
+    "p75_days": 238.0,
+    "mean_days": 180.999072643
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "project_engaged_so",
     "category": "Included",
-    "median_days": 58.0,
-    "p25_days": 36.0,
-    "p75_days": 125.0,
-    "mean_days": 102.4580645161
+    "median_days": 59.0,
+    "p25_days": 38.0,
+    "p75_days": 129.75,
+    "mean_days": 105.1752212389
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "project_engaged_housing",
     "category": "Included",
-    "median_days": 147.0,
+    "median_days": 154.0,
     "p25_days": 58.0,
-    "p75_days": 294.0,
-    "mean_days": 222.4284844796
+    "p75_days": 299.0,
+    "mean_days": 226.0150462963
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "project_engaged_th",
     "category": "Included",
-    "median_days": 465.0,
-    "p25_days": 285.0,
-    "p75_days": 754.0,
-    "mean_days": 586.9310344828
+    "median_days": 487.0,
+    "p25_days": 295.0,
+    "p75_days": 768.5,
+    "mean_days": 599.7198669992
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "project_engaged_ce",
     "category": "Included",
-    "median_days": 97.0,
-    "p25_days": 50.0,
-    "p75_days": 250.0,
-    "mean_days": 205.9137396694
+    "median_days": 106.0,
+    "p25_days": 51.0,
+    "p75_days": 252.0,
+    "mean_days": 210.1367392938
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "engaged_in_subregion_east",
     "category": "Included",
-    "median_days": 282.0,
-    "p25_days": 92.75,
-    "p75_days": 579.0,
-    "mean_days": 384.7904040404
+    "median_days": 295.0,
+    "p25_days": 91.0,
+    "p75_days": 584.0,
+    "mean_days": 393.6298136646
   },
   {
     "year": 2026,
@@ -25076,8 +25076,8 @@
     "category": "Included",
     "median_days": 482.0,
     "p25_days": 317.0,
-    "p75_days": 621.5,
-    "mean_days": 491.1066666667
+    "p75_days": 649.5,
+    "mean_days": 510.6533333333
   },
   {
     "year": 2026,
@@ -25085,9 +25085,9 @@
     "dimension": "engaged_in_subregion_seattle",
     "category": "Included",
     "median_days": 61.0,
-    "p25_days": 40.0,
-    "p75_days": 172.0,
-    "mean_days": 163.523082324
+    "p25_days": 41.0,
+    "p75_days": 175.0,
+    "mean_days": 165.2496642042
   },
   {
     "year": 2026,
@@ -25095,28 +25095,28 @@
     "dimension": "engaged_in_subregion_snoqualmie",
     "category": "Included",
     "median_days": 61.0,
-    "p25_days": 41.5,
-    "p75_days": 100.0,
-    "mean_days": 83.8583333333
+    "p25_days": 40.0,
+    "p75_days": 122.0,
+    "mean_days": 88.2578125
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "engaged_in_subregion_south",
     "category": "Included",
-    "median_days": 165.0,
-    "p25_days": 67.0,
-    "p75_days": 379.0,
-    "mean_days": 250.9832134293
+    "median_days": 173.0,
+    "p25_days": 69.0,
+    "p75_days": 389.0,
+    "mean_days": 257.2822706065
   },
   {
     "year": 2026,
     "population_segment": "family",
     "dimension": "engaged_in_subregion_southeast",
     "category": "Included",
-    "median_days": 112.0,
-    "p25_days": 82.75,
-    "p75_days": 205.0,
-    "mean_days": 145.6081081081
+    "median_days": 125.0,
+    "p25_days": 92.0,
+    "p75_days": 207.25,
+    "mean_days": 157.3648648649
   }
 ]

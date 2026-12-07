@@ -1,4 +1,4 @@
-const POPULATION_SEGMENTS = [
+export const POPULATION_SEGMENTS = [
   { value: "all_population", label: "All population" },
   { value: "yya", label: "Youth and Young Adults" },
   { value: "seniors", label: "Seniors" },

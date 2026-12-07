@@ -89,8 +89,10 @@ export default function CapacityCardChart({ points, unitLabel = "units", width =
       .on("mouseenter", (event, d) => {
         tooltip.show(
           `<div style="font-weight:600">${d.year}</div>` +
-            `<div>${d.units_in_system.toLocaleString()} ${unitLabel}</div>` +
-            (d.pct_utilization != null ? `<div>${Math.round(d.pct_utilization * 100)}% in use</div>` : ""),
+            `<div>${d.units_in_system.toLocaleString()} ${unitLabel}${
+              d.month ? ` as of ${new Date(d.month).toLocaleDateString("en-US", { month: "short", timeZone: "UTC" })}` : ""
+            }</div>` +
+            (d.pct_utilization != null ? `<div>${Math.round(d.pct_utilization * 100)}% in use over the year</div>` : ""),
           event
         );
       })

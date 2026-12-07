@@ -78,7 +78,7 @@ The chart itself (`ReturnCohortChart.jsx`) is a stacked bar per exit quarter: to
 
 ### `dashboard_capacity_monthly.json`
 
-One row per `(month, project_type, subregion)`, `project_type` in `ph`, `th`, `es`, `rrh`. `subregion` is `Overall` plus each of the 6 King County subregions, by program location (Pierce County, Urban Unincorporated and ungeocoded programs count only toward `Overall`). Inventory figures (units, beds, utilization) are never suppressed. Household counts are: every row sharing `(period, project_type)` is one sibling group for primary and secondary suppression, since the subregion rows sum to `Overall`.
+One row per `(month, project_type, population_segment, subregion)`, `project_type` in `ph`, `th`, `es`, `rrh`. `population_segment` is `all_population`, `single_adults` (programs whose `program_attributes.HouseholdType` is only "Households without children") or `family` (only "Households with at least one adult and one child"); programs serving both appear only under `all_population`, and every other population selection on the dashboard shows `all_population`. The quarterly and yearly tables carry the same column. `subregion` is `Overall` plus each of the 6 King County subregions, by program location (Pierce County, Urban Unincorporated and ungeocoded programs count only toward `Overall`). Inventory figures (units, beds, utilization) are never suppressed. Household counts are: every row sharing `(period, project_type, population_segment)` is one sibling group for primary and secondary suppression, since the subregion rows sum to `Overall`.
 
 | column | notes |
 |---|---|
@@ -92,13 +92,13 @@ One row per `(month, project_type, subregion)`, `project_type` in `ph`, `th`, `e
 
 ### `dashboard_capacity_quarterly.json`
 
-One row per `(quarter, project_type, subregion)`, feeding the Utilization chart's trailing 3-year (12-quarter) trend. Suppressed the same way as the monthly table above. Same columns as `dashboard_capacity_monthly.json`, sourced from `program_performance_metrics`'s own `TimePeriod = 'Quarter'` rows rather than summed from the `'Month'` rows above — `UnitNightsUsed`/`AvailableDenominator` are per-night counts with no double-counting risk from summing either way, but the source's native quarterly rows are used for consistency with the yearly Turnover table.
+One row per `(quarter, project_type, population_segment, subregion)`, feeding the Utilization chart's trailing 3-year (12-quarter) trend. Suppressed the same way as the monthly table above. Same columns as `dashboard_capacity_monthly.json`, sourced from `program_performance_metrics`'s own `TimePeriod = 'Quarter'` rows rather than summed from the `'Month'` rows above — `UnitNightsUsed`/`AvailableDenominator` are per-night counts with no double-counting risk from summing either way, but the source's native quarterly rows are used for consistency with the yearly Turnover table.
 
 Both this table and the monthly one only include periods where `TimePeriodEndDate < as_of` (today, at export time) — filtered on each row's own end date, not the export window's start/end cutoff. That window cutoff is scoped by `TimePeriodStartDate` at monthly granularity, so it correctly excludes the current in-progress *month*, but doesn't generalize to longer grains: a quarter/year "starting" within the safe window can still extend well past today (confirmed this let an in-progress quarter — units_in_system etc. only reflecting its first month so far — into the export). Yearly deliberately does *not* get this filter — the current year is intentionally included there, labeled "year to date" by the frontend's Year selector.
 
 ### `dashboard_capacity_yearly.json`
 
-One row per `(year, project_type, subregion)`, feeding the Turnover chart's percent-exited and households-per-unit metrics. `enrolled`, `exited` and `active` are each suppressed independently, the same way as the monthly table's `enrolled`, with their own `enrolled_suppression_marker` / `exited_suppression_marker` / `active_suppression_marker`. `households_per_unit` and `people_per_bed` are nulled when `active` is suppressed, and `pct_exited` when `exited` or `active` is.
+One row per `(year, project_type, population_segment, subregion)`, feeding the Turnover chart's percent-exited and households-per-unit metrics and the capacity cards' annual utilization. `enrolled`, `exited` and `active` are each suppressed independently, the same way as the monthly table's `enrolled`, with their own `enrolled_suppression_marker` / `exited_suppression_marker` / `active_suppression_marker`. `households_per_unit` and `people_per_bed` are nulled when `active` is suppressed, and `pct_exited` when `exited` or `active` is.
 
 Sourced from `program_performance_metrics`'s own `TimePeriod = 'Year'` rows — deliberately *not* derived by summing the `'Month'` rows the table above uses. `EnrolledDuringTimeframe`/`ExitedDuringTimeframe` are monthly snapshots (a household enrolled across a multi-month stay is counted again in every month of it), so summing them would overcount relative to a true annual headcount; the source table's own Year-grain rows are already a correctly deduplicated once-per-household-per-year count.
 
@@ -108,6 +108,8 @@ Sourced from `program_performance_metrics`'s own `TimePeriod = 'Year'` rows — 
 | `pct_exited` | `exited / active` — share of everyone active at any point that year who also exited within it (vs. still active at year-end). Structurally bounded to `[0, 1]`; null if `active = 0` |
 | `households_per_unit` | `active / units_in_system` — e.g. one Emergency Shelter unit with ~2-month average stays reads as ~6/year; null if `units_in_system = 0` |
 | `people_per_bed` | `active / beds_in_system` |
+| `pct_utilization` | year's `UnitNightsUsedNumerator` / `UnitNightsAvailableDenominator` (the source builds Year rows as the sum of monthly nights, so beds that opened mid-year count only for the nights they existed); for the in-progress year, re-summed from completed `'Month'` rows only |
+| `bed_pct_utilization` | same, with the `BedNights` pair (Emergency Shelter's figure) |
 
 ## Suppression (`pipeline/suppression.py`)
 

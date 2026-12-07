@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import ChartLegend from "../ChartLegend.jsx";
 import CapacityCardChart from "../charts/CapacityCardChart.jsx";
+import { POPULATION_SEGMENTS } from "../FilterBar.jsx";
 
 const PROJECT_TYPES = ["es", "th", "rrh", "ph"];
 // Rapid Re-Housing has no fixed inventory (time-limited rental assistance in
@@ -53,19 +54,32 @@ function shortMonthYearLabel(month) {
 // module docstring on why each scope's ratios are computed independently).
 const OVERALL_SUBREGION = "Overall";
 
-export default function CapacitySection({ capacityRows, capacityYearlyRows, year, demographicType, capacitySubregion }) {
+// Capacity rows are also scoped by population_segment (see
+// pipeline/build_capacity.py's _with_scopes): Single Adults shows only
+// adult-only programs and Families only family-only programs. Every other
+// population selection shows all programs.
+const ALL_POPULATION = "all_population";
+const CAPACITY_POPULATION_SCOPES = {
+  single_adults: "adult-only programs",
+  family: "family-only programs",
+};
+
+export default function CapacitySection({ capacityRows, capacityYearlyRows, year, populationSegment, demographicType, demographicCategory, capacitySubregion }) {
   const subregionScope = capacitySubregion ?? OVERALL_SUBREGION;
+  const populationScope = populationSegment in CAPACITY_POPULATION_SCOPES ? populationSegment : ALL_POPULATION;
+  const inScope = (r) =>
+    (r.subregion ?? OVERALL_SUBREGION) === subregionScope && (r.population_segment ?? ALL_POPULATION) === populationScope;
   // `r.subregion ?? OVERALL_SUBREGION`, not a bare `r.subregion` compare —
   // an export built before this column existed carries no "subregion" field
   // at all, which must still read as the unscoped "Overall" row it always
   // was, not silently fail to match and empty out the whole section.
   const scopedCapacityRows = useMemo(
-    () => capacityRows.filter((r) => (r.subregion ?? OVERALL_SUBREGION) === subregionScope),
-    [capacityRows, subregionScope]
+    () => capacityRows.filter(inScope),
+    [capacityRows, subregionScope, populationScope]
   );
   const scopedCapacityYearlyRows = useMemo(
-    () => capacityYearlyRows.filter((r) => (r.subregion ?? OVERALL_SUBREGION) === subregionScope),
-    [capacityYearlyRows, subregionScope]
+    () => capacityYearlyRows.filter(inScope),
+    [capacityYearlyRows, subregionScope, populationScope]
   );
   const yearRows = useMemo(
     () => scopedCapacityRows.filter((r) => Number(r.month.slice(0, 4)) === year).sort((a, b) => a.month.localeCompare(b.month)),
@@ -101,6 +115,12 @@ export default function CapacitySection({ capacityRows, capacityYearlyRows, year
               .filter((r) => r.project_type === type && Number(r.month.slice(0, 4)) === y)
               .sort((a, b) => a.month.localeCompare(b.month));
             const last = monthsForYear.at(-1);
+            // Inventory is the year's last-month snapshot; utilization is
+            // the annual figure (total nights used / total nights
+            // available across the year, or year to date for the current
+            // one) from the yearly export, so beds that opened mid-year
+            // only count for the nights they existed.
+            const yearlyRow = scopedCapacityYearlyRows.find((r) => r.project_type === type && r.year === y);
             // CapacityCardChart.jsx stays generic over units_in_system/
             // pct_utilization — this is where ES's beds_in_system/
             // bed_pct_utilization get mapped into those same field names.
@@ -108,12 +128,12 @@ export default function CapacitySection({ capacityRows, capacityYearlyRows, year
               year: y,
               month: last?.month ?? null,
               units_in_system: last?.[inventoryField] ?? null,
-              pct_utilization: last?.[utilizationField] ?? null,
+              pct_utilization: yearlyRow?.[utilizationField] ?? null,
             };
           }),
         };
       }),
-    [scopedCapacityRows, cardYears]
+    [scopedCapacityRows, scopedCapacityYearlyRows, cardYears]
   );
 
   // Sourced from the separate yearly export (dashboard_capacity_yearly.json),
@@ -133,29 +153,45 @@ export default function CapacitySection({ capacityRows, capacityYearlyRows, year
     [scopedCapacityYearlyRows, year]
   );
 
-  // Capacity is aggregate inventory/utilization data (see build_capacity.py) —
-  // it has no per-person dimension/category breakdown at all, unlike
-  // Outflow/Length, so a demographic filter selected up top silently has no
-  // effect here EXCEPT the two subregion filters, which scope Capacity by
-  // program_attributes.Subregion directly instead (see capacitySubregion's
-  // own comment in App.jsx) — flagged with its own, different note so a
-  // reader knows the subregion scoping below IS real, just every other
-  // filter still isn't.
-  const demographicNote =
-    capacitySubregion != null ? (
-      <span className="section-heading-note"> (scoped to {capacitySubregion})</span>
-    ) : (
-      demographicType !== "overall" && <span className="section-heading-note"> (demographic filters do not apply)</span>
-    );
+  // Capacity is program-level inventory data (see build_capacity.py), so
+  // most of the person-level filters up top can't carry through to it.
+  // Always spell out which do and which don't, since readers otherwise
+  // assume every filter follows them down the page. Year always applies;
+  // Population only for Single Adults/Families (adult-only/family-only
+  // programs); Demographic/Characteristic only for the two subregion
+  // types, which scope by program_attributes.Subregion (see
+  // capacitySubregion's own comment in App.jsx).
+  const populationLabel = POPULATION_SEGMENTS.find((o) => o.value === populationSegment)?.label;
+  const applied = ["Year"];
+  const notApplied = [];
+  if (populationScope !== ALL_POPULATION) {
+    applied.push(`Population (${populationLabel}, showing ${CAPACITY_POPULATION_SCOPES[populationScope]})`);
+  } else if (populationSegment !== ALL_POPULATION) {
+    notApplied.push(`Population (${populationLabel})`);
+  }
+  if (capacitySubregion != null) {
+    applied.push(`Demographic/Characteristic (${capacitySubregion} programs)`);
+  } else if (demographicType !== "overall") {
+    notApplied.push(`Demographic/Characteristic (${demographicCategory})`);
+  }
+  const filterNote = (
+    <p className="section-filter-scope">
+      {`Filters applied here: ${applied.join("; ")}.`}
+      {notApplied.length > 0
+        ? ` Not applied here: ${notApplied.join("; ")}. Capacity is counted by program, not by person.`
+        : applied.length === 1
+          ? " Other filters only apply here for Single Adults, Families with Children, or a subregion, because capacity is counted by program, not by person."
+          : ""}
+    </p>
+  );
 
   if (!yearRows.length) {
     return (
       <section className="section">
         <h2 className="section-heading">
           How much capacity does our system have, and how quickly does it turn over?
-          {demographicNote && <br />}
-          {demographicNote}
         </h2>
+        {filterNote}
         <p className="suppressed-note">No data available for this year.</p>
       </section>
     );
@@ -165,9 +201,8 @@ export default function CapacitySection({ capacityRows, capacityYearlyRows, year
     <section className="section">
       <h2 className="section-heading">
         How much capacity does our system have, and how quickly does it turn over?
-        {demographicNote && <br />}
-        {demographicNote}
       </h2>
+      {filterNote}
 
       <div className="section-header">
         <div>

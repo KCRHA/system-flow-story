@@ -437,7 +437,9 @@ export default function App() {
         capacityRows={data.capacity}
         capacityYearlyRows={data.capacityYearly}
         year={year}
+        populationSegment={populationSegment}
         demographicType={demographicType}
+        demographicCategory={demographicCategory}
         capacitySubregion={capacitySubregion}
       />
       <footer className="data-footnote">
