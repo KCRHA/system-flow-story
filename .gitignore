@@ -2,24 +2,16 @@ node_modules
 dist
 .DS_Store
 
-# pipeline (Python)
-pipeline/.venv
-pipeline/__pycache__
-pipeline/**/__pycache__
+# Python (scripts/)
+.venv
+__pycache__/
 .env
 *.pyc
 
-# pipeline/export.py now writes the monthly flow export pre-split by year
-# (dashboard_flow_monthly_YYYY.json, ~35-45MB each — those ARE tracked
-# normally). This just guards against ever committing the old single-file
-# form, which exceeds GitHub's 100MB per-file push limit.
-public/data/dashboard_flow_monthly.json
-
-# Same reasoning, for dashboard_flow_quarterly.json — now split one file
-# per dimension (dashboard_flow_quarterly_<dimension>.json) so the frontend
-# only fetches the dimension a reader actually has selected. The old single
-# ~110MB blob is never committed again.
-public/data/dashboard_flow_quarterly.json
+# Dashboard data. Published by the Synapse notebook straight to the
+# dashboard's Azure static website, never committed. For local dev, pull the
+# live copy with scripts/pull_data.sh.
+public/data
 
 # Script-embed build output (npm run build:embed); build fresh, never commit.
 dist-embed

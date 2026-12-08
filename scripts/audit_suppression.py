@@ -1,14 +1,19 @@
-"""Pre-commit suppression audit of the published dashboard JSON.
+"""Suppression audit of the published dashboard JSON.
 
-Runs from the attacker's point of view: it only sees what's in public/data
-(no true counts), and tries to recover suppressed values. Independent of
-pipeline/suppression.py on purpose, so it can catch gaps in that module's
-own logic rather than re-running it.
+Runs from the attacker's point of view: it only sees the published files
+(no true counts), and tries to recover suppressed values. Independent of the
+pipeline's suppression logic on purpose, so it can catch gaps in it rather
+than re-running it.
+
+The DataHubDevelopment notebook (Dashboards/Dashboard_Export_Monthly.ipynb)
+runs an inlined copy of this file as its last gate before uploading; this
+copy is for checking the live data from outside (scripts/pull_data.sh
+first). If you change the checks, change both.
 
 Usage:  python3 scripts/audit_suppression.py [public/data]
 Exit code 1 if any hard finding (anything except INFO) is present.
 
-Scope (matches pipeline/suppression.py): a hidden value only counts as
+Scope (matches the notebook's suppression cell): a hidden value only counts as
 exposed if it can be calculated from the other cells in the SAME selection a
 reader sees — one dimension's categories vs overall, or one category's
 sankey rows/columns/bucket totals — using only published numbers. Combining

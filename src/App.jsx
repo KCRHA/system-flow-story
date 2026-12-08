@@ -149,9 +149,19 @@ const YYA_AGE_CATEGORIES = new Set(["12 to 17", "18 to 24"]);
 // nobody "ages out" of being a senior).
 const SENIORS_AGE_CATEGORIES = new Set(["55 to 64", "65 or Above"]);
 
+// Single adults are adult-only households, so the child tiers ("0 to 11",
+// "12 to 17") aren't offered. They're zero in practice apart from the odd
+// suppressed handful from record mismatches, which stay in the segment's
+// overall totals.
+const SINGLE_ADULTS_AGE_CATEGORIES = new Set(AGE_CATEGORY_ORDER.filter((c) => c !== "0 to 11" && c !== "12 to 17"));
+
 // Looked up by populationSegment in demographicCategories below — a
 // segment missing here (e.g. "all_population") offers every age tier.
-const RESTRICTED_AGE_CATEGORIES = { yya: YYA_AGE_CATEGORIES, seniors: SENIORS_AGE_CATEGORIES };
+const RESTRICTED_AGE_CATEGORIES = {
+  yya: YYA_AGE_CATEGORIES,
+  seniors: SENIORS_AGE_CATEGORIES,
+  single_adults: SINGLE_ADULTS_AGE_CATEGORIES,
+};
 
 // last_known_city filter temporarily disabled — see FilterBar.jsx's
 // DEMOGRAPHIC_TYPES and demographicCategories below.

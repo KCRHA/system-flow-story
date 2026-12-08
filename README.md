@@ -2,15 +2,18 @@
 
 An interactive dashboard about homelessness system flow in King County —
 inflow, resource access, length of time homeless, resolution/outflow, and
-system capacity — built as a static React/Vite/D3 site, embeddable on the
-main KCRHA site via an iframe or a Shadow DOM embed script (see
-"Embedding on the KCRHA website" below).
+system capacity — built as a static React/Vite/D3 site, hosted on an Azure
+Storage static website and embedded on the main KCRHA site with an iframe
+(see "Embedding on the KCRHA website" below).
 
 The frontend never talks to a database directly. It only reads static
-JSON files in `public/data/`, refreshed on a schedule by the pipeline in
-`pipeline/`. This keeps the publicly-hosted site from ever exposing raw
-person-level data, and keeps small-cell suppression enforceable at build
-time in one place.
+JSON files under `system-flow/data/` on its own site. Those are built, suppressed,
+audited and uploaded monthly by a Synapse notebook in
+[DataHubDevelopment](https://github.com/KCRHA/DataHubDevelopment)
+(`Dashboards/Dashboard_Export_Monthly.ipynb`), so person-level data never
+leaves Azure and small-cell suppression is enforced in one place before
+anything is published. This repo holds only the page code; no data is
+committed here.
 
 ## Data contract
 
@@ -111,7 +114,7 @@ Sourced from `program_performance_metrics`'s own `TimePeriod = 'Year'` rows — 
 | `pct_utilization` | year's `UnitNightsUsedNumerator` / `UnitNightsAvailableDenominator` (the source builds Year rows as the sum of monthly nights, so beds that opened mid-year count only for the nights they existed); for the in-progress year, re-summed from completed `'Month'` rows only |
 | `bed_pct_utilization` | same, with the `BedNights` pair (Emergency Shelter's figure) |
 
-## Suppression (`pipeline/suppression.py`)
+## Suppression (the notebook's `suppression.py` cell)
 
 Applied at pipeline build time, never in the frontend. Suppressed counts are
 **never published, not even rounded** — a reader sees a marker instead of a
@@ -220,47 +223,20 @@ true total, while any other suppressed links at that node stay a small fixed
 sliver — so a visual gap never reappears just because a particular node's
 protection happened to come from primary suppression alone.
 
-## Pipeline (`pipeline/`)
+## Pipeline (DataHubDevelopment notebook)
 
-Sourced from Azure Synapse (`rha-bnl-prod.sql.azuresynapse.net` / `rhabnl`) via `team_custom_modules.remote_connections.RemoteDataConn` (from [DataHubDevelopment](https://github.com/KCRHA/DataHubDevelopment)) — Entra ID auth, no passwords in code.
+The data logic lives in DataHubDevelopment's `Dashboards/Dashboard_Export_Monthly.ipynb`, which runs monthly in Synapse. Edit it there; it is the only copy. Synapse can't import repo-local modules, so each former `pipeline/*.py` module is one inlined cell with the same name: `config`, `demographics`, `population`, `period_dimensions`, `suppression`, `length_stats`, `build_capacity`, `build_flow`, `build_length`, `build_length_by_exit`, `build_return_cohorts`, then the orchestration cells ported from `export.py`. Code comments in this repo that cite `pipeline/<module>.py` or `export.py` refer to those cells.
 
-- `config.py` — thresholds, population-segment/dimension enums, the rolling export window (last 5 completed calendar years + completed months of the current year, recomputed every run), the HUD `ProjectTypeCode` → `ph`/`th`/`es`/`rrh` rollup.
-- `connection.py` — thin wrapper around `team_custom_modules.remote_connections.RemoteDataConn` for Synapse access, so pipeline scripts never import the vendored module directly.
-- `demographics.py` — derives the person-level `race_*`/`gender_identity`/`gender_alignment` rollup columns from `client_demographic`'s raw multi-select flags (`RaceAndEthnicity_*`, `GenderExpanded`), since none of those distinctions survive in the plain summary columns HMIS otherwise exposes.
-- `population.py` — population-segment filters (`all_population`, `yya`, `seniors`, `chronic`, `single_adults`, `veterans`, `family`), ported from `BFZ_Monthly_Report`'s `filter_population()`.
-- `build_flow.py` — `build_flow_rows`/`build_flow_yearly_rows`/`build_flow_quarterly_rows`, built from `episode_systemwide`, joined to `client_demographics`, with `all_program_enrollments` for the `project_engaged_*` dimensions and `event_systemwide` for the `engaged_in_subregion_*` dimensions. Also builds the `indiv_*`/`indiv_flow_*` individual-partition rows that power the sankey and KPI cards.
-- `build_length.py`, `build_return_cohorts.py` — same source tables as above.
-- `build_capacity.py` — built from `program_performance_metrics` (`TimePeriod = 'Month'` / `'Quarter'` / `'Year'`) + `program_attributes`.
-- `suppression.py` — see above.
-- `export.py` — orchestrates the above and writes `public/data/dashboard_*.json`.
+What a run does:
 
-Every source table and column name above (`episode_systemwide`, `client_demographics`, `all_program_enrollments`, `program_performance_metrics`, `program_attributes`) was confirmed directly against the actual `DataHubDevelopment` notebook code, not the old methodology deck.
+1. Reads the source parquet tables other Systemwide notebooks keep fresh in `ci-team-custom-tables` (`episode_systemwide`, `Client_Demographics`, `All_Program_Enrollments`, `event_systemwide`, `Program_Performance_Metrics`, `Program_Attributes`).
+2. Builds every table, applies suppression, and stops if validation finds any violation.
+3. Writes the JSON files below to a local folder and runs the suppression audit on them (the same checks as `scripts/audit_suppression.py`, inlined). Stops on any hard finding.
+4. Uploads them gzipped to the static website's `$web/system-flow/data/`, plus `manifest.json` there, and deletes any older `dashboard_*.json` the export no longer writes.
 
-### Running the pipeline locally
+The export window is rolling: January 1 seven years back (matching `episode_systemwide`'s own seven-year cutoff) through the last completed month.
 
-```bash
-az login                              # select the production subscription
-python3 -m venv pipeline/.venv
-source pipeline/.venv/bin/activate
-pip install -r pipeline/requirements.txt
-python3 -m pipeline.export
-```
-
-`pyodbc` also needs the Microsoft ODBC Driver for SQL Server installed at the
-OS level (the Python package alone isn't enough) — a one-time install, before
-the first run:
-
-```bash
-brew tap microsoft/mssql-release https://github.com/Microsoft/homebrew-mssql-release
-brew install msodbcsql18 mssql-tools18
-```
-
-Re-run `python3 -m pipeline.export` any time to refresh
-`public/data/dashboard_*.json` from live Synapse data (`az login` again first
-if your session has expired). In CI, `.github/workflows/sync-dashboard-data.yml`
-runs the same export on a weekly schedule (or manual dispatch from the
-Actions tab), authenticating via `AZURE_CLIENT_ID`/`AZURE_CLIENT_SECRET`/`AZURE_TENANT_ID`
-repo secrets instead of an interactive login.
+`scripts/audit_suppression.py` stays in this repo for checking the published data from outside: `scripts/pull_data.sh`, then `python3 scripts/audit_suppression.py`.
 
 ## KPI direction indicators
 
@@ -284,19 +260,32 @@ The demographic filter (`FilterBar.jsx`) offers "All", "Race / Ethnicity", "Gend
 
 ```
 npm install
-npm run dev      # local dev server
-npm run build    # production build to dist/
+scripts/pull_data.sh   # current published data into public/data/ (gitignored)
+npm run dev                       # local dev server
+npm run build                     # production build to dist/
 ```
 
-`public/data/*.json` currently contains **placeholder fixture data** (see `pipeline/` above for the real export) generated to match the exact table shapes documented here, so the frontend can be developed and reviewed before the pipeline has live Synapse access wired into CI.
+`public/data/` is never committed. `scripts/pull_data.sh` downloads whatever the live site is serving (listed in `system-flow/data/manifest.json`); the data is public, so no credentials are needed. To preview a notebook run before it's published, run the notebook locally with `UPLOAD = False` and copy its output folder into `public/data/`.
 
 ## Embedding on the KCRHA website
 
-The dashboard has no scroll-driven interactivity, so either of two embed approaches works:
+The KCRHA site embeds the dashboard with an iframe pointing at the static website's URL:
 
-- **iframe** pointing at the deployed GitHub Pages site (or wherever `dist/` is hosted). Simplest for the host: usually pasteable into a CMS content block. The iframe needs a height; a fixed height means the dashboard scrolls inside the frame, since its content height changes with filters.
-- **Script embed.** `npm run build:embed` (config: `vite.embed.config.js`, entry: `src/embed.jsx`) builds a single self-contained script to `dist-embed/kcrha-system-flow-dashboard.js` with React/D3 bundled in. It mounts into a **Shadow DOM** root on any `[data-kcrha-system-flow-dashboard]` element, giving iframe-like CSS isolation while sizing to its content inline. Requires the host CMS to allow a `<script>` tag. See `embed-snippet.html` for the markup. Note: data is fetched from `import.meta.env.BASE_URL + "data/"`, which resolves to `/data/` on the host site in this build, so the data location needs to be made configurable before this approach will load data.
+```html
+<iframe src="https://kcrhasystemdashboards.z5.web.core.windows.net/system-flow/" title="System flow dashboard" style="width: 100%; height: 2400px; border: 0;"></iframe>
+```
+
+The iframe needs a height; with a fixed height the dashboard scrolls inside the frame, since its content height changes with filters. If the host site has a Content Security Policy, it needs the dashboard's domain in `frame-src`.
+
+The script-embed build (`npm run build:embed`, `src/embed.jsx`, `vite.embed.config.js`, `embed-snippet.html`) is still in the repo but isn't the chosen approach. It fetches data from `/data/` on the host site, so it would need a configurable data URL before it could work.
 
 ## Deploy
 
-`.github/workflows/deploy.yml` builds and deploys `dist/` to GitHub Pages on every push to `main`. `.github/workflows/sync-dashboard-data.yml` refreshes `public/data/*.json` on a weekly schedule (or manual dispatch) and commits the result, which then triggers the deploy workflow.
+The page and its data live together on a dedicated Azure Storage account with static-website hosting:
+
+- **Page:** `.github/workflows/deploy.yml` builds `dist/` and uploads it to `$web/system-flow/` on every push to `main`, signing in with GitHub OIDC (no stored secrets). The workflow header lists the one-time Azure setup and the repo variables it needs; it skips itself until they exist.
+- **Data:** the Synapse notebook uploads `system-flow/data/*.json` to the same container monthly. The deploy never touches `data/`.
+
+The storage account (`kcrhasystemdashboards`) is shared: each dashboard gets its own folder in `$web`, and this one is `system-flow/` (`base` in `vite.config.js`, `--destination-path` in the deploy workflow, `DATA_PREFIX` in the notebook). The site root has no page of its own (404) until one is added.
+
+Storage, requests and bandwidth are billed by use, with no fixed monthly fee. A custom domain with HTTPS (for example `dashboard.kcrha.org`) would need Azure Front Door in front of the site, which does carry a monthly fee.
