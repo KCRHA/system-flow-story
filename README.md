@@ -275,7 +275,22 @@ The KCRHA site embeds the dashboard with an iframe pointing at the static websit
 <iframe src="https://kcrhasystemdashboards.z5.web.core.windows.net/system-flow/" title="System flow dashboard" style="width: 100%; height: 2400px; border: 0;"></iframe>
 ```
 
-The iframe needs a height; with a fixed height the dashboard scrolls inside the frame, since its content height changes with filters. If the host site has a Content Security Policy, it needs the dashboard's domain in `frame-src`.
+The iframe needs a height. With only the fixed height, the dashboard scrolls inside the frame, since its content height changes with filters and is much taller on phones (stacked layout), which makes scrolling awkward on touch screens. If the host page can include a script, add this after the iframe so it resizes to fit the dashboard and the whole page scrolls as one:
+
+```html
+<script>
+  (function () {
+    var frame = document.querySelector('iframe[src^="https://kcrhasystemdashboards.z5.web.core.windows.net/system-flow/"]');
+    window.addEventListener("message", function (e) {
+      if (e.origin !== "https://kcrhasystemdashboards.z5.web.core.windows.net" || e.source !== frame.contentWindow) return;
+      if (!e.data || e.data.type !== "kcrha-system-flow:height") return;
+      frame.style.height = e.data.height + "px";
+    });
+  })();
+</script>
+```
+
+The dashboard sends its height whenever it changes (`src/lib/embedHeight.js`). Without the script, the fixed height is the fallback and everything still works. If the host site has a Content Security Policy, it needs the dashboard's domain in `frame-src`.
 
 The script-embed build (`npm run build:embed`, `src/embed.jsx`, `vite.embed.config.js`, `embed-snippet.html`) is still in the repo but isn't the chosen approach. It fetches data from `/data/` on the host site, so it would need a configurable data URL before it could work.
 
