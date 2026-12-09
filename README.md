@@ -275,6 +275,8 @@ The KCRHA site embeds the dashboard with an iframe pointing at the static websit
 <iframe src="https://kcrhasystemdashboards.z5.web.core.windows.net/system-flow/" title="System flow dashboard" style="width: 100%; height: 2400px; border: 0;"></iframe>
 ```
 
+To open the dashboard pre-filtered to one population, add `?population=<value>` to the iframe `src`, using a `population_segment` value from the data contract (for example `.../system-flow/?population=yya`). Readers can still change the filter; an unrecognized value falls back to all population.
+
 The iframe needs a height. With only the fixed height, the dashboard scrolls inside the frame, since its content height changes with filters and is much taller on phones (stacked layout), which makes scrolling awkward on touch screens. If the host page can include a script, add this after the iframe so it resizes to fit the dashboard and the whole page scrolls as one:
 
 ```html

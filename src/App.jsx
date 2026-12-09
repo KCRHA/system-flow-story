@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { loadDashboardData, loadMonthlyFlowForYear, loadQuarterlyFlowForDimension, filterRows, distinctValues } from "./lib/loadData.js";
-import { DEMOGRAPHIC_TYPES } from "./components/FilterBar.jsx";
+import { DEMOGRAPHIC_TYPES, POPULATION_SEGMENTS } from "./components/FilterBar.jsx";
 import LengthSection from "./components/sections/LengthSection.jsx";
 import OutflowSection from "./components/sections/OutflowSection.jsx";
 import CapacitySection from "./components/sections/CapacitySection.jsx";
@@ -196,7 +196,13 @@ function resolveDemographicScope(demographicType, demographicCategory) {
 export default function App() {
   const [data, setData] = useState(null);
   const [error, setError] = useState(null);
-  const [populationSegment, setPopulationSegment] = useState("all_population");
+  // ?population=<segment value> (e.g. ?population=yya) sets the starting
+  // population filter, so a page can embed the dashboard pre-filtered.
+  // Readers can still change it. Unknown values fall back to all_population.
+  const [populationSegment, setPopulationSegment] = useState(() => {
+    const requested = new URLSearchParams(window.location.search).get("population");
+    return POPULATION_SEGMENTS.some((s) => s.value === requested) ? requested : "all_population";
+  });
   const [selectedYear, setSelectedYear] = useState(null);
   const [selectedDemographicType, setSelectedDemographicType] = useState("overall");
   const [selectedDemographicCategory, setSelectedDemographicCategory] = useState("Overall");
